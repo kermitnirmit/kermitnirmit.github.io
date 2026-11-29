@@ -1,11 +1,11 @@
 {
   "player": "Saint (Kang Sung-in)",
-  "generated": "2026-11-05",
+  "generated": "2026-11-29",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2022-11-19","LCK Academy Series 2022 2nd Championship Playoffs","Semifinal","DWG KIA Youth","KT Rolster Academy","WLLWW","","dom","S"],
     ["2022-11-20","LCK Academy Series 2022 2nd Championship Playoffs","Final","DWG KIA Youth","DRX Academy","WLLWL","","dom","S"],
-    ["2023-11-25","LCK Academy Series 2023 2nd Championship Playoffs","Semifinal","Dplus Kia Youth","KT Rolster Academy","LWLWL","r","dom","S"],
+    ["2023-11-25","LCK Academy Series 2023 2nd Championship Playoffs","Semifinal","Dplus Kia Youth","KT Rolster Academy","LWLWL","","dom","S"],
     ["2024-03-25","LCK CL 2024 Spring Playoffs","Round 1","Dplus Kia Challengers","OKSavingsBank BRION Challengers","WWW","r","dom","S"],
     ["2024-04-02","LCK CL 2024 Spring Playoffs","Round 2","Dplus Kia Challengers","Hanwha Life Esports Challengers","WLWW","","dom","S"],
     ["2024-04-08","LCK CL 2024 Spring Playoffs","Round 3","Dplus Kia Challengers","KT Rolster Challengers","LWLWW","r","dom","S"],

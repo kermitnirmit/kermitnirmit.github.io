@@ -1,6 +1,6 @@
 {
   "player": "DizL",
-  "generated": "2026-10-23",
+  "generated": "2026-11-29",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2022-03-28","LFL Division 2 2022 Spring Playoffs","Round 2","IziDream","Lille Esport","WWW","","dom","S"],
@@ -36,7 +36,8 @@
     ["2026-08-09","Prime League 2nd Division 2026 Season Finals","Round 3","MT1 Esports","Reveal Multigaming","LWWW","","dom","S"],
     ["2026-08-15","Prime League 2nd Division 2026 Season Finals","Round 4","MT1 Esports","DKB XPERION NXT","LLL","","dom","S"],
     ["2026-09-08","Prime League 1st Division 2027 Promotion","Round 1","VfB eSports","CGN Esports","LWLL","","dom","S"],
-    ["2026-09-15","Prime League 1st Division 2027 Promotion","Round 1","VfB eSports","All for One Gaming","LLWL","","dom","S"]
+    ["2026-09-15","Prime League 1st Division 2027 Promotion","Round 1","VfB eSports","All for One Gaming","LLWL","","dom","S"],
+    ["2026-11-28","Prime League 2nd Division 2027 Fall Playoffs","Round 1","VfB eSports","Babos Gaming","LWWW","","dom","S"]
   ],
   "unknown": [
     ["2026-02-23","Prime League 2nd Division 2026 Winter Playoffs","Round 1","MT1 Esports","DKB XPERION NXT","3-2","","dom","S"]

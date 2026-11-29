@@ -1,6 +1,6 @@
 {
   "player": "113",
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-04-18","Turkey Academy League 2020 Winter Playoffs","Semifinal","SuperMassive Academy","Istanbul Wildcats Academy","LLL","","dom","S"],
@@ -43,9 +43,8 @@
     ["2026-09-03","Prime League 1st Division 2026 Summer Playoffs","Round 3","Berlin International Gaming","Kaufland Hangry Knights","LWWW","","dom","S"],
     ["2026-09-12","Prime League 1st Division 2026 Summer Playoffs","Final","Berlin International Gaming","G2 NORD","WLWLW","","dom","S"],
     ["2026-09-14","2026 World Star Challengers Invitational EMEA Qualifier","Final","Berlin International Gaming","Movistar KOI Fénix","LWLWL","","dom","S"],
-    ["2026-10-06","EMEA Masters 2026 Summer Main Event","Round of 16","Berlin International Gaming","Galions","LLL","","dom","S"]
+    ["2026-10-06","EMEA Masters 2026 Summer Main Event","Round of 16","Berlin International Gaming","Galions","LLL","","dom","S"],
+    ["2026-11-28","GG Arena by Teknosa Season 2","Final","PCIFIC Esports","Çakıl","WLWLL","","dom","S"]
   ],
-  "unknown": [
-    ["2026-11-28","GG Arena by Teknosa Season 2","Final","PCIFIC Esports","Çakıl","2-3","","dom","S"]
-  ]
+  "unknown": []
 }

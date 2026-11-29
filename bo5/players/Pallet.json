@@ -1,6 +1,6 @@
 {
   "player": "Pallet",
-  "generated": "2026-10-23",
+  "generated": "2026-11-29",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-10-02","GLWL 2021 Winter Qualifiers","Round 2","Pentagon Maze","Intrepid Fox Gaming","LLL","r","dom","S"],
@@ -24,7 +24,8 @@
     ["2026-05-13","Hellenic Legends League 2026 Spring Playoffs","Semifinal","WLGaming Esports","Team Phantasma","WLWLW","","dom","S"],
     ["2026-05-23","Hellenic Legends League 2026 Spring Playoffs","Final","WLGaming Esports","GOAL","WWW","","dom","S"],
     ["2026-08-27","Hellenic Legends League 2026 Summer Playoffs","Round 2","WLGaming Esports","Valerion","LLL","","dom","S"],
-    ["2026-09-02","Hellenic Legends League 2026 Summer Playoffs","Round 2","WLGaming Esports","Team Phantasma","LLWL","","dom","S"]
+    ["2026-09-02","Hellenic Legends League 2026 Summer Playoffs","Round 2","WLGaming Esports","Team Phantasma","LLWL","","dom","S"],
+    ["2026-11-28","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","Gamespace Mediterranean College Esports","WLGaming Esports","LLL","","dom","S"]
   ],
   "unknown": []
 }

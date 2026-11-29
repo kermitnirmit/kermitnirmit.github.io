@@ -1,6 +1,6 @@
 {
   "player": "HungryPanda",
-  "generated": "2026-10-23",
+  "generated": "2026-11-29",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2018-02-04","League Greek Championship Season 3 Playoffs","Final","Nexus Gaming (Romanian Team)","Wind and Rain Balkan","LLL","r","dom",""],
@@ -38,7 +38,8 @@
     ["2025-08-24","Esports Balkan League 2025 Summer Playoffs","Final","Partizan Sangal","Crvena zvezda Esports","LWWLW","","dom","S"],
     ["2025-09-03","Esports Balkan League 2025 Season Finals","Semifinal","Partizan Sangal","SPIKE Syndicate","WWW","","dom","S"],
     ["2025-09-05","Esports Balkan League 2025 Season Finals","Final","Partizan Sangal","Crvena zvezda Esports","WLWW","","dom","S"],
-    ["2026-02-25","LFL 2026 Invitational","Round 1","Joblife","TLN Pirates","WWLLL","","dom","S"]
+    ["2026-02-25","LFL 2026 Invitational","Round 1","Joblife","TLN Pirates","WWLLL","","dom","S"],
+    ["2026-11-28","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","WLGaming Esports","Gamespace Mediterranean College Esports","WWW","","dom","S"]
   ],
   "unknown": [
     ["2018-01-21","League Greek Championship Season 3 Playoffs","Quarterfinal","Nexus Gaming (Romanian Team)","Greek Regenesis","3-1","","dom",""],

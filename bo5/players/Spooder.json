@@ -1,0 +1,28 @@
+{
+  "player": "Spooder",
+  "generated": "2026-11-29",
+  "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
+  "series": [
+    ["2022-08-07","NLC 2nd Division 2022 Summer Playoffs","Round 1","Domino esports","UniQ Esports Club","LLL","","dom","S"],
+    ["2024-03-21","LVP SuperLiga 2024 Spring Playoffs","Round 2","Guasones","Team Heretics Academy","LLWL","","dom","S"],
+    ["2024-03-28","LVP SuperLiga 2024 Spring Playoffs","Semifinal","Guasones","GIANTX PRIDE","LLWWW","","dom","S"],
+    ["2024-04-05","LVP SuperLiga 2024 Spring Playoffs","Final","Guasones","Team Heretics Academy","LWLL","","dom","S"],
+    ["2024-11-06","Iberian Cup 2024","Quarterfinal","Ramboot Club","Barça eSports","LLL","","dom","S"],
+    ["2025-07-15","Hellenic Legends League 2025 Summer Super Cup","Quarterfinal","Team Phantasma","WLGaming Esports","WWLLW","","dom","S"],
+    ["2025-07-22","Hellenic Legends League 2025 Summer Super Cup","Semifinal","Team Phantasma","Team Insidious","WWW","","dom","S"],
+    ["2025-07-27","Hellenic Legends League 2025 Summer Super Cup","Final","Team Phantasma","Gamespace Mediterranean College Esports","WWW","","dom","S"],
+    ["2025-09-03","Hellenic Legends League 2025 Season Finals","Semifinal","Team Phantasma","Team Paradox","WWW","","dom","S"],
+    ["2025-09-14","Hellenic Legends League 2025 Season Finals","Final","Team Phantasma","Gamespace Mediterranean College Esports","WWW","","dom","S"],
+    ["2025-12-07","Legends Premier League Season 2","Final","GLORE.FIFINE","Ruddy Corporation","WLLL","r","dom","S"],
+    ["2026-02-25","LFL 2026 Invitational","Round 1","TLN Pirates","Joblife","LLWWW","","dom","S"],
+    ["2026-03-04","LFL 2026 Invitational","Round 2","TLN Pirates","French Flair","LLWL","","dom","S"],
+    ["2026-05-28","LFL 2026 Spring Playoffs","Round 3","TLN Pirates","Galions","WLLL","","dom","S"],
+    ["2026-08-26","LFL 2026 Summer Playoffs","Round 4","TLN Pirates","Galions","LLL","","dom","S"],
+    ["2026-09-01","LFL 2026 Summer Playoffs","Round 4","TLN Pirates","Karmine Corp Blue","WLWLW","","dom","S"],
+    ["2026-09-02","LFL 2026 Summer Playoffs","Final","TLN Pirates","Galions","LLWL","","dom","S"],
+    ["2026-10-06","EMEA Masters 2026 Summer Main Event","Round of 16","TLN Pirates","Bushido Wildcats","WWW","","dom","S"],
+    ["2026-10-09","EMEA Masters 2026 Summer Main Event","Quarterfinal","TLN Pirates","Movistar KOI Fénix","LLWL","","dom","S"],
+    ["2026-11-28","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","WLGaming Esports","Gamespace Mediterranean College Esports","WWW","","dom","S"]
+  ],
+  "unknown": []
+}

@@ -1,8 +1,9 @@
 {
   "player": "Poby",
-  "generated": "2026-10-25",
+  "generated": "2026-11-29",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
+    ["2021-04-18","LCK Academy Series 2021 April","Round 1","Vin (Korean Team)","SGA (Korean Team)","WW","r","dom","S"],
     ["2021-08-28","LCK Academy Series 2021 August","Quarterfinal","T1 Rookies","Shadow Boxing","WW","r","dom","S"],
     ["2021-08-29","LCK Academy Series 2021 August","Final","T1 Rookies","Gen.G Academy","LL","r","dom","S"],
     ["2022-01-29","LCK Academy Series 2022 January","Round of 16","T1 Rookies","하이용","LL","r","dom","S"],
@@ -132,6 +133,10 @@
     ["2026-10-08","Demacia Cup Global Invitational 2026","Round 4","Natus Vincere","JD Gaming","WLL","","dom","S"]
   ],
   "unknown": [
+    ["2021-03-21","LCK Academy Series 2021 March","Round 2","Vin (Korean Team)","Spear Gaming","1-2","","dom","S"],
+    ["2021-04-18","LCK Academy Series 2021 April","Round 2","Vin (Korean Team)","Defier Gaming","2-1","","dom","S"],
+    ["2021-04-18","LCK Academy Series 2021 April","Round 3","Vin (Korean Team)","구디단게이밍","2-1","","dom","S"],
+    ["2021-04-24","LCK Academy Series 2021 April","Round 4","Vin (Korean Team)","BeomSAMA Fan Club","1-2","","dom","S"],
     ["2021-08-28","LCK Academy Series 2021 August","Round of 16","T1 Rookies","Afreeca Freecs Academy B","2-1","","dom","S"],
     ["2022-09-03","LCK Academy Series 2022 September","Round of 16","T1 Rookies","짜요짜요","1-2","","dom","S"]
   ]
