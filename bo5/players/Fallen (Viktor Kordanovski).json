@@ -1,6 +1,6 @@
 {
   "player": "Fallen (Viktor Kordanovski)",
-  "generated": "2026-10-23",
+  "generated": "2026-11-30",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-08-03","Greek Legends League 2020 Summer Playoffs","Final","WLGaming Esports","Intrepid Fox Gaming","WWLW","","dom","S"],
@@ -40,6 +40,7 @@
     ["2026-09-25","Nexus League 2027 Promotion","Round 3","Ancient Ones","Team Solo Chauve","WWW","","dom","S"]
   ],
   "unknown": [
-    ["2023-12-05","NLC 2nd Division 2024 Spring RPS","Semifinal","Rich Gang (Norwegian Team)","Epic Avalanche","3-1","","dom","S"]
+    ["2023-12-05","NLC 2nd Division 2024 Spring RPS","Semifinal","Rich Gang (Norwegian Team)","Epic Avalanche","3-1","","dom","S"],
+    ["2026-11-29","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","Team Phantasma","Valerion","1-3","LLL","dom","S"]
   ]
 }

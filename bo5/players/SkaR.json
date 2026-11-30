@@ -1,6 +1,6 @@
 {
   "player": "SkaR",
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2019-07-22","PG Nationals 2019 Summer Playoffs","Semifinal","Racoon (Italian Team)","Outplayed","LLL","p","dom","S"],
@@ -31,7 +31,8 @@
     ["2026-11-08","Breeze of Glory 2026","Round 1","GONGJI","TITANS","WWW","r","dom","S"],
     ["2026-11-11","Breeze of Glory 2026","Round 2","GONGJI","Team Aqua ASD","WLWLW","","dom","S"],
     ["2026-11-20","Breeze of Glory 2026","Round 3","GONGJI","Macko Esports","WWLLW","","dom","S"],
-    ["2026-11-21","Breeze of Glory 2026","Round 4","GONGJI","Zena Esports","WWW","","dom","S"]
+    ["2026-11-21","Breeze of Glory 2026","Round 4","GONGJI","Zena Esports","WWW","","dom","S"],
+    ["2026-11-29","Breeze of Glory 2026","Grand Final","GONGJI","HMBLE","LWLL","","dom","S"]
   ],
   "unknown": []
 }

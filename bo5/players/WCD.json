@@ -1,6 +1,6 @@
 {
   "player": "WCD",
-  "generated": "2026-10-23",
+  "generated": "2026-11-30",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2023-04-03","Prime League 2nd Division 2023 Summer Promotion","Round 1","Boutgamers sexy edition","TeamOrangeGaming","LWLL","","dom","S"],
@@ -26,7 +26,8 @@
     ["2025-12-13","Prime League 2nd Division 2026 Fall Relegation","Round 5","Esport Factory","MT1 Esports","LLL","r","dom","S"],
     ["2025-12-14","Prime League 2nd Division 2026 Fall Relegation","Round 5","Esport Factory","No Need Orga","LLL","r","dom","S"],
     ["2026-02-17","Prime League 2nd Division 2026 Winter Relegation","Decider","Hannover Esports e.V.","All for One Gaming","LLL","r","dom","S"],
-    ["2026-04-11","Prime League 2nd Division 2026 Winter Relegation","Round 5","Hannover Esports e.V.","PvB (Swiss Team)","WWW","r","dom","S"]
+    ["2026-04-11","Prime League 2nd Division 2026 Winter Relegation","Round 5","Hannover Esports e.V.","PvB (Swiss Team)","WWW","r","dom","S"],
+    ["2026-11-29","Prime League 2nd Division 2027 Fall Playoffs","Decider","AceGaming","regnum4games","LLL","","dom","S"]
   ],
   "unknown": []
 }

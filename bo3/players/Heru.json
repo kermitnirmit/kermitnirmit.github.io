@@ -1,6 +1,6 @@
 {
   "player": "Heru",
-  "generated": "2026-10-25",
+  "generated": "2026-11-30",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-07-18","LCK Academy Series 2021 July","Elimination Round 1","TGB","Shadow Battlica","LL","r","dom","S"],
@@ -119,6 +119,7 @@
     ["2026-08-23","LPL 2026 Split 3","","ThunderTalk Gaming","LGD Gaming","LL","","dom","P"]
   ],
   "unknown": [
-    ["2023-03-04","LCK Academy Series 2023 March","Round of 16","Dplus Kia Youth","서폿원맨팀","1-2","","dom","S"]
+    ["2023-03-04","LCK Academy Series 2023 March","Round of 16","Dplus Kia Youth","서폿원맨팀","1-2","","dom","S"],
+    ["2023-10-09","KeG League 2023 October","Quarterfinal","Seoul","Gyeonggi","1-2","","dom","S"]
   ]
 }
