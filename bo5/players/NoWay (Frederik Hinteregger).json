@@ -1,6 +1,6 @@
 {
   "player": "NoWay (Frederik Hinteregger)",
-  "generated": "2026-10-23",
+  "generated": "2026-12-02",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2018-08-25","Premier Tour 2018 Summer/Stop 3 - Gamescom","Final","EURONICS Gaming","SK Gaming","WWW","r","dom",""],
@@ -26,7 +26,8 @@
     ["2025-06-12","EMEA Masters 2025 Spring","Round of 16","NORD Esports","Los Ratones","LLL","","dom","S"],
     ["2025-12-13","Prime League 2nd Division 2026 Fall Relegation","Round 4","No Need Orga","Kanji Esports","WWW","r","dom","S"],
     ["2025-12-14","Prime League 2nd Division 2026 Fall Relegation","Round 5","No Need Orga","Esport Factory","WWW","r","dom","S"],
-    ["2026-07-25","Prime League 2nd Division 2026 Spring Relegation","Round 5","No Need Orga","VfB x Engines Stuttgart","WWW","r","dom","S"]
+    ["2026-07-25","Prime League 2nd Division 2026 Spring Relegation","Round 5","No Need Orga","VfB x Engines Stuttgart","WWW","r","dom","S"],
+    ["2026-12-01","Prime League 2nd Division 2027 Fall Relegation","Decider","No Need Orga","MT1 Esports","LLL","","dom","S"]
   ],
   "unknown": [
     ["2018-07-08","Premier Tour 2018 Summer/Stop 1 - Hamburg","Final","EURONICS Gaming","Berlin International Gaming","3-1","","dom",""],

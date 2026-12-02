@@ -1,6 +1,6 @@
 {
   "player": "Tolkin",
-  "generated": "2026-10-23",
+  "generated": "2026-12-02",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2018-11-18","Premier Tour 2018 Winter/Stop 2 - Vienna","Final","mousesports","SK Gaming","WWW","r","dom",""],
@@ -30,7 +30,8 @@
     ["2024-12-02","NNO Cup Season 2","Round 2","No Need Orga","Los Guarros","LWLL","","dom","S"],
     ["2025-12-13","Prime League 2nd Division 2026 Fall Relegation","Round 4","No Need Orga","Kanji Esports","WWW","r","dom","S"],
     ["2025-12-14","Prime League 2nd Division 2026 Fall Relegation","Round 5","No Need Orga","Esport Factory","WWW","r","dom","S"],
-    ["2026-07-25","Prime League 2nd Division 2026 Spring Relegation","Round 5","No Need Orga","VfB x Engines Stuttgart","WWW","r","dom","S"]
+    ["2026-07-25","Prime League 2nd Division 2026 Spring Relegation","Round 5","No Need Orga","VfB x Engines Stuttgart","WWW","r","dom","S"],
+    ["2026-12-01","Prime League 2nd Division 2027 Fall Relegation","Decider","No Need Orga","MT1 Esports","LLL","","dom","S"]
   ],
   "unknown": [
     ["2018-09-05","Summoner's Inn League Season 0.5","Round 2","ad hoc gaming","mousesports","1-3","","dom",""],

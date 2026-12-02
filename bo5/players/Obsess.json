@@ -1,6 +1,6 @@
 {
   "player": "Obsess",
-  "generated": "2026-10-23",
+  "generated": "2026-12-02",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2019-03-26","LFL 2019 Spring Playoffs","Round 1","Misfits Premier","Vitality.Bee","WWLW","","dom","S"],
@@ -23,7 +23,8 @@
     ["2022-08-04","Prime League 1st Division 2022 Summer Playoffs","Round 1","Eintracht Spandau","FC Schalke 04 Esports","WLLWL","","dom","S"],
     ["2025-12-13","Prime League 2nd Division 2026 Fall Relegation","Round 4","No Need Orga","Kanji Esports","WWW","r","dom","S"],
     ["2025-12-14","Prime League 2nd Division 2026 Fall Relegation","Round 5","No Need Orga","Esport Factory","WWW","r","dom","S"],
-    ["2026-07-25","Prime League 2nd Division 2026 Spring Relegation","Round 5","No Need Orga","VfB x Engines Stuttgart","WWW","r","dom","S"]
+    ["2026-07-25","Prime League 2nd Division 2026 Spring Relegation","Round 5","No Need Orga","VfB x Engines Stuttgart","WWW","r","dom","S"],
+    ["2026-12-01","Prime League 2nd Division 2027 Fall Relegation","Decider","No Need Orga","MT1 Esports","LLL","","dom","S"]
   ],
   "unknown": [
     ["2018-10-30","Solary Cup 2018","Final","GamersOrigin","Team-LDLC","1-3","","dom",""],

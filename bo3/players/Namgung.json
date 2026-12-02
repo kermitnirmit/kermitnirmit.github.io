@@ -1,6 +1,6 @@
 {
   "player": "Namgung",
-  "generated": "2026-11-30",
+  "generated": "2026-12-02",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-05-16","LCK Academy Series 2021 May","Elimination Round 1","Afreeca Freecs Youth","Shadow LNG","WW","r","dom","S"],
@@ -22,6 +22,9 @@
     ["2023-04-02","LCK Academy Series 2023 April","Semifinal","Gen.G Scholars","DRX Academy","LWL","r","dom","S"],
     ["2023-08-20","KeG Championship 2023","Final","Busan","Jeonbuk","WW","r","dom","S"],
     ["2023-08-20","KeG Championship 2023","Semifinal","Busan","Gyeonggi","WLW","r","dom","S"],
+    ["2023-09-17","KeG League 2023 September","Semifinal","Busan","Daejeon","WW","r","dom","S"],
+    ["2023-10-09","KeG League 2023 October","Quarterfinal","Busan","Gwangju","WW","r","dom","S"],
+    ["2023-10-09","KeG League 2023 October","Semifinal","Busan","Daejeon","WW","r","dom","S"],
     ["2023-12-09","KeG League 2023 Championship","Semifinal","Busan","Daejeon","WW","r","dom","S"],
     ["2024-01-15","LCK CL 2024 Spring","","Gen.G Global Academy","Nongshim Esports Academy","LL","","dom","S"],
     ["2024-02-26","LCK CL 2024 Spring","","Gen.G Global Academy","Hanwha Life Esports Challengers","LL","","dom","S"],
@@ -135,6 +138,7 @@
   "unknown": [
     ["2022-03-20","LCK Academy Series 2022 March","Qualifying","Zeroxx","TCF (Koran Team)","1-2","","dom","S"],
     ["2023-03-04","LCK Academy Series 2023 March","Round of 16","서폿원맨팀","Dplus Kia Youth","2-1","","dom","S"],
-    ["2023-04-01","LCK Academy Series 2023 April","Quarterfinal","Gen.G Scholars","Supergent ikRyong","2-1","","dom","S"]
+    ["2023-04-01","LCK Academy Series 2023 April","Quarterfinal","Gen.G Scholars","Supergent ikRyong","2-1","","dom","S"],
+    ["2023-09-17","KeG League 2023 September","Quarterfinal","Busan","Gyeongbuk","2-1","","dom","S"]
   ]
 }

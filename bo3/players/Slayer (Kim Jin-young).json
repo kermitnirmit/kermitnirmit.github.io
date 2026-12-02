@@ -1,10 +1,13 @@
 {
   "player": "Slayer (Kim Jin-young)",
-  "generated": "2026-11-30",
+  "generated": "2026-12-02",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2023-08-20","KeG Championship 2023","Final","Busan","Jeonbuk","WW","r","dom","S"],
     ["2023-08-20","KeG Championship 2023","Semifinal","Busan","Gyeonggi","WLW","r","dom","S"],
+    ["2023-09-17","KeG League 2023 September","Semifinal","Busan","Daejeon","WW","r","dom","S"],
+    ["2023-10-09","KeG League 2023 October","Quarterfinal","Busan","Gwangju","WW","r","dom","S"],
+    ["2023-10-09","KeG League 2023 October","Semifinal","Busan","Daejeon","WW","r","dom","S"],
     ["2023-12-09","KeG League 2023 Championship","Semifinal","Busan","Daejeon","WW","r","dom","S"],
     ["2024-01-15","LCK CL 2024 Spring","","Gen.G Global Academy","Nongshim Esports Academy","LL","","dom","S"],
     ["2024-01-18","LCK CL 2024 Spring","","Gen.G Global Academy","DRX Challengers","LWL","","dom","S"],
@@ -113,5 +116,7 @@
     ["2026-08-19","LCK CL 2026 Rounds 3-4","","BNK FEARX Youth","Hanwha Life Esports Challengers","WW","","dom","S"],
     ["2026-08-21","LCK CL 2026 Rounds 3-4","","BNK FEARX Youth","Gen.G Global Academy","WW","","dom","S"]
   ],
-  "unknown": []
+  "unknown": [
+    ["2023-09-17","KeG League 2023 September","Quarterfinal","Busan","Gyeongbuk","2-1","","dom","S"]
+  ]
 }

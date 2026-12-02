@@ -1,9 +1,11 @@
 {
   "player": "Haetae",
-  "generated": "2026-10-23",
+  "generated": "2026-12-02",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2023-06-03","LCK Academy Series 2023 1st Championship Playoffs","Semifinal","Hanwha Life Esports Academy","Dplus Kia Youth","LLL","","dom","S"],
+    ["2023-08-20","KeG League 2023 October","Final","Gyeonggi","Busan","LWWW","r","dom","S"],
+    ["2023-12-10","KeG League 2023 Championship","Final","Gyeonggi","Busan","LLWL","r","dom","S"],
     ["2025-02-17","LCK CL 2025 Kickoff","Playoffs Round 1","T1 Esports Academy","OKSavingsBank BRION Challengers","WWLW","","dom","S"],
     ["2025-02-18","LCK CL 2025 Kickoff","Playoffs Round 2","T1 Esports Academy","DRX Challengers","LWWLW","","dom","S"],
     ["2025-02-24","LCK CL 2025 Kickoff","Playoffs Round 3","T1 Esports Academy","KT Rolster Challengers","LWLL","","dom","S"],

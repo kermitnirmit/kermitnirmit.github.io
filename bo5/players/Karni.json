@@ -1,0 +1,32 @@
+{
+  "player": "Karni",
+  "generated": "2026-12-02",
+  "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
+  "series": [
+    ["2022-04-11","Prime League 2nd Division 2022 Spring Playoffs","Round 2","No Need Orga","Hertha BSC eSport","WLLWW","","dom","S"],
+    ["2022-04-18","Prime League 2nd Division 2022 Spring Playoffs","Final","No Need Orga","Hertha BSC eSport","LLL","","dom","S"],
+    ["2022-08-08","Prime League 2nd Division 2022 Summer Playoffs","Round 1","No Need Orga","KIT SC SmartWe","WLWW","","dom","S"],
+    ["2022-08-15","Prime League 2nd Division 2022 Summer Playoffs","Round 2","No Need Orga","Sprout (German Team)","WWLLW","","dom","S"],
+    ["2022-08-18","Prime League 2nd Division 2022 Summer Playoffs","Semifinal","No Need Orga","Eintracht Frankfurt","LWLWW","","dom","S"],
+    ["2022-08-23","Prime League 2nd Division 2022 Summer Playoffs","Final","No Need Orga","Hertha BSC eSport","WLLWW","","dom","S"],
+    ["2022-09-24","Prime League 1st Division 2023 Promotion","Round 2","No Need Orga","WAVE Esports","LWLL","","dom","S"],
+    ["2022-09-27","Prime League 1st Division 2023 Promotion","Round 2","No Need Orga","Hertha BSC eSport","LLWWW","","dom","S"],
+    ["2023-09-22","Drututt Ultimate Showdown","Round 1","No Need Orga","Pozdrowienia do Więzienia","LWLWW","","dom","S"],
+    ["2023-09-23","Drututt Ultimate Showdown","Round 2","No Need Orga","Lose in Peace","LWLL","","dom","S"],
+    ["2023-09-24","Drututt Ultimate Showdown","Final","No Need Orga","Lose in Peace","LWWW","","dom","S"],
+    ["2023-09-24","Drututt Ultimate Showdown","Round 2","No Need Orga","Pozdrowienia do Więzienia","WWLW","","dom","S"],
+    ["2024-06-14","NNO Cup Season 1","Round 1","Team Karni","Team Dealersz","LLL","r","dom","S"],
+    ["2024-07-04","VININE Summer Face-Off 2024","Round 4","Team NoWay","Team Midbeast","WWLW","","dom","S"],
+    ["2024-07-12","VININE Summer Face-Off 2024","Grand Final","Team NoWay","Team Agurin","LLL","","dom","S"],
+    ["2024-11-29","NNO Cup Season 2","Round 2","No Need Orga","Los Ratones","LLWL","","dom","S"],
+    ["2024-12-02","NNO Cup Season 2","Round 2","No Need Orga","Los Guarros","LWLL","","dom","S"],
+    ["2025-12-13","Prime League 2nd Division 2026 Fall Relegation","Round 4","No Need Orga","Kanji Esports","WWW","r","dom","S"],
+    ["2025-12-14","Prime League 2nd Division 2026 Fall Relegation","Round 5","No Need Orga","Esport Factory","WWW","r","dom","S"],
+    ["2026-12-01","Prime League 2nd Division 2027 Fall Relegation","Decider","No Need Orga","MT1 Esports","LLL","","dom","S"]
+  ],
+  "unknown": [
+    ["2026-04-11","Prime League 2nd Division 2026 Winter Relegation","Round 4","No Need Orga","Black Lion","3-2","","dom","S"],
+    ["2026-04-12","Prime League 2nd Division 2026 Winter Relegation","Round 5","No Need Orga","PvB (Swiss Team)","1-3","","dom","S"],
+    ["2026-04-14","Prime League 2nd Division 2026 Winter Relegation","Round 6","No Need Orga","LOOKSMAXXER","1-3","","dom","S"]
+  ]
+}
