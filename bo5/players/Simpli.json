@@ -1,6 +1,6 @@
 {
   "player": "Simpli",
-  "generated": "2026-10-23",
+  "generated": "2026-12-03",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2022-08-01","LFL Division 2 2022 Summer Playoffs","Round 1","Atletec","PCS Taran","WLLL","","dom","S"],
@@ -23,7 +23,8 @@
     ["2026-03-04","NLC 2026 Winter Playoffs","Round 1","Arctic Pandas","DMG Esports","WWW","","dom","S"],
     ["2026-03-07","NLC 2026 Winter Playoffs","Final","Arctic Pandas","Verdant","LLL","","dom","S"],
     ["2026-09-07","NLC 2026 Summer Split","Round 4","Arctic Pandas","Ruddy Corporation","LLL","","dom","S"],
-    ["2026-09-14","NLC 2026 Summer Split","Round 4","Arctic Pandas","Verdant","LLL","","dom","S"]
+    ["2026-09-14","NLC 2026 Summer Split","Round 4","Arctic Pandas","Verdant","LLL","","dom","S"],
+    ["2026-12-02","Legends Premier League Season 5","Quarterfinal","Arctic Pandas","regnum4games","WWW","r","dom","S"]
   ],
   "unknown": [
     ["2020-04-18","Nordic League 2020 Spring Playoffs","Final","NYYRIKKI","Absolved Denmark","2-3","","dom",""]

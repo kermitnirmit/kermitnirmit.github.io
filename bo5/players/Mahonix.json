@@ -1,6 +1,6 @@
 {
   "player": "Mahonix",
-  "generated": "2026-10-23",
+  "generated": "2026-12-03",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2022-03-02","Dutch College League Premier League Season 7 Playoffs","Round 1","Blueshell Goombastompers","Erasmus Esports OMEN","LLL","r","dom","S"],
@@ -28,7 +28,8 @@
     ["2026-08-20","Arabian League 2026 Summer Playoffs","Play-Ins","Pyramid IV Esports","Disruptors","LWWW","","dom","S"],
     ["2026-08-26","Arabian League 2026 Summer Playoffs","Play-Ins","Pyramid IV Esports","GnG Amazigh","WWW","","dom","S"],
     ["2026-09-14","Arabian League 2026 Summer Playoffs","Round 1","Pyramid IV Esports","Baam Esports","LWLWW","","dom","S"],
-    ["2026-09-16","Arabian League 2026 Summer Playoffs","Round 2","Pyramid IV Esports","JSK Esports","LLL","","dom","S"]
+    ["2026-09-16","Arabian League 2026 Summer Playoffs","Round 2","Pyramid IV Esports","JSK Esports","LLL","","dom","S"],
+    ["2026-12-02","Legends Premier League Season 5","Quarterfinal","regnum4games","Arctic Pandas","LLL","r","dom","S"]
   ],
   "unknown": [
     ["2022-02-23","Dutch College League Premier League Season 7 Playoffs","Round 1","Blueshell Goombastompers","DSEA Red","2-3","","dom","S"],

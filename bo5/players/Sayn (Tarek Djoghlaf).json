@@ -1,0 +1,28 @@
+{
+  "player": "Sayn (Tarek Djoghlaf)",
+  "generated": "2026-12-03",
+  "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
+  "series": [
+    ["2024-03-27","Arabian League 2nd Division 2024 Spring Playoffs","Round 1","Twareg Esports","Team VDS","WWLW","","dom","S"],
+    ["2024-04-02","Arabian League 2nd Division 2024 Spring Playoffs","Semifinal","Twareg Esports","Baam Esports","WWW","","dom","S"],
+    ["2024-04-03","Arabian League 2nd Division 2024 Spring Playoffs","Final","Twareg Esports","Fog Esports","WWW","","dom","S"],
+    ["2024-09-19","Coupe de France 2024","Round 2","Le Pouvoir de l'Amitié","Solary","LLL","","dom","S"],
+    ["2024-12-13","Tunisian Super League 2024 Season","Semifinal","Thysdrus Esports Black","Simplicity Esports (Tunisian Team)","WWW","r","dom","S"],
+    ["2024-12-27","Tunisian Super League 2024 Season","Final","Thysdrus Esports Black","GnG Amazigh","LLL","r","dom","S"],
+    ["2025-03-02","LFL Division 2 2025 Winter Playoffs","Round 1","IziDream","Team Valiant","LLWWW","","dom","S"],
+    ["2025-03-08","LFL Division 2 2025 Winter Playoffs","Round 2","IziDream","Project Conquerors","LWWLL","","dom","S"],
+    ["2025-09-06","LFL Division 2 2025 Summer Playoffs","Round 1","IziDream","Esprit Shōnen","LWWLL","","dom","S"],
+    ["2025-09-13","LFL Division 2 2025 Summer Playoffs","Round 2","IziDream","Project Conquerors","WWW","","dom","S"],
+    ["2025-09-14","LFL Division 2 2025 Summer Playoffs","Final","IziDream","Esprit Shōnen","LLL","","dom","S"],
+    ["2026-03-30","Arabian League 2026 Spring Promotion","Round 1","Super Stars","NextGeneration Esports","WWW","","dom","S"],
+    ["2026-04-01","Arabian League 2026 Spring Promotion","Round 2","Super Stars","JSK Esports","WWLW","","dom","S"],
+    ["2026-05-13","Arabian League 2026 Spring Playoffs","Round 1","FN Esports","Dragons Esports","WWW","","dom","S"],
+    ["2026-05-20","Arabian League 2026 Spring Playoffs","Round 2","FN Esports","Baam Esports","LWWW","","dom","S"],
+    ["2026-05-21","Arabian League 2026 Spring Playoffs","Final","FN Esports","Anubis Gaming","LLL","","dom","S"],
+    ["2026-09-09","NLC 2026 Summer Split","Round 3","Verdant","Deer Gaming","LWWW","","dom","S"],
+    ["2026-09-14","NLC 2026 Summer Split","Round 4","Verdant","Arctic Pandas","WWW","","dom","S"],
+    ["2026-09-16","NLC 2026 Summer Split","Final","Verdant","Ruddy Corporation","WLLL","","dom","S"],
+    ["2026-12-02","Legends Premier League Season 5","Quarterfinal","Arctic Pandas","regnum4games","WWW","r","dom","S"]
+  ],
+  "unknown": []
+}
