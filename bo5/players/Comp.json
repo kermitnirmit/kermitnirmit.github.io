@@ -1,6 +1,6 @@
 {
   "player": "Comp",
-  "generated": "2026-11-29",
+  "generated": "2026-12-04",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2018-04-02","Gamers Assembly 2018","Grand Final","Team-LDLC","GamersOrigin","LLL","r","dom",""],
@@ -28,7 +28,8 @@
     ["2025-09-11","LFL 2025 Summer Playoffs","Semifinal","Gentle Mates","Karmine Corp Blue","WWLLL","","dom","S"],
     ["2025-10-12","EMEA Masters 2025 Summer Main Event","Round of 16","Gentle Mates","ROSSMANN Centaurs","LWLL","","dom","S"],
     ["2026-02-25","LFL 2026 Invitational","Round 1","Joblife","TLN Pirates","WWLLL","","dom","S"],
-    ["2026-11-28","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","WLGaming Esports","Gamespace Mediterranean College Esports","WWW","","dom","S"]
+    ["2026-11-28","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","WLGaming Esports","Gamespace Mediterranean College Esports","WWW","","dom","S"],
+    ["2026-12-03","Legends Premier League Season 5","Quarterfinal","WLGaming Esports","Forsaken (Polish Team)","WLWW","r","dom","S"]
   ],
   "unknown": [
     ["2017-07-05","League Greek Championship Season 2 Playoffs","Semifinal","Greek Regenesis","Different Dimension","3-1","","dom",""],

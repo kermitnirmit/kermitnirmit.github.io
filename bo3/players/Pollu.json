@@ -1,8 +1,12 @@
 {
   "player": "Pollu",
-  "generated": "2026-10-25",
+  "generated": "2026-12-04",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
+    ["2021-09-19","LCK Academy Series 2021 September","Elimination Round 1","Fredit BRION Rookies","SGA TURTLE","WW","r","dom","S"],
+    ["2021-09-19","LCK Academy Series 2021 September","Qualifying","Fredit BRION Rookies","Invisible Jewel Gaming Victory","WW","r","dom","S"],
+    ["2021-10-17","LCK Academy Series 2021 October","Elimination Round 1","Fredit BRION Rookies","SGA (Korean Team)","WW","r","dom","S"],
+    ["2021-10-17","LCK Academy Series 2021 October","Qualifying","Fredit BRION Rookies","FEG (Korean Team)","LL","r","dom","S"],
     ["2022-01-29","LCK Academy Series 2022 January","Round of 16","Fredit BRION Rookies","Kwangdong Freecs Academy B","LL","r","dom","S"],
     ["2022-02-26","LCK Academy Series 2022 February","Round of 16","Fredit BRION Rookies","RIO (Korean Team)","LL","r","dom","S"],
     ["2022-03-27","LCK Academy Series 2022 March","Semifinal","Fredit BRION Rookies","Nongshim RedForce Academy","LL","r","dom","S"],
@@ -145,6 +149,7 @@
     ["2026-08-19","LCK CL 2026 Rounds 3-4","","KT Rolster Challengers","T1 Esports Academy","LWL","","dom","S"]
   ],
   "unknown": [
+    ["2021-09-25","LCK Academy Series 2021 September","Round of 16","Fredit BRION Rookies","SGA (Korean Team)","1-2","","dom","S"],
     ["2022-03-26","LCK Academy Series 2022 March","Quarterfinal","Fredit BRION Rookies","TCF (Koran Team)","2-1","","dom","S"],
     ["2022-03-26","LCK Academy Series 2022 March","Round of 16","Fredit BRION Rookies","Shadow Battlica","2-1","","dom","S"]
   ]

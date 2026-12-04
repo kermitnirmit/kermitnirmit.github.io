@@ -1,6 +1,6 @@
 {
   "player": "whiteinn",
-  "generated": "2026-10-23",
+  "generated": "2026-12-04",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-03-15","Esports Balkan League Season 6 Playoffs","Semifinal","Energypot Wizards","Elementaries Esport Club","WWLW","","dom","S"],
@@ -40,7 +40,8 @@
     ["2025-06-19","EMEA Masters 2025 Spring","Semifinal","Barça eSports","Karmine Corp Blue","WLWW","","dom","S"],
     ["2025-06-21","EMEA Masters 2025 Spring","Final","Barça eSports","Los Ratones","LLL","","dom","S"],
     ["2025-08-30","Superliga Domino's 2025 Final Four","Semifinal","Barça eSports","GIANTX PRIDE","LWLL","","dom","S"],
-    ["2025-10-12","EMEA Masters 2025 Summer Main Event","Round of 16","Barça eSports","Galions","LWWLL","","dom","S"]
+    ["2025-10-12","EMEA Masters 2025 Summer Main Event","Round of 16","Barça eSports","Galions","LWWLL","","dom","S"],
+    ["2026-12-03","Legends Premier League Season 5","Quarterfinal","Forsaken (Polish Team)","WLGaming Esports","LWLL","r","dom","S"]
   ],
   "unknown": [
     ["2019-10-12","Greek Legends League 2019 Winter Qualifiers","Qualifier","Reformed Gaming","Better Jungler Wins","2-3","","dom","S"]
