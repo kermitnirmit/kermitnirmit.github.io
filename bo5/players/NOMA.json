@@ -1,6 +1,6 @@
 {
   "player": "NOMA",
-  "generated": "2026-10-23",
+  "generated": "2026-12-05",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2019-03-24","LPLOL 2nd Division 2019 Spring Playoffs","Final","SAMCLAN Esports Club","GeekCase eSports","WWW","r","dom",""],
@@ -34,7 +34,8 @@
     ["2024-07-20","LPLOL 2024 Summer Playoffs","Final","EGN Esports","GTZ Esports","LWLWL","","dom","S"],
     ["2025-05-22","LPLOL 2025 Spring Playoffs","Semifinal","For The Win Esports","Odivelas Sports Club","LLWWW","","dom","S"],
     ["2025-05-23","LPLOL 2025 Spring Playoffs","Final","For The Win Esports","FlameHard","LLL","","dom","S"],
-    ["2026-09-02","LPLOL 2026 Summer Split","Quarterfinal","Francesinhas","Otter Side","WLLL","","dom","S"]
+    ["2026-09-02","LPLOL 2026 Summer Split","Quarterfinal","Francesinhas","Otter Side","WLLL","","dom","S"],
+    ["2026-12-05","Legends Premier League Season 5","Quarterfinal","Francesinhas","Colossal Gaming","LLL","r","dom","S"]
   ],
   "unknown": [
     ["2025-05-15","LPLOL 2025 Spring Playoffs","Round 1","For The Win Esports","FlameHard","1-3","LWL","dom","S"]

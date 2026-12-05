@@ -1,6 +1,6 @@
 {
   "player": "Heroic",
-  "generated": "2026-10-23",
+  "generated": "2026-12-05",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2019-10-13","Dreamcup 2019 Portugal Season 3","Final","EGN Esports Academy","Dynamic Elements Calamity","WWW","r","dom",""],
@@ -34,7 +34,8 @@
     ["2026-05-19","Hellenic Legends League 2026 Summer Promotion","Promotion","Paranormal Invaders","ALMO Players","LLWL","","dom","S"],
     ["2026-08-26","LPLOL 2026 Summer Split","Quarterfinal","Bubliki","Hyperion (Portuguese Team)","LWWW","","dom","S"],
     ["2026-09-07","LPLOL 2026 Summer Split","Semifinal","Bubliki","Otter Side","WLLL","","dom","S"],
-    ["2026-09-10","LPLOL 2026 Summer Split","Third-Place Match","Bubliki","Dominion Goblins","LWLWW","","dom","S"]
+    ["2026-09-10","LPLOL 2026 Summer Split","Third-Place Match","Bubliki","Dominion Goblins","LWLWW","","dom","S"],
+    ["2026-12-04","Legends Premier League Season 5","Quarterfinal","Sawadika","Valerion","LWLL","r","dom","S"]
   ],
   "unknown": [
     ["2025-05-15","LPLOL 2025 Spring Playoffs","Round 1","FlameHard","For The Win Esports","3-1","WLW","dom","S"]

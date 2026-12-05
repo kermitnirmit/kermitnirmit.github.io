@@ -1,6 +1,6 @@
 {
   "player": "Mindrago",
-  "generated": "2026-10-23",
+  "generated": "2026-12-05",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-07-29","Dutch League 2021 Summer Playoffs","Round 1","mCon LG UltraGear","Team THRLL","LWWW","","dom","S"],
@@ -22,7 +22,8 @@
     ["2023-09-28","Coupe de France 2023","Round 2","MS Company","BK ROG Esports","LLL","","dom","S"],
     ["2024-03-14","LPLOL 2024 Spring Playoffs","Round 1","EGN Esports","GTZ Esports","LWWW","","dom","S"],
     ["2024-04-05","LPLOL 2024 Spring Playoffs","Final","EGN Esports","GTZ Esports","WWW","","dom","S"],
-    ["2026-09-02","LPLOL 2026 Summer Split","Quarterfinal","Francesinhas","Otter Side","WLLL","","dom","S"]
+    ["2026-09-02","LPLOL 2026 Summer Split","Quarterfinal","Francesinhas","Otter Side","WLLL","","dom","S"],
+    ["2026-12-05","Legends Premier League Season 5","Quarterfinal","Francesinhas","Colossal Gaming","LLL","r","dom","S"]
   ],
   "unknown": []
 }
