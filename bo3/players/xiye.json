@@ -1,6 +1,6 @@
 {
   "player": "xiye",
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2013-05-22","StarsWar 8 Chinese Qualifier","Round 1","Team WE Academy","TongFu","WW","r","dom",""],
@@ -205,7 +205,8 @@
     ["2026-03-25","Uzi Cup","","Le Tian Gaming","Omnipotence","LL","r","dom","S"],
     ["2026-03-26","Uzi Cup","","Le Tian Gaming","CS","LL","r","dom","S"],
     ["2026-03-27","Uzi Cup","","Le Tian Gaming","LUG","WW","r","dom","S"],
-    ["2026-12-05","League of Legends Caster &amp; Host Championship 2026","","WE Gold","Gaozi Black Sword","LL","","dom","S"]
+    ["2026-12-05","League of Legends Caster &amp; Host Championship 2026","","WE Gold","Gaozi Black Sword","LL","","dom","S"],
+    ["2026-12-06","League of Legends Caster &amp; Host Championship 2026","","WE Gold","WR Boys","LL","","dom","S"]
   ],
   "unknown": [
     ["2013-06-15","World GameMaster Tournament 2013","Round 1","Team WE Academy","CC Club","2-1","","dom",""],

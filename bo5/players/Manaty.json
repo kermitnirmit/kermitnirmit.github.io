@@ -1,6 +1,6 @@
 {
   "player": "Manaty",
-  "generated": "2026-12-04",
+  "generated": "2026-12-06",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-06-17","Underdogs 2020","Quarterfinal","Solary","GamersOrigin","LWLL","","dom","S"],
@@ -24,7 +24,8 @@
     ["2025-09-03","Hellenic Legends League 2025 Season Finals","Semifinal","Team Phantasma","Team Paradox","WWW","","dom","S"],
     ["2025-09-14","Hellenic Legends League 2025 Season Finals","Final","Team Phantasma","Gamespace Mediterranean College Esports","WWW","","dom","S"],
     ["2026-11-28","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","WLGaming Esports","Gamespace Mediterranean College Esports","WWW","","dom","S"],
-    ["2026-12-03","Legends Premier League Season 5","Quarterfinal","WLGaming Esports","Forsaken (Polish Team)","WLWW","r","dom","S"]
+    ["2026-12-03","Legends Premier League Season 5","Quarterfinal","WLGaming Esports","Forsaken (Polish Team)","WLWW","r","dom","S"],
+    ["2026-12-05","Hellenic Legends League 2026 Super Cup","Stage 2 Round 2","WLGaming Esports","Valerion","LLWL","","dom","S"]
   ],
   "unknown": []
 }

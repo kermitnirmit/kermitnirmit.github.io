@@ -1,0 +1,28 @@
+{
+  "player": "Poro (Francesco Serratore)",
+  "generated": "2026-12-06",
+  "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
+  "series": [
+    ["2025-03-14","Prime League 2nd Division 2025 Spring Playoffs","Round 1","TeamOrangeGaming Academy","Footprint Gaming","WWW","","dom","S"],
+    ["2025-03-20","Prime League 2nd Division 2025 Spring Playoffs","Round 2","TeamOrangeGaming Academy","All for One Gaming","LLL","","dom","S"],
+    ["2025-03-28","Prime League 2nd Division 2025 Spring Playoffs","Round 2","TeamOrangeGaming Academy","A One Man Army Prime","WWW","","dom","S"],
+    ["2025-04-03","Prime League 2nd Division 2025 Spring Playoffs","Round 3","TeamOrangeGaming Academy","Footprint Gaming","LWLL","","dom","S"],
+    ["2025-07-07","Prime League 2nd Division 2025 Summer Playoffs","Round 1","TeamOrangeGaming Academy","Spongecord prime","WWW","","dom","S"],
+    ["2025-07-09","Prime League 2nd Division 2025 Summer Playoffs","Round 2","TeamOrangeGaming Academy","Könige der Meere","LLL","","dom","S"],
+    ["2025-08-03","Prime League 2nd Division 2025 Season Finals","Round 1","TeamOrangeGaming Academy","Footprint Gaming","LLWL","","dom","S"],
+    ["2025-08-09","Prime League 2nd Division 2025 Season Finals","Round 1","TeamOrangeGaming Academy","All for One Gaming","LLWL","","dom","S"],
+    ["2025-11-24","Prime League 2nd Division 2026 Fall Playoffs","Round 1","All for One Gaming","VfB eSports","LLL","","dom","S"],
+    ["2025-11-28","Prime League 2nd Division 2026 Fall Playoffs","Round 1","All for One Gaming","TeamOrangeGaming Academy","WWLW","","dom","S"],
+    ["2025-12-01","Prime League 2nd Division 2026 Fall Playoffs","Round 2","All for One Gaming","6GPA","LLWL","","dom","S"],
+    ["2026-02-16","Prime League 2nd Division 2026 Winter Playoffs","Decider","Babos Gaming","NICE GUYS","LWLL","","dom","S"],
+    ["2026-06-16","Prime League 2nd Division 2026 Spring Playoffs","Round 3","Babos Gaming","MT1 Esports","LLWWW","","dom","S"],
+    ["2026-06-18","Prime League 2nd Division 2026 Spring Playoffs","Round 4","Babos Gaming","All for One Gaming","WLLWL","","dom","S"],
+    ["2026-07-24","Prime League 2nd Division 2026 Season Finals","Round 1","Babos Gaming","MT1 Esports","WLWW","","dom","S"],
+    ["2026-07-26","Prime League 2nd Division 2026 Season Finals","Round 2","Babos Gaming","All for One Gaming","LWLWL","","dom","S"],
+    ["2026-07-31","Prime League 2nd Division 2026 Season Finals","Round 2","Babos Gaming","DKB XPERION NXT","LLL","","dom","S"],
+    ["2026-08-03","Prime League 2nd Division 2026 Season Finals","Round 2","Babos Gaming","Reveal Multigaming","LWWLL","p","dom","S"],
+    ["2026-11-28","Prime League 2nd Division 2027 Fall Playoffs","Round 1","Babos Gaming","VfB eSports","WLLL","","dom","S"],
+    ["2026-12-05","Prime League 2nd Division 2027 Fall Playoffs","Round 1","Babos Gaming","regnum4games","WLWW","","dom","S"]
+  ],
+  "unknown": []
+}

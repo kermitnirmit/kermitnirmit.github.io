@@ -1,6 +1,6 @@
 {
   "player": "Sojo",
-  "generated": "2026-12-03",
+  "generated": "2026-12-06",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2024-03-14","Hitpoint 2nd Division Challengers 2024 Spring Playoffs","Round 1","Delta Syndicate","H3ARTS","WWW","","dom","S"],
@@ -29,7 +29,8 @@
     ["2026-09-18","LIT 2026 Summer Playoffs","Semifinal","Colossal Gaming","Team Aqua ASD","WWW","","dom","S"],
     ["2026-09-19","LIT 2026 Summer Playoffs","Final","Colossal Gaming","HMBLE","LLL","","dom","S"],
     ["2026-11-29","Prime League 2nd Division 2027 Fall Playoffs","Decider","regnum4games","AceGaming","WWW","","dom","S"],
-    ["2026-12-02","Legends Premier League Season 5","Quarterfinal","regnum4games","Arctic Pandas","LLL","r","dom","S"]
+    ["2026-12-02","Legends Premier League Season 5","Quarterfinal","regnum4games","Arctic Pandas","LLL","r","dom","S"],
+    ["2026-12-05","Prime League 2nd Division 2027 Fall Playoffs","Round 1","regnum4games","Babos Gaming","LWLL","","dom","S"]
   ],
   "unknown": []
 }

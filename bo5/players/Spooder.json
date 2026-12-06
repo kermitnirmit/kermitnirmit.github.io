@@ -1,6 +1,6 @@
 {
   "player": "Spooder",
-  "generated": "2026-12-04",
+  "generated": "2026-12-06",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2022-08-07","NLC 2nd Division 2022 Summer Playoffs","Round 1","Domino esports","UniQ Esports Club","LLL","","dom","S"],
@@ -23,7 +23,8 @@
     ["2026-10-06","EMEA Masters 2026 Summer Main Event","Round of 16","TLN Pirates","Bushido Wildcats","WWW","","dom","S"],
     ["2026-10-09","EMEA Masters 2026 Summer Main Event","Quarterfinal","TLN Pirates","Movistar KOI Fénix","LLWL","","dom","S"],
     ["2026-11-28","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","WLGaming Esports","Gamespace Mediterranean College Esports","WWW","","dom","S"],
-    ["2026-12-03","Legends Premier League Season 5","Quarterfinal","WLGaming Esports","Forsaken (Polish Team)","WLWW","r","dom","S"]
+    ["2026-12-03","Legends Premier League Season 5","Quarterfinal","WLGaming Esports","Forsaken (Polish Team)","WLWW","r","dom","S"],
+    ["2026-12-05","Hellenic Legends League 2026 Super Cup","Stage 2 Round 2","WLGaming Esports","Valerion","LLWL","","dom","S"]
   ],
   "unknown": []
 }
