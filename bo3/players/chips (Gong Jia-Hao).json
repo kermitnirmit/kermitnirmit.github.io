@@ -1,8 +1,9 @@
 {
   "player": "chips (Gong Jia-Hao)",
-  "generated": "2026-10-25",
+  "generated": "2026-12-07",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
+    ["2021-12-03","LPL Youth Academy 2021","LYA Finals","Wahaha Gaming","EQX","WLW","","dom","S"],
     ["2022-03-29","LDL 2022 Spring","","ThunderTalk Gaming Young","TWELVE","WLL","p","dom","S"],
     ["2023-04-20","LDL 2023 Split 2","","LGD Gaming Young Team","MAX (Chinese Team)","LWW","","dom","S"],
     ["2023-04-22","LDL 2023 Split 2","","LGD Gaming Young Team","Oh My Dream","LL","","dom","S"],

@@ -1,6 +1,6 @@
 {
   "player": "Diplex",
-  "generated": "2026-11-29",
+  "generated": "2026-12-07",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-03-17","LFL 2021 Spring Playoffs","Round 1","Vitality.Bee","GameWard","LWWW","","dom","S"],
@@ -40,7 +40,8 @@
     ["2026-09-07","Prime League 1st Division 2027 Promotion","Round 1","All for One Gaming","Eintracht Frankfurt","WWLLL","","dom","S"],
     ["2026-09-15","Prime League 1st Division 2027 Promotion","Round 1","All for One Gaming","VfB eSports","WWLW","","dom","S"],
     ["2026-09-17","Prime League 1st Division 2027 Promotion","Round 2","All for One Gaming","Eintracht Frankfurt","WWLLL","","dom","S"],
-    ["2026-11-28","Prime League 2nd Division 2027 Fall Playoffs","Round 1","VfB eSports","Babos Gaming","LWWW","","dom","S"]
+    ["2026-11-28","Prime League 2nd Division 2027 Fall Playoffs","Round 1","VfB eSports","Babos Gaming","LWWW","","dom","S"],
+    ["2026-12-06","Prime League 2nd Division 2027 Fall Playoffs","Round 3","VfB eSports","DKB XPERION NXT","WWLW","","dom","S"]
   ],
   "unknown": []
 }

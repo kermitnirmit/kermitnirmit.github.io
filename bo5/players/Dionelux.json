@@ -1,0 +1,30 @@
+{
+  "player": "Dionelux",
+  "generated": "2026-12-07",
+  "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
+  "series": [
+    ["2024-03-29","TCL Division 2 2024 Winter Playoffs","Round 2","Lynch Esports","Phoenix Esports (Turkish Team)","LLWL","","dom","S"],
+    ["2024-04-02","TCL Division 2 2024 Winter Playoffs","Semifinal","Lynch Esports","NONAME (Turkish Team)","LWLL","","dom","S"],
+    ["2024-07-21","TCL Division 2 2024 Summer Playoffs","Round 1","Lynch Esports","NONAME (Turkish Team)","LLL","","dom","S"],
+    ["2024-09-02","TCL 2025 Promotion","Round 1","Lynch Esports","Galakticos","LLL","","dom","S"],
+    ["2024-09-05","TCL 2025 Promotion","Round 1","Lynch Esports","Comanchero Gaming","LLL","","dom","S"],
+    ["2025-02-07","LIT 2025 Winter Split","Playoffs Round 1","Underworld Esports","GMBLERS Esports","WWLLL","","dom","S"],
+    ["2025-02-14","LIT 2025 Winter Split","Playoffs Round 3","Underworld Esports","Axolotl","LLWWW","","dom","S"],
+    ["2025-02-21","LIT 2025 Winter Split","Semifinal","Underworld Esports","GMBLERS Esports","LLL","","dom","S"],
+    ["2025-05-31","LFL Division 2 2025 Spring Playoffs","Round 1","Project Conquerors","Esprit Shōnen","LLWL","","dom","S"],
+    ["2025-06-07","LFL Division 2 2025 Spring Playoffs","Round 2","Project Conquerors","Team Valiant","LWLL","","dom","S"],
+    ["2025-09-07","LFL Division 2 2025 Summer Playoffs","Round 1","Project Conquerors","Caldya Esport","WWW","","dom","S"],
+    ["2025-09-13","LFL Division 2 2025 Summer Playoffs","Round 2","Project Conquerors","IziDream","LLL","","dom","S"],
+    ["2025-09-17","LFL 2026 Promotion","Round 1","Project Conquerors","Team BDS Academy","LLL","","dom","S"],
+    ["2026-02-13","TCL 2026 Kickoff","Round 2","SU Esports","PCIFIC Esports","WLLWW","","dom","S"],
+    ["2026-02-20","TCL 2026 Kickoff","Round 3","SU Esports","Bushido Wildcats","WLWLL","","dom","S"],
+    ["2026-05-19","TCL 2026 Spring Playoffs","Round 1","BoostGate Esports","SU Esports","WLLL","","dom","S"],
+    ["2026-09-15","Arabian League 2026 Summer Playoffs","Round 2","JSK Esports","Anubis Gaming","LWLL","","dom","S"],
+    ["2026-09-16","Arabian League 2026 Summer Playoffs","Round 2","JSK Esports","Pyramid IV Esports","WWW","","dom","S"],
+    ["2026-09-17","Arabian League 2026 Summer Playoffs","Final","JSK Esports","Anubis Gaming","LLL","","dom","S"],
+    ["2026-12-06","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","Team Phantasma","Gamespace Mediterranean College Esports","WLWLW","","dom","S"]
+  ],
+  "unknown": [
+    ["2026-11-29","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","Team Phantasma","Valerion","1-3","LLL","dom","S"]
+  ]
+}

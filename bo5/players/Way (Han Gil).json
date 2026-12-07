@@ -1,6 +1,6 @@
 {
   "player": "Way (Han Gil)",
-  "generated": "2026-10-23",
+  "generated": "2026-12-07",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2022-03-22","LCK CL 2022 Spring Playoffs","Quarterfinal","KT Rolster Challengers","Kwangdong Freecs Challengers","WWLW","","dom","S"],
@@ -18,7 +18,7 @@
     ["2024-09-06","LCK CL 2024 Summer Playoffs","Final","KT Rolster Challengers","Dplus Kia Challengers","WWLW","","dom","S"],
     ["2024-09-18","Asia Star Challengers Invitational 2024","Round 1","KT Rolster Challengers","Dplus Kia Challengers","LWWW","r","dom","S"],
     ["2024-09-19","Asia Star Challengers Invitational 2024","Round 2","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","r","dom","S"],
-    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","r","dom","S"],
+    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","","dom","S"],
     ["2025-02-12","LCK 2025 Cup","Playoffs Round 1","KT Rolster","Nongshim RedForce","LLL","","dom","P"],
     ["2025-09-22","LCK CL 2025 Playoffs","Round 2","KT Rolster Challengers","DN Freecs Challengers","WWLW","","dom","S"],
     ["2025-09-25","LCK CL 2025 Playoffs","Round 4","KT Rolster Challengers","T1 Esports Academy","LWLWW","","dom","S"],

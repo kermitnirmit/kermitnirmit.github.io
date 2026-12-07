@@ -1,6 +1,6 @@
 {
   "player": "Nio",
-  "generated": "2026-11-28",
+  "generated": "2026-12-07",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-01-12","UEG League 2019 Winter Playoffs","Semifinal","Hanover Hounds","KIT SC White","LLL","r","dom",""],
@@ -40,7 +40,8 @@
     ["2026-08-15","Prime League 2nd Division 2026 Season Finals","Round 4","DKB XPERION NXT","MT1 Esports","WWW","","dom","S"],
     ["2026-08-17","Prime League 2nd Division 2026 Season Finals","Round 5","DKB XPERION NXT","PvB (Swiss Team)","WLWW","","dom","S"],
     ["2026-08-21","Prime League 2nd Division 2026 Season Finals","Round 6","DKB XPERION NXT","All for One Gaming","LLWWL","","dom","S"],
-    ["2026-11-27","Prime League 2nd Division 2027 Fall Playoffs","Round 1","DKB XPERION NXT","Hannover Esports e.V.","WWW","","dom","S"]
+    ["2026-11-27","Prime League 2nd Division 2027 Fall Playoffs","Round 1","DKB XPERION NXT","Hannover Esports e.V.","WWW","","dom","S"],
+    ["2026-12-06","Prime League 2nd Division 2027 Fall Playoffs","Round 3","DKB XPERION NXT","VfB eSports","LLWL","","dom","S"]
   ],
   "unknown": [
     ["2020-01-11","UEG League 2019 Winter Playoffs","Quarterfinal","Hanover Hounds","ESUG Ultimate Five Feeder","3-1","","dom",""],

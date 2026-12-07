@@ -1,6 +1,6 @@
 {
   "player": "Casting",
-  "generated": "2026-10-23",
+  "generated": "2026-12-07",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2024-04-01","LCK CL 2024 Spring Playoffs","Round 2","KT Rolster Challengers","Nongshim Esports Academy","WLWW","","dom","S"],
@@ -12,7 +12,7 @@
     ["2024-09-06","LCK CL 2024 Summer Playoffs","Final","KT Rolster Challengers","Dplus Kia Challengers","WWLW","","dom","S"],
     ["2024-09-18","Asia Star Challengers Invitational 2024","Round 1","KT Rolster Challengers","Dplus Kia Challengers","LWWW","r","dom","S"],
     ["2024-09-19","Asia Star Challengers Invitational 2024","Round 2","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","r","dom","S"],
-    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","r","dom","S"],
+    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","","dom","S"],
     ["2025-02-18","LCK CL 2025 Kickoff","Playoffs Round 2","KT Rolster Challengers","BNK FEARX Youth","WWLW","","dom","S"],
     ["2025-02-24","LCK CL 2025 Kickoff","Playoffs Round 3","KT Rolster Challengers","T1 Esports Academy","WLWW","","dom","S"],
     ["2025-02-27","LCK CL 2025 Kickoff","Final","KT Rolster Challengers","T1 Esports Academy","WWLW","","dom","S"],

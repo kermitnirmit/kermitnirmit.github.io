@@ -1,6 +1,6 @@
 {
   "player": "REAVER (Giannis Dimitrelis)",
-  "generated": "2026-11-29",
+  "generated": "2026-12-07",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2024-03-15","GL2D 2024 Spring Playoffs","Round 1","SINS Esports","Silent Revolution Gaming","WLWW","","dom","S"],
@@ -26,7 +26,8 @@
     ["2026-05-13","Hellenic Legends League 2026 Spring Playoffs","Semifinal","Team Phantasma","WLGaming Esports","LWLWL","","dom","S"],
     ["2026-08-27","Hellenic Legends League 2026 Summer Playoffs","Round 2","WLGaming Esports","Valerion","LLL","","dom","S"],
     ["2026-09-02","Hellenic Legends League 2026 Summer Playoffs","Round 2","WLGaming Esports","Team Phantasma","LLWL","","dom","S"],
-    ["2026-11-28","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","Gamespace Mediterranean College Esports","WLGaming Esports","LLL","","dom","S"]
+    ["2026-11-28","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","Gamespace Mediterranean College Esports","WLGaming Esports","LLL","","dom","S"],
+    ["2026-12-06","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","Gamespace Mediterranean College Esports","Team Phantasma","LWLWL","","dom","S"]
   ],
   "unknown": []
 }

@@ -1,6 +1,6 @@
 {
   "player": "NikoleX",
-  "generated": "2026-10-23",
+  "generated": "2026-12-07",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-01-12","Greek Legends League 2020 Spring Qualifiers","Qualifier","Gamespace Mediterranean College Esports","GameSenpai","WWW","r","dom","S"],
@@ -34,7 +34,8 @@
     ["2025-08-08","NLC 2025 Summer Playoffs","Round 2","Lundqvist Lightside","Bulldog Esports","WLWW","","dom","S"],
     ["2025-08-14","NLC 2025 Summer Playoffs","Round 3","Lundqvist Lightside","NORD Esports","LLL","","dom","S"],
     ["2026-04-11","Prime League 2nd Division 2026 Winter Relegation","Round 5","PvB (Swiss Team)","Hannover Esports e.V.","LLL","r","dom","S"],
-    ["2026-06-07","Prime League 2nd Division 2026 Spring Playoffs","Decider","PvB (Swiss Team)","DKB XPERION NXT","LWLL","","dom","S"]
+    ["2026-06-07","Prime League 2nd Division 2026 Spring Playoffs","Decider","PvB (Swiss Team)","DKB XPERION NXT","LWLL","","dom","S"],
+    ["2026-12-06","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","Team Phantasma","Gamespace Mediterranean College Esports","WLWLW","","dom","S"]
   ],
   "unknown": [
     ["2018-09-08","League Greek Championship Season 4 Playoffs","Semifinal","Gamespace eSports","WLGaming Esports","1-3","","dom",""],

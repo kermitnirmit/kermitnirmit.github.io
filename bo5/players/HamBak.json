@@ -1,6 +1,6 @@
 {
   "player": "HamBak",
-  "generated": "2026-10-23",
+  "generated": "2026-12-07",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-11-13","LCK Academy Series 2021 2nd Championship","Semifinal","Shadow Battlica","T1 Rookies","WLWW","","dom","S"],
@@ -18,7 +18,7 @@
     ["2024-09-06","LCK CL 2024 Summer Playoffs","Final","KT Rolster Challengers","Dplus Kia Challengers","WWLW","","dom","S"],
     ["2024-09-18","Asia Star Challengers Invitational 2024","Round 1","KT Rolster Challengers","Dplus Kia Challengers","LWWW","r","dom","S"],
     ["2024-09-19","Asia Star Challengers Invitational 2024","Round 2","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","r","dom","S"],
-    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","r","dom","S"],
+    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","","dom","S"],
     ["2024-12-08","LoL KeSPA Cup 2024","Final","OKSavingsBank BRION","Dplus Kia","WLWW","","dom","P"],
     ["2026-02-14","LCS 2026 Lock-In","Playoffs Round 1","Sentinels","Disguised","LWLWW","","dom","P"],
     ["2026-02-22","LCS 2026 Lock-In","Playoffs Round 2","Sentinels","Cloud9","LLL","","dom","P"],

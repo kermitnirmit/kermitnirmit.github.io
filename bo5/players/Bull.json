@@ -1,6 +1,6 @@
 {
   "player": "Bull",
-  "generated": "2026-10-23",
+  "generated": "2026-12-07",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-08-24","LCK CL 2021 Summer Playoffs","Semifinal","Afreeca Freecs Challengers","KT Rolster Challengers","WLWW","p","dom","S"],
@@ -14,7 +14,7 @@
     ["2024-09-17","Asia Star Challengers Invitational 2024","Round 1","Kwangdong Freecs Challengers","T1 Esports Academy","LWLWW","r","dom","S"],
     ["2024-09-19","Asia Star Challengers Invitational 2024","Round 2","Kwangdong Freecs Challengers","KT Rolster Challengers","LLL","r","dom","S"],
     ["2024-09-21","Asia Star Challengers Invitational 2024","Round 2","Kwangdong Freecs Challengers","Dplus Kia Challengers","WLWLW","r","dom","S"],
-    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","Kwangdong Freecs Challengers","KT Rolster Challengers","LLL","r","dom","S"],
+    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","Kwangdong Freecs Challengers","KT Rolster Challengers","LLL","","dom","S"],
     ["2024-11-03","Esports Championships East Asia 2024","Final","South Korea","China","LLWL","r","intl","S"],
     ["2025-02-17","LCK CL 2025 Kickoff","Playoffs Round 1","OKSavingsBank BRION Challengers","T1 Esports Academy","LLWL","","dom","S"],
     ["2026-02-21","CBLOL 2026 Cup","Round 4","LOUD","RED Canids","LWWW","","dom","P"],

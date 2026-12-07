@@ -1,6 +1,6 @@
 {
   "player": "Lancer",
-  "generated": "2026-10-23",
+  "generated": "2026-12-07",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2022-05-28","LCK Academy Series 2022 1st Championship Playoffs","Semifinal","Kwangdong Freecs Academy","Nongshim RedForce Academy","WLWLL","","dom","S"],
@@ -12,7 +12,7 @@
     ["2024-09-17","Asia Star Challengers Invitational 2024","Round 1","Kwangdong Freecs Challengers","T1 Esports Academy","LWLWW","r","dom","S"],
     ["2024-09-19","Asia Star Challengers Invitational 2024","Round 2","Kwangdong Freecs Challengers","KT Rolster Challengers","LLL","r","dom","S"],
     ["2024-09-21","Asia Star Challengers Invitational 2024","Round 2","Kwangdong Freecs Challengers","Dplus Kia Challengers","WLWLW","r","dom","S"],
-    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","Kwangdong Freecs Challengers","KT Rolster Challengers","LLL","r","dom","S"],
+    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","Kwangdong Freecs Challengers","KT Rolster Challengers","LLL","","dom","S"],
     ["2025-02-17","LCK CL 2025 Kickoff","Playoffs Round 1","DN Freecs Challengers","BNK FEARX Youth","LWLWL","","dom","S"],
     ["2025-09-01","LCK CL 2025 Season Play-In","Round 1","DN Freecs Challengers","Gen.G Global Academy","LLWWL","","dom","S"],
     ["2025-09-02","LCK CL 2025 Season Play-In","Round 1","DN Freecs Challengers","Hanwha Life Esports Challengers","LLWWW","","dom","S"],

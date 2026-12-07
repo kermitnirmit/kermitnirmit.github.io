@@ -1,6 +1,6 @@
 {
   "player": "Hype (Byeon Jeong-hyeon)",
-  "generated": "2026-10-23",
+  "generated": "2026-12-07",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2023-03-28","LCK CL 2023 Spring Playoffs","Round 2","KT Rolster Challengers","Dplus Kia Challengers","WWLW","","dom","S"],
@@ -16,7 +16,7 @@
     ["2024-09-06","LCK CL 2024 Summer Playoffs","Final","KT Rolster Challengers","Dplus Kia Challengers","WWLW","","dom","S"],
     ["2024-09-18","Asia Star Challengers Invitational 2024","Round 1","KT Rolster Challengers","Dplus Kia Challengers","LWWW","r","dom","S"],
     ["2024-09-19","Asia Star Challengers Invitational 2024","Round 2","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","r","dom","S"],
-    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","r","dom","S"],
+    ["2024-09-22","Asia Star Challengers Invitational 2024","Final","KT Rolster Challengers","Kwangdong Freecs Challengers","WWW","","dom","S"],
     ["2024-12-08","LoL KeSPA Cup 2024","Final","OKSavingsBank BRION","Dplus Kia","WLWW","","dom","P"],
     ["2025-09-03","LCK 2025 Season Play-In","Round 1","OKSavingsBank BRION","Nongshim RedForce","LLWWL","","dom","P"],
     ["2025-09-06","LCK 2025 Season Play-In","Round 1","OKSavingsBank BRION","Dplus Kia","LWLL","","dom","P"],
