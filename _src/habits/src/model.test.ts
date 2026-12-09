@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { dayToKey, keyToDay } from './date';
-import { bestStreaks, C_AUTO, C_NONE, C_YES, checkAt, computeStats, historyBuckets, scoreAt } from './model';
+import { bestStreaks, C_AUTO, C_NONE, C_YES, checkAt, computeStats, historyBuckets, nextCount, scoreAt } from './model';
 import { ENTRY_SKIP, ENTRY_YES, type Entries, type Habit } from './types';
 
 const T = keyToDay('2026-12-08');
 const habit = (p: Partial<Habit> = {}): Habit => ({
   id: 'h', name: 'H', question: '', notes: '', color: 0, type: 'yesno', freqNum: 1, freqDen: 1,
-  target: 1, targetType: 'atLeast', unit: '', archived: false, position: 0, createdAt: dayToKey(T - 100), ...p,
+  target: 1, targetType: 'atLeast', unit: '', tapCount: false, archived: false, position: 0, createdAt: dayToKey(T - 100), ...p,
 });
 const yes = (...offsets: number[]): Entries => Object.fromEntries(offsets.map((o) => [dayToKey(T - o), ENTRY_YES]));
 
@@ -43,6 +43,21 @@ describe('score', () => {
     const s = computeStats(habit({ type: 'number', freqDen: 7, target: 50 }), e, T);
     expect(scoreAt(s, T)).toBeGreaterThan(0.4);
     expect(checkAt(s, T)).toBe(C_YES);
+  });
+});
+
+describe('times-a-day habits', () => {
+  const brush = habit({ type: 'number', tapCount: true, target: 2, unit: 'times' });
+  it('tapping cycles 0 → 1 → 2 → empty', () => {
+    expect([nextCount(0, 2), nextCount(1, 2), nextCount(2, 2)]).toEqual([1, 2, null]);
+    expect(nextCount(5, 2)).toBeNull(); // over-target values (from long-press) also wrap
+  });
+  it('one of two gives half credit and is not done yet', () => {
+    const half = computeStats(brush, { [dayToKey(T)]: 1 }, T);
+    const full = computeStats(brush, { [dayToKey(T)]: 2 }, T);
+    expect(scoreAt(half, T)).toBeCloseTo(scoreAt(full, T) / 2, 9);
+    expect(checkAt(half, T)).toBe(C_NONE);
+    expect(checkAt(full, T)).toBe(C_YES);
   });
 });
 

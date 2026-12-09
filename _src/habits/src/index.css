@@ -210,6 +210,26 @@ a {
 .cell:active {
   background: var(--cell-empty);
 }
+.cell {
+  -webkit-touch-callout: none; /* no iOS callout on long-press */
+  -webkit-user-select: none;
+  user-select: none;
+}
+.tally {
+  display: flex;
+  gap: 4px;
+}
+.tally i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid var(--dim);
+}
+.tally-text {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--dim);
+}
 .cell.num {
   display: flex;
   flex-direction: column;

@@ -273,7 +273,7 @@ export function Calendar({
           ))}
         </svg>
       </div>
-      <p className="muted small">Tap a day to {isNum ? 'enter a value' : 'toggle it'}.</p>
+      <p className="muted small">Tap a day to {stats.habit.tapCount ? 'add one' : isNum ? 'enter a value' : 'toggle it'}.</p>
     </Card>
   );
 }

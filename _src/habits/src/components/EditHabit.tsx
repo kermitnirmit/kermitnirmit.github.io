@@ -5,6 +5,20 @@ import type { Habit, HabitType, TargetType } from '../types';
 import { Modal, Seg } from './ui';
 
 type FreqMode = 'daily' | 'weekly' | 'perWeek' | 'perMonth' | 'custom';
+/** What the editor offers. 'multi' is stored as a tap-to-count number habit. */
+type Kind = 'yesno' | 'multi' | 'number';
+
+const KIND_HELP: Record<Kind, string> = {
+  yesno: 'Did you do it today? e.g. meditate, take vitamins.',
+  multi: 'A few times a day, e.g. brush teeth morning and night. Tap once each time.',
+  number: 'How much? e.g. miles run, pages read, glasses of water.',
+};
+const NAME_HINT: Record<Kind, string> = { yesno: 'Exercise', multi: 'Brush teeth', number: 'Run' };
+const QUESTION_HINT: Record<Kind, string> = {
+  yesno: 'Did you exercise today?',
+  multi: 'Did you brush your teeth?',
+  number: 'How many miles did you run today?',
+};
 
 function deriveMode(num: number, den: number): FreqMode {
   if (num === 1 && den === 1) return 'daily';
@@ -23,7 +37,9 @@ function defaultColor(): number {
 const toInt = (s: string, lo: number, hi: number) => Math.min(hi, Math.max(lo, Math.round(Number(s) || lo)));
 
 export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => void }) {
-  const [type, setType] = useState<HabitType>(habit?.type ?? 'yesno');
+  const [kind, setKind] = useState<Kind>(habit ? (habit.tapCount ? 'multi' : habit.type) : 'yesno');
+  const type: HabitType = kind === 'yesno' ? 'yesno' : 'number';
+  const [times, setTimes] = useState(String(habit?.tapCount ? habit.target : 2));
   const [name, setName] = useState(habit?.name ?? '');
   const [question, setQuestion] = useState(habit?.question ?? '');
   const [notes, setNotes] = useState(habit?.notes ?? '');
@@ -51,7 +67,7 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
         freqDen = toInt(m, 1, 365);
         freqNum = toInt(n, 1, freqDen);
       }
-    } else freqDen = period;
+    } else if (kind === 'number') freqDen = period;
 
     const draft: HabitDraft = {
       name: name.trim(),
@@ -61,9 +77,10 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
       type,
       freqNum,
       freqDen,
-      target: type === 'number' ? Math.max(0, parseFloat(target.replace(',', '.')) || 0) : 1,
-      targetType,
-      unit: type === 'number' ? unit.trim() : '',
+      target: kind === 'multi' ? toInt(times, 1, 20) : kind === 'number' ? Math.max(0, parseFloat(target.replace(',', '.')) || 0) : 1,
+      targetType: kind === 'multi' ? 'atLeast' : targetType,
+      unit: kind === 'multi' ? 'times' : kind === 'number' ? unit.trim() : '',
+      tapCount: kind === 'multi',
     };
     if (habit) actions.updateHabit(habit.id, draft);
     else actions.addHabit(draft);
@@ -75,23 +92,22 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
       <form onSubmit={save}>
         {!habit && (
           <div className="field">
-            <Seg<HabitType>
-              value={type}
+            <Seg<Kind>
+              value={kind}
               options={[
                 ['yesno', 'Yes / No'],
+                ['multi', 'Times a day'],
                 ['number', 'Measurable'],
               ]}
-              onChange={setType}
+              onChange={setKind}
             />
-            <p className="muted small">
-              {type === 'yesno' ? 'Did you do it today? e.g. meditate, take vitamins.' : 'How much? e.g. miles run, pages read, glasses of water.'}
-            </p>
+            <p className="muted small">{KIND_HELP[kind]}</p>
           </div>
         )}
 
         <div className="field">
           <label htmlFor="h-name">Name</label>
-          <input id="h-name" autoFocus={!habit} value={name} onChange={(e) => setName(e.target.value)} placeholder={type === 'yesno' ? 'Exercise' : 'Run'} required />
+          <input id="h-name" autoFocus={!habit} value={name} onChange={(e) => setName(e.target.value)} placeholder={NAME_HINT[kind]} required />
         </div>
 
         <div className="field">
@@ -116,11 +132,17 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
             id="h-q"
             value={question}
             onChange={(e) => setQuestion(e.target.value)}
-            placeholder={type === 'yesno' ? 'Did you exercise today?' : 'How many miles did you run today?'}
+            placeholder={QUESTION_HINT[kind]}
           />
         </div>
 
-        {type === 'yesno' ? (
+        {kind === 'multi' && (
+          <div className="field">
+            <label htmlFor="h-times">Times per day</label>
+            <input id="h-times" inputMode="numeric" value={times} onChange={(e) => setTimes(e.target.value)} required />
+          </div>
+        )}
+        {kind === 'yesno' && (
           <div className="field">
             <label htmlFor="h-freq">Frequency</label>
             <select id="h-freq" value={mode} onChange={(e) => setMode(e.target.value as FreqMode)}>
@@ -143,7 +165,8 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
               </div>
             )}
           </div>
-        ) : (
+        )}
+        {kind === 'number' && (
           <>
             <div className="field">
               <label>Target</label>

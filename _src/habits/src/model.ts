@@ -205,8 +205,19 @@ export function frequencyByMonth(s: Stats): Map<Day, number[]> {
   return out;
 }
 
+/** Next value when tapping a tap-to-count day: 0 → 1 → … → target → empty (null). */
+export function nextCount(current: number, target: number): number | null {
+  const max = Math.max(1, Math.round(target));
+  const next = Math.floor(current) + 1;
+  return next > max ? null : next;
+}
+
 export function freqLabel(h: Habit): string {
   const { freqNum: n, freqDen: d } = h;
+  if (h.tapCount) {
+    const t = Math.round(h.target);
+    return t === 1 ? 'Once a day' : `${t} times a day`;
+  }
   if (h.type === 'number') {
     const per = d === 1 ? 'per day' : d === 7 ? 'per week' : d === 30 ? 'per month' : `per ${d} days`;
     return `${h.targetType === 'atMost' ? 'At most' : 'At least'} ${fmtNum(h.target)}${h.unit ? ' ' + h.unit : ''} ${per}`;

@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useState, type RefObject } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react';
 import { today } from './date';
 
 /** Current local day; rolls over at midnight and when the app comes back to the foreground. */
@@ -45,4 +45,36 @@ export function useHash() {
     return () => window.removeEventListener('hashchange', f);
   }, []);
   return hash;
+}
+
+/**
+ * Tap handler with an optional long-press. Touch scrolling fires pointercancel, which
+ * cancels the long-press so swiping the list never triggers it.
+ */
+export function usePress(onTap: () => void, onLong?: () => void) {
+  const timer = useRef<number | undefined>(undefined);
+  const fired = useRef(false);
+  const clear = () => {
+    window.clearTimeout(timer.current);
+    timer.current = undefined;
+  };
+  if (!onLong) return { onClick: onTap };
+  return {
+    onPointerDown: () => {
+      fired.current = false;
+      clear();
+      timer.current = window.setTimeout(() => {
+        fired.current = true;
+        onLong();
+      }, 450);
+    },
+    onPointerUp: clear,
+    onPointerLeave: clear,
+    onPointerCancel: clear,
+    onContextMenu: (e: MouseEvent) => e.preventDefault(),
+    onClick: () => {
+      if (fired.current) fired.current = false;
+      else onTap();
+    },
+  };
 }

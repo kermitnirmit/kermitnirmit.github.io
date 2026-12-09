@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { colorOf } from '../colors';
 import { dayDate, fmtDay, type Day } from '../date';
-import { useWidth } from '../hooks';
+import { usePress, useWidth } from '../hooks';
 import { C_AUTO, C_SKIP, C_YES, checkAt, fmtNum, isDone, scoreAt, valueAt, type Stats } from '../model';
 import { actions } from '../store';
 import type { AppState, Habit } from '../types';
@@ -58,7 +58,11 @@ export function HabitList({ state, stats, today }: Props) {
     return list.sort((a, b) => Number(a.archived) - Number(b.archived));
   }, [manualOrder, reorder, settings.hideCompleted, settings.sort, stats, today]);
 
-  const tap = (h: Habit, day: Day) => (h.type === 'number' ? setPrompt({ habit: h, day }) : actions.cycle(h.id, day));
+  const tap = (h: Habit, day: Day) => {
+    if (h.tapCount) actions.bump(h.id, day, h.target);
+    else if (h.type === 'number') setPrompt({ habit: h, day });
+    else actions.cycle(h.id, day);
+  };
   const orderIds = visible.map((h) => h.id);
 
   return (
@@ -116,7 +120,16 @@ export function HabitList({ state, stats, today }: Props) {
                   </button>
                 </>
               ) : (
-                days.map((d) => <CheckCell key={d} stats={s} day={d} color={color} onTap={() => tap(h, d)} />)
+                days.map((d) => (
+                  <CheckCell
+                    key={d}
+                    stats={s}
+                    day={d}
+                    color={color}
+                    onTap={() => tap(h, d)}
+                    onLong={h.tapCount ? () => setPrompt({ habit: h, day: d }) : undefined}
+                  />
+                ))
               )}
             </div>
           );
@@ -151,10 +164,28 @@ export function HabitList({ state, stats, today }: Props) {
   );
 }
 
-function CheckCell({ stats, day, color, onTap }: { stats: Stats; day: Day; color: string; onTap: () => void }) {
+interface CellProps {
+  stats: Stats;
+  day: Day;
+  color: string;
+  onTap: () => void;
+  onLong?: () => void;
+}
+
+function CheckCell({ stats, day, color, onTap, onLong }: CellProps) {
   const h = stats.habit;
   const c = checkAt(stats, day);
+  const press = usePress(onTap, onLong);
   const label = fmtDay(day, { weekday: 'long', month: 'short', day: 'numeric' });
+  if (h.tapCount) {
+    const v = valueAt(stats, day) ?? 0;
+    const n = Math.max(1, Math.round(h.target));
+    return (
+      <button className="cell" {...press} aria-label={`${label}: ${fmtNum(v)} of ${n}`}>
+        {c === C_YES ? <Icon name="check" style={{ color }} /> : <Tally value={v} target={n} color={color} />}
+      </button>
+    );
+  }
   if (h.type === 'number') {
     const v = valueAt(stats, day);
     return (
@@ -172,5 +203,23 @@ function CheckCell({ stats, day, color, onTap }: { stats: Stats; day: Day; color
       {c === C_SKIP && <Icon name="skip" size={18} style={{ color, opacity: 0.75 }} />}
       {c !== C_YES && c !== C_AUTO && c !== C_SKIP && <Icon name="x" size={16} className="dim" />}
     </button>
+  );
+}
+
+/** Progress toward a times-a-day target: dots for small targets, "2/6" for larger ones. */
+function Tally({ value, target, color }: { value: number; target: number; color: string }) {
+  if (target > 4) {
+    return (
+      <span className="tally-text" style={value > 0 ? { color } : undefined}>
+        {fmtNum(value)}/{target}
+      </span>
+    );
+  }
+  return (
+    <span className="tally">
+      {Array.from({ length: target }, (_, i) => (
+        <i key={i} style={i < value ? { background: color, borderColor: color } : undefined} />
+      ))}
+    </span>
   );
 }

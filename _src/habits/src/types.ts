@@ -16,6 +16,8 @@ export interface Habit {
   target: number;
   targetType: TargetType;
   unit: string;
+  /** Number habits only: tap a day to add one (0 → 1 → … → target → 0), e.g. "brush teeth 2× a day". */
+  tapCount: boolean;
   archived: boolean;
   position: number;
   createdAt: string; // YYYY-MM-DD

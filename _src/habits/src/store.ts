@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import { dayToKey, isDayKey, today, type Day } from './date';
+import { nextCount } from './model';
 import { ENTRY_SKIP, ENTRY_YES, type AppState, type Entries, type Habit, type Settings } from './types';
 
 const KEY = 'habits/state/v1';
@@ -35,6 +36,7 @@ function normalizeHabit(raw: unknown, i: number): Habit {
     target: num(h.target, 1),
     targetType: h.targetType === 'atMost' ? 'atMost' : 'atLeast',
     unit: str(h.unit),
+    tapCount: h.tapCount === true && h.type === 'number',
     archived: h.archived === true,
     position: num(h.position, i),
     createdAt: isDayKey(h.createdAt) ? h.createdAt : dayToKey(today()),
@@ -141,6 +143,11 @@ export const actions = {
   cycle(id: string, day: Day) {
     const v = state.entries[id]?.[dayToKey(day)];
     this.setEntry(id, day, v === ENTRY_YES ? ENTRY_SKIP : v === ENTRY_SKIP ? null : ENTRY_YES);
+  },
+
+  /** Tap-to-count habits: add one, wrapping back to empty after the target. */
+  bump(id: string, day: Day, target: number) {
+    this.setEntry(id, day, nextCount(state.entries[id]?.[dayToKey(day)] ?? 0, target));
   },
 
   /** Swap a habit with its neighbour in the given (manual-order) list. */

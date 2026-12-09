@@ -34,7 +34,11 @@ export function HabitDetail({ id, state, stats, onBack }: Props) {
 
   const color = colorOf(habit.color);
   const fw = state.settings.firstWeekday;
-  const tapDay = (day: Day) => (habit.type === 'number' ? setPrompt(day) : actions.cycle(habit.id, day));
+  const tapDay = (day: Day) => {
+    if (habit.tapCount) actions.bump(habit.id, day, habit.target);
+    else if (habit.type === 'number') setPrompt(day);
+    else actions.cycle(habit.id, day);
+  };
 
   return (
     <div className="screen detail" style={{ '--habit': color, '--statusbar': color } as CSSProperties}>
