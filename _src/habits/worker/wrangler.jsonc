@@ -1,0 +1,15 @@
+{
+  // Habit reminder service. Deploy from _src/habits: npx wrangler deploy -c worker/wrangler.jsonc
+  "name": "habits-push",
+  "main": "index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "kv_namespaces": [{ "binding": "PUSH", "id": "e1a8a9407a9b419e826888a989f10745" }],
+  "vars": {
+    "VAPID_SUBJECT": "https://nirmit.dev/habits/",
+    "ALLOWED_ORIGINS": "https://nirmit.dev,http://localhost:5179,http://localhost:5180"
+  },
+  "observability": { "enabled": true }
+  // Secrets (set with `wrangler secret`, never committed): VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, SETUP_KEY
+}

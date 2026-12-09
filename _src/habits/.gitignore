@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Reminder worker: local secrets and wrangler state
+.dev.vars*
+.wrangler

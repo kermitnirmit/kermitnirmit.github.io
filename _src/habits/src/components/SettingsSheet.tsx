@@ -1,5 +1,8 @@
-import { useRef, type ChangeEvent, type ReactNode } from 'react';
+import { useRef, useState, type ChangeEvent, type FormEvent, type ReactNode } from 'react';
+import type { Day } from '../date';
 import { exportCSV, exportJSON, readBackup } from '../io';
+import type { Stats } from '../model';
+import { disablePush, enablePush, pushStatus, sendTestPush } from '../push';
 import { actions } from '../store';
 import type { AppState, SortMode, Theme } from '../types';
 import { Modal, Seg } from './ui';
@@ -22,7 +25,88 @@ function Switch({ checked, onChange, label }: { checked: boolean; onChange: (v: 
   );
 }
 
-export function SettingsSheet({ state, onClose, onReorder }: { state: AppState; onClose: () => void; onReorder: () => void }) {
+function Reminders({ state, stats, today }: { state: AppState; stats: Map<string, Stats>; today: Day }) {
+  const [status, setStatus] = useState(pushStatus);
+  const [key, setKey] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<{ text: string; error?: boolean } | null>(null);
+  const withReminder = state.habits.filter((h) => !h.archived && h.reminder).length;
+
+  const run = async (f: () => Promise<void>, ok?: string) => {
+    setBusy(true);
+    setMsg(null);
+    try {
+      await f();
+      if (ok) setMsg({ text: ok });
+    } catch (e) {
+      setMsg({ text: (e as Error).message, error: true });
+    } finally {
+      setBusy(false);
+      setStatus(pushStatus());
+    }
+  };
+  const turnOn = (e: FormEvent) => {
+    e.preventDefault();
+    void run(() => enablePush(key, { state, stats, today }), 'Reminders are on. Sending a test notification…').then(() =>
+      pushStatus() === 'on' ? run(sendTestPush, 'Reminders are on. A test notification is on its way.') : undefined,
+    );
+  };
+
+  return (
+    <>
+      <div className="menu-label">Reminders</div>
+      {status === 'unsupported' && <p className="muted small">This browser can’t show notifications.</p>}
+      {status === 'needs-install' && (
+        <p className="muted small">On iPhone, reminders need the Home Screen app: tap Share → Add to Home Screen, then open Habits from there.</p>
+      )}
+      {status === 'denied' && <p className="muted small">Notifications are blocked for Habits. On iPhone, allow them in Settings → Notifications → Habits.</p>}
+      {status === 'off' && (
+        <form className="reminder-form" onSubmit={turnOn}>
+          <input
+            value={key}
+            onChange={(e) => setKey(e.target.value)}
+            placeholder="Setup key"
+            aria-label="Setup key"
+            autoCapitalize="none"
+            autoCorrect="off"
+            spellCheck={false}
+          />
+          <button className="btn primary" disabled={busy}>
+            Turn on
+          </button>
+        </form>
+      )}
+      {status === 'on' && (
+        <>
+          <p className="muted small">
+            On for this device. {withReminder ? `${withReminder} habit${withReminder === 1 ? ' has' : 's have'} a reminder.` : 'Set a reminder time when editing a habit.'}
+          </p>
+          <button className="menu-item" disabled={busy} onClick={() => run(sendTestPush, 'Test notification sent.')}>
+            Send a test notification
+          </button>
+          <button className="menu-item" disabled={busy} onClick={() => run(disablePush, 'Reminders are off for this device.')}>
+            Turn off on this device
+          </button>
+        </>
+      )}
+      {msg && <p className={`small ${msg.error ? 'error' : 'muted'}`}>{msg.text}</p>}
+    </>
+  );
+}
+
+export function SettingsSheet({
+  state,
+  stats,
+  today,
+  onClose,
+  onReorder,
+}: {
+  state: AppState;
+  stats: Map<string, Stats>;
+  today: Day;
+  onClose: () => void;
+  onReorder: () => void;
+}) {
   const s = state.settings;
   const set = actions.setSettings;
   const fileRef = useRef<HTMLInputElement>(null);
@@ -85,6 +169,8 @@ export function SettingsSheet({ state, onClose, onReorder }: { state: AppState; 
       >
         Reorder habits…
       </button>
+
+      <Reminders state={state} stats={stats} today={today} />
 
       <div className="menu-label">Data</div>
       <button className="menu-item" onClick={() => exportJSON(state)}>

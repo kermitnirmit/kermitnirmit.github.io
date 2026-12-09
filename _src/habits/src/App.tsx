@@ -4,6 +4,7 @@ import { HabitList } from './components/HabitList';
 import { DarkContext } from './colors';
 import { hasNavigatedInApp, useDark, useHash, useToday } from './hooks';
 import { computeStats, type Stats } from './model';
+import { syncPush } from './push';
 import { useAppState } from './store';
 
 export default function App() {
@@ -23,6 +24,11 @@ export default function App() {
     for (const h of state.habits) m.set(h.id, computeStats(h, state.entries[h.id], today));
     return m;
   }, [state.habits, state.entries, today]);
+
+  // Keep the reminder service up to date (which habits have reminders, which are done today).
+  useEffect(() => {
+    syncPush({ state, stats, today });
+  }, [state, stats, today]);
 
   const goBack = useCallback(() => {
     if (hasNavigatedInApp()) history.back();

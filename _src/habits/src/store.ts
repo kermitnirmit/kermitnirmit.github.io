@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react';
 import { dayToKey, isDayKey, today, type Day } from './date';
 import { nextCount } from './model';
-import { ENTRY_SKIP, ENTRY_YES, type AppState, type Entries, type Habit, type Settings } from './types';
+import { ENTRY_SKIP, ENTRY_YES, type AppState, type Entries, type Habit, type Reminder, type Settings } from './types';
 
 const KEY = 'habits/state/v1';
 
@@ -21,6 +21,12 @@ const str = (x: unknown, d = '') => (typeof x === 'string' ? x : d);
 const num = (x: unknown, d: number) => (typeof x === 'number' && Number.isFinite(x) ? x : d);
 const posInt = (x: unknown, d: number) => Math.max(1, Math.round(num(x, d)));
 
+function normalizeReminder(x: unknown): Reminder | null {
+  if (!isObj(x) || typeof x.time !== 'string' || !/^([01]\d|2[0-3]):[0-5]\d$/.test(x.time)) return null;
+  const days = Math.round(num(x.days, 127)) & 127;
+  return days ? { time: x.time, days } : null;
+}
+
 function normalizeHabit(raw: unknown, i: number): Habit {
   const h = isObj(raw) ? raw : {};
   const freqDen = posInt(h.freqDen, 1);
@@ -37,6 +43,7 @@ function normalizeHabit(raw: unknown, i: number): Habit {
     targetType: h.targetType === 'atMost' ? 'atMost' : 'atLeast',
     unit: str(h.unit),
     tapCount: h.tapCount === true && h.type === 'number',
+    reminder: normalizeReminder(h.reminder),
     archived: h.archived === true,
     position: num(h.position, i),
     createdAt: isDayKey(h.createdAt) ? h.createdAt : dayToKey(today()),

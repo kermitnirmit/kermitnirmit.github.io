@@ -18,9 +18,18 @@ export interface Habit {
   unit: string;
   /** Number habits only: tap a day to add one (0 → 1 → … → target → 0), e.g. "brush teeth 2× a day". */
   tapCount: boolean;
+  /** Daily notification time, or null for none. */
+  reminder: Reminder | null;
   archived: boolean;
   position: number;
   createdAt: string; // YYYY-MM-DD
+}
+
+export interface Reminder {
+  /** Local time, "HH:MM" (24-hour). */
+  time: string;
+  /** Weekdays it fires on: bit 0 = Sunday … bit 6 = Saturday. */
+  days: number;
 }
 
 /** Stored values per day (YYYY-MM-DD). Yes/no habits store ENTRY_YES / ENTRY_SKIP; number habits store the amount. */

@@ -34,6 +34,8 @@ function defaultColor(): number {
   return free >= 0 ? free : getState().habits.length % PALETTE.length;
 }
 
+const WEEKDAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
 const toInt = (s: string, lo: number, hi: number) => Math.min(hi, Math.max(lo, Math.round(Number(s) || lo)));
 
 export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => void }) {
@@ -53,6 +55,9 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
   const [unit, setUnit] = useState(habit?.unit ?? '');
   const [target, setTarget] = useState(habit?.type === 'number' ? String(habit.target) : '');
   const [targetType, setTargetType] = useState<TargetType>(habit?.targetType ?? 'atLeast');
+  const [remind, setRemind] = useState(!!habit?.reminder);
+  const [remTime, setRemTime] = useState(habit?.reminder?.time ?? '20:00');
+  const [remDays, setRemDays] = useState(habit?.reminder?.days ?? 127);
   const [period, setPeriod] = useState<number>(habit?.type === 'number' ? ([1, 7, 30].includes(habit.freqDen) ? habit.freqDen : 7) : 1);
 
   const save = (e: FormEvent) => {
@@ -82,6 +87,7 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
       targetType: kind === 'multi' ? 'atLeast' : targetType,
       unit: kind === 'multi' ? 'times' : kind === 'number' ? unit.trim() : '',
       tapCount: kind === 'multi',
+      reminder: remind && remDays && /^\d\d:\d\d$/.test(remTime) ? { time: remTime, days: remDays } : null,
     };
     if (habit) actions.updateHabit(habit.id, draft);
     else actions.addHabit(draft);
@@ -190,6 +196,38 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
             </div>
           </>
         )}
+
+        <div className="field">
+          <label className="field-switch">
+            <span>Reminder</span>
+            <input type="checkbox" className="switch" checked={remind} onChange={(e) => setRemind(e.target.checked)} />
+          </label>
+          {remind && (
+            <>
+              <input type="time" value={remTime} onChange={(e) => setRemTime(e.target.value)} aria-label="Reminder time" required />
+              <div className="weekdays" role="group" aria-label="Reminder days">
+                {Array.from({ length: 7 }, (_, i) => {
+                  const wd = (getState().settings.firstWeekday + i) % 7;
+                  const on = (remDays & (1 << wd)) !== 0;
+                  return (
+                    <button
+                      key={wd}
+                      type="button"
+                      className={on ? 'on' : ''}
+                      aria-pressed={on}
+                      aria-label={WEEKDAY_NAMES[wd]}
+                      onClick={() => setRemDays(remDays ^ (1 << wd))}
+                    >
+                      {WEEKDAY_NAMES[wd][0]}
+                    </button>
+                  );
+                })}
+              </div>
+              {remDays === 0 && <p className="muted small">Pick at least one day.</p>}
+              <p className="muted small">Skipped on days you’ve already done it. Turn reminders on for this phone in Settings.</p>
+            </>
+          )}
+        </div>
 
         <div className="field">
           <label htmlFor="h-notes">Notes</label>

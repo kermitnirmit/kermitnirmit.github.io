@@ -17,6 +17,13 @@ interface Props {
   onBack: () => void;
 }
 
+const fmtTime = (t: string) => {
+  const [h, m] = t.split(':').map(Number);
+  return new Date(2000, 0, 1, h, m).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+};
+const fmtDays = (mask: number) =>
+  ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].filter((_, i) => mask & (1 << i)).join(' ');
+
 /** "Up 4% this month, 31% this year. 152 check-ins, and a 12-day streak going." */
 function summary(s: Stats) {
   const t = s.today;
@@ -76,7 +83,13 @@ export function HabitDetail({ id, state, stats, onBack }: Props) {
           <h1 className="hero-name">
             {habit.name} <span>· {freqLabel(habit)}</span>
           </h1>
-          {habit.question && <div className="hero-q">{habit.question}</div>}
+          {(habit.question || habit.reminder) && (
+            <div className="hero-q">
+              {habit.question}
+              {habit.question && habit.reminder && ' · '}
+              {habit.reminder && `Reminder ${fmtTime(habit.reminder.time)}${habit.reminder.days === 127 ? '' : `, ${fmtDays(habit.reminder.days)}`}`}
+            </div>
+          )}
           <div className="hero-score" aria-label={`Score ${score}%`}>
             {score}
             <span>%</span>

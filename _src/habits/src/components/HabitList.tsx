@@ -192,7 +192,7 @@ export function HabitList({ state, stats, today }: Props) {
       )}
 
       {creating && <EditHabit onClose={() => setCreating(false)} />}
-      {menu && <SettingsSheet state={state} onClose={() => setMenu(false)} onReorder={() => setReorder(true)} />}
+      {menu && <SettingsSheet state={state} stats={stats} today={today} onClose={() => setMenu(false)} onReorder={() => setReorder(true)} />}
       {prompt && (
         <NumberPrompt
           habit={prompt.habit}
