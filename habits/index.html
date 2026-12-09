@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Habits</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="theme-color" content="#0d9488" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Habits" />
+    <script>
+      // Apply the saved theme before first paint to avoid a light flash.
+      try {
+        var t = JSON.parse(localStorage.getItem('habits/state/v1')).settings.theme;
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-CR8o-f92.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CW_WVaGO.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
