@@ -4,6 +4,7 @@ import { HabitList } from './components/HabitList';
 import { DarkContext } from './colors';
 import { hasNavigatedInApp, useDark, useHash, useToday } from './hooks';
 import { computeStats, type Stats } from './model';
+import { autoBackup } from './backup';
 import { syncPush } from './push';
 import { useAppState } from './store';
 
@@ -29,6 +30,11 @@ export default function App() {
   useEffect(() => {
     syncPush({ state, stats, today });
   }, [state, stats, today]);
+
+  // Encrypted backup whenever something changed (throttled inside).
+  useEffect(() => {
+    autoBackup(state);
+  }, [state]);
 
   const goBack = useCallback(() => {
     if (hasNavigatedInApp()) history.back();

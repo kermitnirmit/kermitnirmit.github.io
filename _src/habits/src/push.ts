@@ -5,10 +5,10 @@
  */
 import { dayToKey, type Day } from './date';
 import { isDone, type Stats } from './model';
+import { api, SERVER_URL, setSetupKey } from './server';
 import { newId } from './store';
 import type { AppState } from './types';
 
-export const PUSH_URL = 'https://habits-push.kermitnirmit.workers.dev';
 const KEY = 'habits/push/v1';
 
 interface PushConfig {
@@ -48,16 +48,7 @@ const b64urlToBytes = (s: string) => {
   return Uint8Array.from(bin, (c) => c.charCodeAt(0));
 };
 
-async function call(method: string, path: string, setupKey: string, body?: unknown) {
-  const res = await fetch(PUSH_URL + path, {
-    method,
-    headers: { Authorization: `Bearer ${setupKey}`, 'Content-Type': 'application/json' },
-    body: body === undefined ? undefined : JSON.stringify(body),
-  });
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(res.status === 401 ? 'That setup key isn’t right.' : (data.error ?? `Reminder service error ${res.status}`));
-  return data;
-}
+const call = (method: string, path: string, setupKey: string, body?: unknown) => api(method, path, setupKey, body);
 
 interface Snapshot {
   state: AppState;
@@ -91,7 +82,7 @@ export async function enablePush(setupKey: string, snap: Snapshot) {
   const perm = await Notification.requestPermission();
   if (perm !== 'granted') throw new Error('Notifications weren’t allowed.');
   const reg = await registration();
-  const { publicKey } = await fetch(`${PUSH_URL}/vapid`).then((r) => r.json());
+  const { publicKey } = await fetch(`${SERVER_URL}/vapid`).then((r) => r.json());
   let sub = await reg.pushManager.getSubscription();
   // A subscription made with a different server key can't receive our pushes: replace it.
   const want = b64urlToBytes(publicKey);
@@ -105,6 +96,7 @@ export async function enablePush(setupKey: string, snap: Snapshot) {
   const body = payload(snap, sub);
   await call('PUT', `/devices/${cfg.deviceId}`, key, body);
   localStorage.setItem(KEY, JSON.stringify(cfg));
+  setSetupKey(key);
   lastSent = JSON.stringify(body);
 }
 

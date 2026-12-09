@@ -5,6 +5,7 @@ import type { Stats } from '../model';
 import { disablePush, enablePush, pushStatus, sendTestPush } from '../push';
 import { actions } from '../store';
 import type { AppState, SortMode, Theme } from '../types';
+import { BackupSection } from './BackupSection';
 import { Modal, Seg } from './ui';
 
 function Row({ label, children }: { label: string; children: ReactNode }) {
@@ -171,19 +172,20 @@ export function SettingsSheet({
       </button>
 
       <Reminders state={state} stats={stats} today={today} />
+      <BackupSection state={state} onRestored={onClose} />
 
-      <div className="menu-label">Data</div>
+      <div className="menu-label">Files</div>
       <button className="menu-item" onClick={() => exportJSON(state)}>
         Export backup (JSON)
       </button>
       <button className="menu-item" onClick={() => fileRef.current?.click()}>
-        Restore from backup…
+        Restore from file (JSON)…
       </button>
       <button className="menu-item" onClick={() => exportCSV(state)}>
         Export spreadsheet (CSV)
       </button>
       <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={onImport} />
-      <p className="muted small">Your data lives only on this device. Export a backup every so often.</p>
+      <p className="muted small">Your data lives on this device. Turn on Backup above, or export a file every so often.</p>
     </Modal>
   );
 }

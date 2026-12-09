@@ -813,3 +813,23 @@ textarea {
 .error {
   color: var(--danger);
 }
+
+/* ---------- Backup ---------- */
+
+.stack-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+.mono {
+  font-family: var(--mono);
+}
+.backup-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.menu-item:disabled {
+  opacity: 0.5;
+}
