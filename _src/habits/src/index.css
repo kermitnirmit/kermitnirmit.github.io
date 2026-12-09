@@ -628,40 +628,72 @@ a {
   }
 }
 .sheet-title {
-  margin: 0 0 14px;
-  font-size: 19px;
+  margin: 0 0 18px;
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
 }
 
 .field {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  margin-bottom: 14px;
+  gap: 8px;
+  margin-bottom: 18px;
 }
-.field > label {
+/* Same as the section headers on Today. */
+.field > label,
+.menu-label {
+  padding-left: 2px;
+  font-family: var(--display);
   font-size: 12px;
   font-weight: 600;
   color: var(--muted);
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.08em;
 }
 input,
 select,
 textarea {
   font: inherit;
   font-size: 16px; /* prevents iOS zoom-on-focus */
-  padding: 10px 12px;
-  border-radius: 11px;
-  border: 1px solid var(--border);
-  background: var(--bg);
+  min-height: 46px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 0;
+  background: var(--card-2);
   color: var(--text);
   min-width: 0;
+}
+input::placeholder,
+textarea::placeholder {
+  color: var(--muted);
+  opacity: 0.7;
+}
+select {
+  appearance: none;
+  padding-right: 38px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%239aa0b3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+input[type='time'] {
+  font-family: var(--mono);
+  font-size: 16px;
+}
+/* A habit's or group's name, set like it is on its card. */
+input.name-input {
+  font-family: var(--display);
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 input:focus,
 select:focus,
 textarea:focus {
   outline: 2px solid var(--accent);
-  outline-offset: -1px;
+  outline-offset: -2px;
 }
 textarea {
   resize: vertical;
@@ -699,8 +731,17 @@ textarea {
 
 .actions {
   display: flex;
-  gap: 8px;
-  margin-top: 8px;
+  gap: 10px;
+  margin-top: 22px;
+}
+.actions .btn {
+  flex: 1;
+  height: 52px;
+  border-radius: 16px;
+  font-size: 16px;
+}
+.actions .spacer {
+  display: none;
 }
 .spacer {
   flex: 1;
@@ -728,7 +769,12 @@ textarea {
   border-bottom: 1px solid var(--border);
 }
 .setting-row select {
-  padding: 6px 10px;
+  min-height: 34px;
+  padding: 6px 32px 6px 12px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  background-position: right 11px center;
 }
 .menu-item {
   display: block;
@@ -741,11 +787,6 @@ textarea {
 }
 .menu-label {
   margin-top: 18px;
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
 }
 
 .switch {
@@ -1346,4 +1387,43 @@ textarea {
 }
 .routine-fields .small-label {
   color: var(--text);
+}
+
+/* ---------- Sheets ---------- */
+
+.sheet .seg.wide {
+  display: flex;
+  width: 100%;
+  padding: 4px;
+  border-radius: 14px;
+  background: var(--card-2);
+}
+.sheet .seg.wide button {
+  flex: 1;
+  min-height: 38px;
+  border-radius: 10px;
+  background: none;
+  font-size: 14px;
+}
+.sheet .seg.wide button.on {
+  background: var(--text);
+  color: var(--bg);
+}
+.sheet .muted.small {
+  margin: 0;
+  padding-left: 2px;
+  line-height: 1.45;
+}
+.sheet .field-switch {
+  min-height: 32px;
+}
+.pick-list {
+  background: var(--card-2);
+}
+.switch,
+.chip-input {
+  min-height: 0;
+}
+.chip-input {
+  padding: 0 14px;
 }

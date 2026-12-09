@@ -114,6 +114,7 @@ export function EditHabit({ habit, onClose, groupId: initialGroup }: { habit?: H
                 ['number', 'Measurable'],
               ]}
               onChange={setKind}
+              className="wide"
             />
             <p className="muted small">{KIND_HELP[kind]}</p>
           </div>
@@ -121,7 +122,7 @@ export function EditHabit({ habit, onClose, groupId: initialGroup }: { habit?: H
 
         <div className="field">
           <label htmlFor="h-name">Name</label>
-          <input id="h-name" autoFocus={!habit} value={name} onChange={(e) => setName(e.target.value)} placeholder={NAME_HINT[kind]} required />
+          <input id="h-name" className="name-input" autoFocus={!habit} value={name} onChange={(e) => setName(e.target.value)} placeholder={NAME_HINT[kind]} required />
         </div>
 
         <div className="field">

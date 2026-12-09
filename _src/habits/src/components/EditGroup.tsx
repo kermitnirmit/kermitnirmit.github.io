@@ -43,7 +43,7 @@ export function EditGroup({ group, state, onClose }: { group?: Group; state: App
       <form onSubmit={save}>
         <div className="field">
           <label htmlFor="g-name">Name</label>
-          <input id="g-name" autoFocus={!group} value={name} onChange={(e) => setName(e.target.value)} placeholder="Evening" maxLength={60} required />
+          <input id="g-name" className="name-input" autoFocus={!group} value={name} onChange={(e) => setName(e.target.value)} placeholder="Evening" maxLength={60} required />
         </div>
 
         <div className="field">

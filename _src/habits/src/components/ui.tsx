@@ -88,9 +88,9 @@ export function Modal({ onClose, children, title }: { onClose: () => void; child
   );
 }
 
-export function Seg<T extends string | number>({ value, options, onChange }: { value: T; options: [T, string][]; onChange: (v: T) => void }) {
+export function Seg<T extends string | number>({ value, options, onChange, className }: { value: T; options: [T, string][]; onChange: (v: T) => void; className?: string }) {
   return (
-    <div className="seg">
+    <div className={className ? `seg ${className}` : 'seg'}>
       {options.map(([v, label]) => (
         <button key={String(v)} className={v === value ? 'on' : ''} onClick={() => onChange(v)} type="button">
           {label}
