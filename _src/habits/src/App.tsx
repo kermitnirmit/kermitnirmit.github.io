@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useMemo } from 'react';
 import { HabitDetail } from './components/HabitDetail';
 import { HabitList } from './components/HabitList';
-import { hasNavigatedInApp, useHash, useToday } from './hooks';
+import { DarkContext } from './colors';
+import { hasNavigatedInApp, useDark, useHash, useToday } from './hooks';
 import { computeStats, type Stats } from './model';
 import { useAppState } from './store';
 
@@ -11,9 +12,11 @@ export default function App() {
   const hash = useHash();
 
   const theme = state.settings.theme;
+  const dark = useDark(theme);
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-  }, [theme]);
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#0d0e12' : '#f4f4f0');
+  }, [theme, dark]);
 
   const stats = useMemo(() => {
     const m = new Map<string, Stats>();
@@ -28,6 +31,7 @@ export default function App() {
 
   const match = hash.match(/^#\/habit\/(.+)$/);
   return (
+    <DarkContext.Provider value={dark}>
     <div className="app">
       {match ? (
         <HabitDetail id={decodeURIComponent(match[1])} state={state} stats={stats} today={today} onBack={goBack} />
@@ -35,5 +39,6 @@ export default function App() {
         <HabitList state={state} stats={stats} today={today} />
       )}
     </div>
+    </DarkContext.Provider>
   );
 }

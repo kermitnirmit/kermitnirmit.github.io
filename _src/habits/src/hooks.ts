@@ -78,3 +78,15 @@ export function usePress(onTap: () => void, onLong?: () => void) {
     },
   };
 }
+
+/** True when the dark theme is showing: the setting, or the system preference when it is 'system'. */
+export function useDark(theme: 'system' | 'light' | 'dark') {
+  const [sysDark, setSysDark] = useState(() => window.matchMedia('(prefers-color-scheme: dark)').matches);
+  useEffect(() => {
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const f = () => setSysDark(mq.matches);
+    mq.addEventListener('change', f);
+    return () => mq.removeEventListener('change', f);
+  }, []);
+  return theme === 'dark' || (theme === 'system' && sysDark);
+}

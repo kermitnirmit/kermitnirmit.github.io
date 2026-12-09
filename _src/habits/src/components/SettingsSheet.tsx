@@ -45,12 +45,11 @@ export function SettingsSheet({ state, onClose, onReorder }: { state: AppState; 
   return (
     <Modal onClose={onClose} title="Settings">
       <Row label="Sort by">
-        <select value={s.sort} onChange={(e) => set({ sort: e.target.value as SortMode })}>
+        <select value={s.sort === 'status' ? 'manual' : s.sort} onChange={(e) => set({ sort: e.target.value as SortMode })}>
           <option value="manual">Manual</option>
           <option value="name">Name</option>
           <option value="color">Color</option>
           <option value="score">Score</option>
-          <option value="status">Status</option>
         </select>
       </Row>
       <Switch label="Hide completed" checked={s.hideCompleted} onChange={(v) => set({ hideCompleted: v })} />

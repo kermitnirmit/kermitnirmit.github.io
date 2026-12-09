@@ -9,7 +9,7 @@ const paths = {
   edit: 'M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4',
   up: 'M6 15l6-6 6 6',
   down: 'M6 9l6 6 6-6',
-  more: 'M12 5.5v.01M12 12v.01M12 18.5v.01',
+  more: 'M5.5 12h.01M12 12h.01M18.5 12h.01',
 } as const;
 
 export type IconName = keyof typeof paths;
@@ -96,13 +96,22 @@ export function Seg<T extends string | number>({ value, options, onChange }: { v
   );
 }
 
-/** Horizontal scroller that starts at the right end (most recent data); re-snaps when `resetKey` changes. */
+/**
+ * Horizontal scroller that starts at the right end (most recent data) and re-snaps when `resetKey`
+ * changes. When the content grows on the left (an older day got logged), it keeps what you were
+ * looking at in place instead of jumping.
+ */
 export function ScrollEnd({ children, resetKey }: { children: ReactNode; resetKey: unknown }) {
   const ref = useRef<HTMLDivElement>(null);
+  const last = useRef<{ key: unknown; width: number } | null>(null);
   useLayoutEffect(() => {
     const el = ref.current;
-    if (el) el.scrollLeft = el.scrollWidth;
-  }, [resetKey]);
+    if (!el) return;
+    const prev = last.current;
+    if (!prev || prev.key !== resetKey) el.scrollLeft = el.scrollWidth;
+    else if (el.scrollWidth !== prev.width) el.scrollLeft += el.scrollWidth - prev.width;
+    last.current = { key: resetKey, width: el.scrollWidth };
+  });
   return (
     <div className="hscroll" ref={ref}>
       {children}

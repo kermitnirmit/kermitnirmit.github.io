@@ -1,27 +1,10 @@
 import { useMemo, useState, type ReactNode } from 'react';
 import { dayDate, fmtDay, startOfMonth, startOfWeek, nextBucket, type Bucket, type Day } from '../date';
-import {
-  bestStreaks,
-  C_AUTO,
-  C_SKIP,
-  C_YES,
-  checkAt,
-  currentStreak,
-  dailyTarget,
-  fmtNum,
-  frequencyByMonth,
-  historyBuckets,
-  scoreAt,
-  scoreBuckets,
-  totalReps,
-  valueAt,
-  type BucketPoint,
-  type Stats,
-} from '../model';
-import { ScoreRing, ScrollEnd, Seg } from './ui';
+import { dayFill } from '../cells';
+import { bestStreaks, currentStreak, streaks, fmtNum, frequencyByMonth, historyBuckets, scoreBuckets, type BucketPoint, type Stats } from '../model';
+import { ScrollEnd, Seg } from './ui';
 
 const pct = (v: number) => `${Math.round(v * 100)}%`;
-const signedPct = (v: number) => `${v >= 0 ? '+' : ''}${Math.round(v * 100)}%`;
 
 function Card({ title, right, children }: { title: string; right?: ReactNode; children: ReactNode }) {
   return (
@@ -32,33 +15,6 @@ function Card({ title, right, children }: { title: string; right?: ReactNode; ch
       </div>
       {children}
     </section>
-  );
-}
-
-export function Overview({ stats, color }: { stats: Stats; color: string }) {
-  const t = stats.today;
-  const s = scoreAt(stats, t);
-  const total = totalReps(stats);
-  return (
-    <Card title="Overview">
-      <div className="overview">
-        <ScoreRing score={s} color={color} size={54} stroke={7} />
-        <Stat value={pct(s)} label="Score" color={color} />
-        <Stat value={signedPct(s - scoreAt(stats, t - 30))} label="Month" />
-        <Stat value={signedPct(s - scoreAt(stats, t - 365))} label="Year" />
-        <Stat value={stats.habit.type === 'number' ? fmtNum(total) : String(total)} label="Total" />
-        <Stat value={String(currentStreak(stats))} label="Streak" />
-      </div>
-    </Card>
-  );
-}
-
-function Stat({ value, label, color }: { value: string; label: string; color?: string }) {
-  return (
-    <div className="stat">
-      <b style={color ? { color } : undefined}>{value}</b>
-      <span>{label}</span>
-    </div>
   );
 }
 
@@ -130,9 +86,9 @@ export function ScoreChart({ stats, color, firstWeekday }: { stats: Stats; color
             {grid.map((g) => (
               <line key={g} x1={0} x2={width} y1={y(g)} y2={y(g)} className="grid" />
             ))}
-            <path d={path} fill="none" stroke={color} strokeWidth={2.5} strokeLinejoin="round" />
+            <path d={path} fill="none" stroke={color} strokeWidth={2} strokeLinejoin="round" />
             {pts.map((p, i) => (
-              <circle key={p.start} cx={i * COL + COL / 2} cy={y(p.value)} r={3.5} fill="var(--card)" stroke={color} strokeWidth={2} />
+              <circle key={p.start} cx={i * COL + COL / 2} cy={y(p.value)} r={2.75} fill={color} />
             ))}
             <XLabels points={pts} bucket={bucket} />
           </svg>
@@ -156,7 +112,8 @@ const HISTORY_BUCKETS: [Bucket, string][] = [
   ['year', 'Y'],
 ];
 
-export function HistoryChart({ stats, color, firstWeekday }: { stats: Stats; color: string; firstWeekday: number }) {
+/** Bar chart of check-ins (or amounts) per week / month / quarter / year. */
+export function Totals({ stats, color, firstWeekday }: { stats: Stats; color: string; firstWeekday: number }) {
   const [bucket, setBucket] = useState<Bucket>('week');
   const pts = useMemo(() => historyBuckets(stats, bucket, firstWeekday), [stats, bucket, firstWeekday]);
   const max = Math.max(1, ...pts.map((p) => p.value));
@@ -165,7 +122,7 @@ export function HistoryChart({ stats, color, firstWeekday }: { stats: Stats; col
   const barW = 16;
 
   return (
-    <Card title="History" right={<Seg value={bucket} options={HISTORY_BUCKETS} onChange={setBucket} />}>
+    <Card title="Totals" right={<Seg value={bucket} options={HISTORY_BUCKETS} onChange={setBucket} />}>
       <ScrollEnd resetKey={bucket}>
         <svg width={width} height={H} className="chart">
           <line x1={0} x2={width} y1={TOP + PLOT_H} y2={TOP + PLOT_H} className="grid" />
@@ -193,7 +150,11 @@ export function HistoryChart({ stats, color, firstWeekday }: { stats: Stats; col
 const CELL = 22;
 const STEP = 25;
 
-export function Calendar({
+/**
+ * Every day of the habit, one column per week, from one week before its first day (so older
+ * days can be backfilled) through today. Opens on the current week.
+ */
+export function History({
   stats,
   color,
   firstWeekday,
@@ -205,13 +166,12 @@ export function Calendar({
   onTap: (day: Day) => void;
 }) {
   const t = stats.today;
-  const first = startOfWeek(Math.min(stats.start, t - 7 * 30), firstWeekday);
+  const first = startOfWeek(stats.start, firstWeekday) - 7;
   const weeks = Math.floor((t - first) / 7) + 1;
   const top = 18;
   const H = top + STEP * 7;
   const width = weeks * STEP;
-  const isNum = stats.habit.type === 'number';
-  const daily = dailyTarget(stats.habit);
+  const verb = stats.habit.tapCount ? 'add one' : stats.habit.type === 'number' ? 'enter a value' : 'toggle it';
 
   const cells = [];
   const months = [];
@@ -229,27 +189,29 @@ export function Calendar({
     for (let r = 0; r < 7; r++) {
       const day = colStart + r;
       if (day > t) continue;
-      const c = checkAt(stats, day);
-      let fill = 'var(--cell-empty)';
-      let opacity = 1;
-      if (isNum) {
-        const v = valueAt(stats, day);
-        if (v !== undefined) {
-          fill = color;
-          opacity = c === C_YES ? 1 : stats.habit.targetType === 'atMost' ? 0.3 : 0.2 + 0.6 * Math.min(1, daily > 0 ? v / daily : 1);
-        }
-      } else if (c === C_YES) fill = color;
-      else if (c === C_AUTO) [fill, opacity] = [color, 0.45];
-      else if (c === C_SKIP) [fill, opacity] = [color, 0.2];
-      const strong = fill === color && opacity > 0.4;
       const x = w * STEP;
       const y = top + r * STEP;
+      const label = `${fmtDay(day, { weekday: 'long', month: 'short', day: 'numeric', year: 'numeric' })}. Tap to ${verb}`;
+      const n = dayDate(day).getUTCDate();
+      if (day < stats.start) {
+        cells.push(
+          <g key={day} onClick={() => onTap(day)} className="cal-cell" role="button" aria-label={label}>
+            <rect x={x + 0.75} y={y + 0.75} width={CELL - 1.5} height={CELL - 1.5} rx={5} className="cal-before" />
+            <text x={x + CELL / 2} y={y + CELL / 2 + 3.5} textAnchor="middle" className="cal-num">
+              {n}
+            </text>
+          </g>,
+        );
+        continue;
+      }
+      const f = dayFill(stats, day);
+      const strong = f !== null && f > 0.4;
       cells.push(
-        <g key={day} onClick={() => onTap(day)} className="cal-cell">
-          <rect x={x} y={y} width={CELL} height={CELL} rx={4} fill={fill} opacity={opacity} />
-          {c === C_SKIP && <path d={`M${x + 6} ${y + CELL - 6}L${x + CELL - 6} ${y + 6}`} stroke={color} strokeWidth={1.5} opacity={0.7} />}
-          <text x={x + CELL / 2} y={y + CELL / 2 + 3.5} textAnchor="middle" className={strong ? 'cal-num on' : 'cal-num'} style={day === t && !strong ? { fill: color, fontWeight: 700 } : undefined}>
-            {dayDate(day).getUTCDate()}
+        <g key={day} onClick={() => onTap(day)} className="cal-cell" role="button" aria-label={label}>
+          <rect x={x} y={y} width={CELL} height={CELL} rx={5} fill={f === null ? 'var(--cell-empty)' : color} opacity={f ?? 1} />
+          {day === t && <rect x={x - 1.5} y={y - 1.5} width={CELL + 3} height={CELL + 3} rx={6.5} className="cal-today" />}
+          <text x={x + CELL / 2} y={y + CELL / 2 + 3.5} textAnchor="middle" className={strong ? 'cal-num on' : 'cal-num'}>
+            {n}
           </text>
         </g>,
       );
@@ -257,29 +219,35 @@ export function Calendar({
   }
 
   return (
-    <Card title="Calendar">
+    <Card title="History">
       <div className="chart-row">
         <ScrollEnd resetKey={stats.habit.id}>
-          <svg width={width} height={H} className="chart">
+          <svg width={width + 2} height={H + 2} className="chart" style={{ overflow: 'visible' }}>
             {months}
             {cells}
           </svg>
         </ScrollEnd>
         <svg width={34} height={H} className="chart axis">
           {Array.from({ length: 7 }, (_, r) => (
-            <text key={r} x={4} y={top + r * STEP + CELL / 2 + 4} className="axis-text">
+            <text key={r} x={6} y={top + r * STEP + CELL / 2 + 4} className="axis-text">
               {fmtDay(firstWeekday + r + 3, { weekday: 'short' })}
             </text>
           ))}
         </svg>
       </div>
-      <p className="muted small">Tap a day to {stats.habit.tapCount ? 'add one' : isNum ? 'enter a value' : 'toggle it'}.</p>
     </Card>
   );
 }
 
 export function Streaks({ stats, color }: { stats: Stats; color: string }) {
-  const list = useMemo(() => bestStreaks(stats, 10), [stats]);
+  const live = currentStreak(stats) > 0;
+  // The ten longest, plus the streak you're on now even when it's shorter (it gets an outline).
+  const list = useMemo(() => {
+    const best = bestStreaks(stats, 10);
+    if (!live || best.some((s) => s.end >= stats.today - 1)) return best;
+    const all = streaks(stats);
+    return [all[all.length - 1], ...best.slice(0, 9)];
+  }, [stats, live]);
   if (!list.length) return null;
   const max = Math.max(...list.map((s) => s.length));
   const fmt = (d: Day) => fmtDay(d, { month: 'short', day: 'numeric', year: dayDate(d).getUTCFullYear() === dayDate(stats.today).getUTCFullYear() ? undefined : '2-digit' });
@@ -290,7 +258,10 @@ export function Streaks({ stats, color }: { stats: Stats; color: string }) {
           <div key={s.start} className="streak">
             <span className="streak-date right">{fmt(s.start)}</span>
             <div className="streak-bar-wrap">
-              <div className="streak-bar" style={{ width: `${Math.max(14, (s.length / max) * 100)}%`, background: color, opacity: s.length === max ? 1 : 0.75 }}>
+              <div
+                className={`streak-bar ${live && s.end >= stats.today - 1 ? 'current' : ''}`}
+                style={{ width: `${Math.max(14, (s.length / max) * 100)}%`, background: color, opacity: s.length === max ? 1 : 0.75, color: 'var(--on-habit)' }}
+              >
                 {s.length}
               </div>
             </div>

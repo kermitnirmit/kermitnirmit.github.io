@@ -1,10 +1,10 @@
 import { useEffect, useState, type CSSProperties } from 'react';
-import { colorOf } from '../colors';
+import { inkOn, useColorOf } from '../colors';
 import type { Day } from '../date';
-import { freqLabel, valueAt, type Stats } from '../model';
+import { currentStreak, fmtNum, freqLabel, scoreAt, totalReps, valueAt, type Stats } from '../model';
 import { actions } from '../store';
 import type { AppState } from '../types';
-import { Calendar, Frequency, HistoryChart, Overview, ScoreChart, Streaks } from './charts';
+import { Frequency, History, ScoreChart, Streaks, Totals } from './charts';
 import { EditHabit } from './EditHabit';
 import { NumberPrompt } from './NumberPrompt';
 import { IconButton, Modal } from './ui';
@@ -17,9 +17,28 @@ interface Props {
   onBack: () => void;
 }
 
+/** "Up 4% this month, 31% this year. 152 check-ins, and a 12-day streak going." */
+function summary(s: Stats) {
+  const t = s.today;
+  const now = scoreAt(s, t);
+  const change = (days: number) => Math.round((now - scoreAt(s, t - days)) * 100);
+  const m = change(30);
+  const y = change(365);
+  const word = (v: number) => (v > 0 ? 'Up' : v < 0 ? 'Down' : 'Flat');
+  const h = s.habit;
+  const total = totalReps(s);
+  const totalText =
+    h.type === 'number' && !h.tapCount
+      ? `${fmtNum(total)}${h.unit ? ' ' + h.unit : ''} logged`
+      : `${fmtNum(total)} ${h.tapCount ? (total === 1 ? 'time' : 'times') : total === 1 ? 'check-in' : 'check-ins'}`;
+  const streak = currentStreak(s);
+  return { m, y, word, totalText, streak };
+}
+
 export function HabitDetail({ id, state, stats, onBack }: Props) {
   const habit = state.habits.find((h) => h.id === id);
   const s = stats.get(id);
+  const colorOf = useColorOf();
   const [editing, setEditing] = useState(false);
   const [menu, setMenu] = useState(false);
   const [prompt, setPrompt] = useState<Day | null>(null);
@@ -39,33 +58,48 @@ export function HabitDetail({ id, state, stats, onBack }: Props) {
     else if (habit.type === 'number') setPrompt(day);
     else actions.cycle(habit.id, day);
   };
+  const score = Math.round(scoreAt(s, s.today) * 100);
+  const sum = summary(s);
 
   return (
-    <div className="screen detail" style={{ '--habit': color, '--statusbar': color } as CSSProperties}>
+    <div className="screen detail" style={{ '--habit': color, '--on-habit': inkOn(color) } as CSSProperties}>
       <div className="safe-top" />
       <header className="detail-head">
-        <div className="topbar">
-          <IconButton name="back" label="Back" onClick={onBack} />
-          <h1>{habit.name}</h1>
-          <IconButton name="edit" label="Edit" onClick={() => setEditing(true)} />
-          <IconButton name="more" label="More" onClick={() => setMenu(true)} />
-        </div>
-        <div className="detail-sub">
-          {habit.question && <div>{habit.question}</div>}
-          <div className="freq">
-            {freqLabel(habit)}
-            {habit.archived && ' · Archived'}
-          </div>
-        </div>
+        <IconButton name="back" label="Back" className="square" onClick={onBack} />
+        <span className="spacer" />
+        <IconButton name="edit" label="Edit" className="square" onClick={() => setEditing(true)} />
+        <IconButton name="more" label="More" className="square" onClick={() => setMenu(true)} />
       </header>
 
       <main className="detail-body">
-        {habit.notes && <p className="notes">{habit.notes}</p>}
-        <Overview stats={s} color={color} />
+        <section className="hero">
+          <h1 className="hero-name">
+            {habit.name} <span>· {freqLabel(habit)}</span>
+          </h1>
+          {habit.question && <div className="hero-q">{habit.question}</div>}
+          <div className="hero-score" aria-label={`Score ${score}%`}>
+            {score}
+            <span>%</span>
+          </div>
+          <p className="hero-sum">
+            {sum.word(sum.m)} <b>{Math.abs(sum.m)}%</b> this month, {sum.word(sum.y) === sum.word(sum.m) ? '' : sum.word(sum.y).toLowerCase() + ' '}
+            <b>{Math.abs(sum.y)}%</b> this year. <b>{sum.totalText}</b>
+            {sum.streak > 0 ? (
+              <>
+                , and a <b style={{ color }}>{sum.streak}-day streak</b> going.
+              </>
+            ) : (
+              '.'
+            )}
+            {habit.archived && ' Archived.'}
+          </p>
+          {habit.notes && <p className="notes">{habit.notes}</p>}
+        </section>
+
         <ScoreChart stats={s} color={color} firstWeekday={fw} />
-        <HistoryChart stats={s} color={color} firstWeekday={fw} />
-        <Calendar stats={s} color={color} firstWeekday={fw} onTap={tapDay} />
+        <History stats={s} color={color} firstWeekday={fw} onTap={tapDay} />
         <Streaks stats={s} color={color} />
+        <Totals stats={s} color={color} firstWeekday={fw} />
         <Frequency stats={s} color={color} firstWeekday={fw} />
       </main>
 

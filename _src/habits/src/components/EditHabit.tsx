@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { PALETTE } from '../colors';
+import { PALETTE, usePalette } from '../colors';
 import { actions, getState, type HabitDraft } from '../store';
 import type { Habit, HabitType, TargetType } from '../types';
 import { Modal, Seg } from './ui';
@@ -37,6 +37,7 @@ function defaultColor(): number {
 const toInt = (s: string, lo: number, hi: number) => Math.min(hi, Math.max(lo, Math.round(Number(s) || lo)));
 
 export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => void }) {
+  const palette = usePalette();
   const [kind, setKind] = useState<Kind>(habit ? (habit.tapCount ? 'multi' : habit.type) : 'yesno');
   const type: HabitType = kind === 'yesno' ? 'yesno' : 'number';
   const [times, setTimes] = useState(String(habit?.tapCount ? habit.target : 2));
@@ -113,7 +114,7 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
         <div className="field">
           <label>Color</label>
           <div className="swatches">
-            {PALETTE.map((c, i) => (
+            {palette.map((c, i) => (
               <button
                 key={c}
                 type="button"
