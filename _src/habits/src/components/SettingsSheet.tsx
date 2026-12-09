@@ -6,6 +6,7 @@ import { disablePush, enablePush, pushStatus, sendTestPush } from '../push';
 import { actions } from '../store';
 import type { AppState, SortMode, Theme } from '../types';
 import { BackupSection } from './BackupSection';
+import { EditGroup } from './EditGroup';
 import { Modal, Seg } from './ui';
 
 function Row({ label, children }: { label: string; children: ReactNode }) {
@@ -111,6 +112,7 @@ export function SettingsSheet({
   const s = state.settings;
   const set = actions.setSettings;
   const fileRef = useRef<HTMLInputElement>(null);
+  const [newGroup, setNewGroup] = useState(false);
 
   const onImport = async (e: ChangeEvent<HTMLInputElement>) => {
     const f = e.target.files?.[0];
@@ -168,8 +170,12 @@ export function SettingsSheet({
           onClose();
         }}
       >
-        Reorder habits…
+        Reorder habits and groups…
       </button>
+      <button className="menu-item" onClick={() => setNewGroup(true)}>
+        New group…
+      </button>
+      {newGroup && <EditGroup state={state} onClose={() => setNewGroup(false)} />}
 
       <Reminders state={state} stats={stats} today={today} />
       <BackupSection state={state} onRestored={onClose} />

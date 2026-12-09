@@ -1,15 +1,16 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { dayFill, tint } from '../cells';
 import { inkOn, useColorOf } from '../colors';
-import { dayDate, fmtDay, type Day } from '../date';
+import { dayDate, dayToKey, fmtDay, fmtTime, weekdayOf, type Day } from '../date';
 import { usePress, useWidth } from '../hooks';
 import { C_AUTO, C_SKIP, C_YES, checkAt, currentStreak, fmtNum, freqLabel, isDone, scoreAt, valueAt, type Stats } from '../model';
 import { actions } from '../store';
-import type { AppState, Habit } from '../types';
+import { sortedGroups } from '../groups';
+import type { AppState, Group, Habit } from '../types';
 import { EditHabit } from './EditHabit';
 import { NumberPrompt } from './NumberPrompt';
 import { SettingsSheet } from './SettingsSheet';
-import { Icon, IconButton } from './ui';
+import { Icon, IconButton, ScrollEnd } from './ui';
 
 interface Props {
   state: AppState;
@@ -17,9 +18,42 @@ interface Props {
   today: Day;
 }
 
-const STRIP_DAYS = 7;
 const SQUARE = 12;
 const SQUARE_GAP = 3;
+/** How far back the date strip can be swiped. */
+const MAX_STRIP_DAYS = 400;
+
+interface Section {
+  key: string;
+  group: Group | null;
+  title: string;
+  list: Habit[];
+  /** Everything in the section, for the header's count (ignores "hide completed"). */
+  all: Habit[];
+  collapsible: boolean;
+}
+
+/** Groups you folded or unfolded by hand, per day. Anything else follows the group's own setting. */
+const COLLAPSE_KEY = 'habits/ui/collapsed';
+function useCollapseOverrides(dayKey: string) {
+  const [map, setMap] = useState<Record<string, boolean>>(() => {
+    try {
+      const raw = JSON.parse(localStorage.getItem(COLLAPSE_KEY) ?? '{}');
+      return raw && typeof raw === 'object' && raw.day === dayKey && raw.map && typeof raw.map === 'object' ? raw.map : {};
+    } catch {
+      return {};
+    }
+  });
+  const [forDay, setForDay] = useState(dayKey);
+  if (forDay !== dayKey) {
+    setForDay(dayKey);
+    setMap({});
+  }
+  useEffect(() => {
+    localStorage.setItem(COLLAPSE_KEY, JSON.stringify({ day: forDay, map }));
+  }, [forDay, map]);
+  return [map, (key: string, collapsed: boolean) => setMap((m) => ({ ...m, [key]: collapsed }))] as const;
+}
 
 export function HabitList({ state, stats, today }: Props) {
   const { habits, settings } = state;
@@ -34,11 +68,13 @@ export function HabitList({ state, stats, today }: Props) {
   const ref = useRef<HTMLElement>(null);
   const width = useWidth(ref);
   // Squares in each card's history strip: whatever fits beside the 52px button.
-  const nSquares = Math.max(7, Math.min(42, Math.floor((width - 24 - 26 - 12 - 52 + SQUARE_GAP) / (SQUARE + SQUARE_GAP))));
+  // Reorder mode swaps the button for two arrows, which take more room.
+  const nSquares = Math.max(7, Math.min(42, Math.floor((width - 24 - 26 - 12 - (reorder ? 96 : 52) + SQUARE_GAP) / (SQUARE + SQUARE_GAP))));
+  const [overrides, setOverride] = useCollapseOverrides(dayToKey(sel));
 
   const st = (h: Habit) => stats.get(h.id)!;
 
-  // A card you just tapped keeps its group until taps stop for a moment, so it doesn't jump
+  // A card you just tapped keeps its place until taps stop for a moment, so it doesn't jump
   // from To do to Done under your finger (and a quick second tap can't hit another habit).
   const [held, setHeld] = useState<ReadonlyMap<string, boolean>>(new Map());
   const holdTimer = useRef<number | undefined>(undefined);
@@ -83,14 +119,39 @@ export function HabitList({ state, stats, today }: Props) {
   };
   const [doneSel, totalSel] = doneOn(sel);
 
-  const groups: { title: string; list: Habit[] }[] = reorder
-    ? [{ title: '', list: manualOrder }]
-    : [
-        { title: 'To do', list: sorted.filter((h) => !h.archived && !doneIn(h)) },
-        { title: 'Done', list: settings.hideCompleted ? [] : sorted.filter((h) => !h.archived && doneIn(h)) },
-        { title: 'Archived', list: sorted.filter((h) => h.archived) },
-      ];
-  const orderIds = manualOrder.map((h) => h.id);
+  const groups = sortedGroups(state);
+  const grouped = groups.some((g) => active.some((h) => h.groupId === g.id));
+  const live = sorted.filter((h) => !h.archived);
+  const todoThenDone = (list: Habit[]) => [...list.filter((h) => !doneIn(h)), ...(settings.hideCompleted ? [] : list.filter((h) => doneIn(h)))];
+
+  let sections: Section[];
+  if (reorder) {
+    sections = grouped
+      ? [
+          ...groups.map((g) => {
+            const list = manualOrder.filter((h) => h.groupId === g.id);
+            return { key: g.id, group: g, title: g.name, list, all: list, collapsible: false };
+          }),
+          { key: 'other', group: null, title: 'Other', list: manualOrder.filter((h) => !h.groupId), all: [], collapsible: false },
+        ]
+      : [{ key: 'all', group: null, title: '', list: manualOrder, all: [], collapsible: false }];
+  } else if (grouped) {
+    sections = [
+      ...groups.map((g) => {
+        const all = live.filter((h) => h.groupId === g.id);
+        return { key: g.id, group: g, title: g.name, list: todoThenDone(all), all, collapsible: true };
+      }),
+    ];
+    const other = live.filter((h) => !h.groupId);
+    sections.push({ key: 'other', group: null, title: 'Other', list: todoThenDone(other), all: other, collapsible: true });
+    sections.push({ key: 'archived', group: null, title: 'Archived', list: sorted.filter((h) => h.archived), all: [], collapsible: false });
+  } else {
+    sections = [
+      { key: 'todo', group: null, title: 'To do', list: live.filter((h) => !doneIn(h)), all: [], collapsible: false },
+      { key: 'done', group: null, title: 'Done', list: settings.hideCompleted ? [] : live.filter((h) => doneIn(h)), all: [], collapsible: false },
+      { key: 'archived', group: null, title: 'Archived', list: sorted.filter((h) => h.archived), all: [], collapsible: false },
+    ];
+  }
 
   const tap = (h: Habit, day: Day) => {
     hold(h);
@@ -102,6 +163,32 @@ export function HabitList({ state, stats, today }: Props) {
   const title = back === 0 ? 'Today' : back === 1 ? 'Yesterday' : fmtDay(sel, { weekday: 'long' });
   const d = dayDate(sel);
   const dateLine = `${fmtDay(sel, { weekday: 'short' })} ${String(d.getUTCDate()).padStart(2, '0')} ${fmtDay(sel, { month: 'short' })}`;
+
+  // The strip reaches back to the oldest habit's first day (at least a week).
+  const first = active.length ? Math.min(...active.map((h) => st(h).start)) : today;
+  const stripDays = Math.min(MAX_STRIP_DAYS, Math.max(7, today - first + 1));
+
+  const cards = (sec: Section) =>
+    sec.list.map((h, i) => (
+      <HabitCard
+        key={h.id}
+        stats={st(h)}
+        sel={sel}
+        today={today}
+        nSquares={nSquares}
+        color={colorOf(h.color)}
+        onTap={() => tap(h, sel)}
+        onLong={h.tapCount ? () => setPrompt({ habit: h, day: sel }) : undefined}
+        reorder={
+          reorder
+            ? {
+                up: i > 0 ? () => actions.move(h.id, -1, sec.list.map((x) => x.id)) : undefined,
+                down: i < sec.list.length - 1 ? () => actions.move(h.id, 1, sec.list.map((x) => x.id)) : undefined,
+              }
+            : undefined
+        }
+      />
+    ));
 
   return (
     <div className="screen list-screen">
@@ -124,54 +211,87 @@ export function HabitList({ state, stats, today }: Props) {
           )}
         </div>
         {!reorder && active.length > 0 && (
-          <div className="date-strip">
-            {Array.from({ length: STRIP_DAYS }, (_, i) => {
-              const day = today - STRIP_DAYS + 1 + i;
-              const [done, total] = doneOn(day);
-              return (
-                <DateChip
-                  key={day}
-                  day={day}
-                  frac={total ? done / total : 0}
-                  selected={day === sel}
-                  label={`${fmtDay(day, { weekday: 'long', month: 'long', day: 'numeric' })}: ${done} of ${total} done`}
-                  onClick={() => pick(day)}
-                />
-              );
-            })}
+          <div className="date-strip" role="group" aria-label="Days. Swipe right for older days.">
+            <ScrollEnd resetKey="dates" className="date-scroll">
+              <div className="date-row">
+                {Array.from({ length: stripDays }, (_, i) => {
+                  const day = today - stripDays + 1 + i;
+                  const [done, total] = doneOn(day);
+                  return (
+                    <DateChip
+                      key={day}
+                      day={day}
+                      frac={total ? done / total : 0}
+                      selected={day === sel}
+                      label={`${fmtDay(day, { weekday: 'long', month: 'long', day: 'numeric' })}: ${done} of ${total} done`}
+                      onClick={() => pick(day)}
+                    />
+                  );
+                })}
+              </div>
+            </ScrollEnd>
           </div>
         )}
       </header>
 
       <main className="list" ref={ref}>
-        {groups.map(
-          (g) =>
-            g.list.length > 0 && (
-              <section key={g.title} className="group">
-                {g.title && <h2 className="group-title">{g.title}</h2>}
-                {g.list.map((h, i) => (
-                  <HabitCard
-                    key={h.id}
-                    stats={st(h)}
-                    sel={sel}
-                    today={today}
-                    nSquares={nSquares}
-                    color={colorOf(h.color)}
-                    onTap={() => tap(h, sel)}
-                    onLong={h.tapCount ? () => setPrompt({ habit: h, day: sel }) : undefined}
-                    reorder={
-                      reorder
-                        ? {
-                            up: i > 0 ? () => actions.move(h.id, -1, orderIds) : undefined,
-                            down: i < g.list.length - 1 ? () => actions.move(h.id, 1, orderIds) : undefined,
-                          }
-                        : undefined
-                    }
-                  />
-                ))}
+        {sections.map((sec) => {
+          if (!sec.list.length && !(sec.collapsible && sec.all.length)) return null;
+          if (reorder && sec.group) {
+            const gi = groups.indexOf(sec.group);
+            return (
+              <section key={sec.key} className="group">
+                <div className="group-head">
+                  <span className="group-name static">{sec.title}</span>
+                  <span className="spacer" />
+                  <button className="icon-btn" disabled={gi === 0} onClick={() => actions.moveGroup(sec.group!.id, -1)} aria-label={`Move group ${sec.title} up`}>
+                    <Icon name="up" />
+                  </button>
+                  <button className="icon-btn" disabled={gi === groups.length - 1} onClick={() => actions.moveGroup(sec.group!.id, 1)} aria-label={`Move group ${sec.title} down`}>
+                    <Icon name="down" />
+                  </button>
+                </div>
+                {cards(sec)}
               </section>
-            ),
-        )}
+            );
+          }
+          if (!sec.collapsible)
+            return (
+              <section key={sec.key} className="group">
+                {sec.title && <h2 className="group-title">{sec.title}</h2>}
+                {cards(sec)}
+              </section>
+            );
+          const done = sec.all.filter((h) => isDone(st(h), sel)).length;
+          const allDone = done === sec.all.length;
+          const auto = (sec.group ? sec.group.autoCollapse : true) && allDone;
+          const collapsed = overrides[sec.key] ?? auto;
+          const routine = sec.group?.routine ?? null;
+          const showStart = !!routine && sel === today && !allDone && (routine.days & (1 << weekdayOf(today))) !== 0;
+          return (
+            <section key={sec.key} className="group">
+              <SectionHead
+                section={sec}
+                done={done}
+                collapsed={collapsed}
+                showStart={showStart}
+                onToggle={() => setOverride(sec.key, !collapsed)}
+              />
+              {collapsed ? (
+                <button className="group-folded" onClick={() => setOverride(sec.key, false)} aria-label={`Show ${sec.title}`}>
+                  <span className="dots" aria-hidden>
+                    {sec.all.slice(0, 8).map((h) => (
+                      <span key={h.id} style={{ background: colorOf(h.color) }} />
+                    ))}
+                  </span>
+                  {allDone ? `All ${sec.all.length} done` : `${sec.all.length - done} to go`} · tap to show
+                </button>
+              ) : (
+                cards(sec)
+              )}
+            </section>
+          );
+        })}
 
         {habits.length === 0 && (
           <div className="empty">
@@ -181,7 +301,7 @@ export function HabitList({ state, stats, today }: Props) {
             </button>
           </div>
         )}
-        {active.length > 0 && settings.hideCompleted && totalSel > 0 && doneSel === totalSel && !reorder && <div className="empty">All done 🎉</div>}
+        {active.length > 0 && settings.hideCompleted && !grouped && totalSel > 0 && doneSel === totalSel && !reorder && <div className="empty">All done 🎉</div>}
       </main>
 
       {!reorder && habits.length > 0 && (
@@ -205,11 +325,64 @@ export function HabitList({ state, stats, today }: Props) {
   );
 }
 
+/**
+ * A group's header: its name opens the group page; the bar, count and chevron fold it away;
+ * a routine adds a Start button.
+ */
+function SectionHead({
+  section,
+  done,
+  collapsed,
+  showStart,
+  onToggle,
+}: {
+  section: Section;
+  done: number;
+  collapsed: boolean;
+  showStart: boolean;
+  onToggle: () => void;
+}) {
+  const g = section.group;
+  const total = section.all.length;
+  const allDone = done === total;
+  const routine = g?.routine ?? null;
+  return (
+    <div className="group-head">
+      {g ? (
+        <a className="group-name" href={`#/group/${encodeURIComponent(g.id)}`} aria-label={`Open ${g.name}`}>
+          <span>{g.name}</span>
+          <Icon name="right" size={14} />
+        </a>
+      ) : (
+        <span className="group-name static">{section.title}</span>
+      )}
+      {showStart && g && (
+        <a className="start-pill" href={`#/group/${encodeURIComponent(g.id)}/run`} aria-label={`Start ${g.name} routine`}>
+          <Icon name="play" size={11} style={{ fill: 'currentColor' }} />
+          Start
+          <span className="t">{fmtTime(routine!.time)}</span>
+        </a>
+      )}
+      {routine && !showStart && <span className="group-time">{fmtTime(routine.time)}</span>}
+      <button className="group-toggle" onClick={onToggle} aria-expanded={!collapsed} aria-label={`${collapsed ? 'Expand' : 'Collapse'} ${section.title}, ${done} of ${total} done`}>
+        <span className="group-bar">
+          <span className={allDone ? 'full' : ''} style={{ width: `${total ? (done / total) * 100 : 0}%` }} />
+        </span>
+        <span className={`group-count ${allDone ? 'full' : ''}`}>
+          {done}/{total}
+          {allDone && ' ✓'}
+        </span>
+        <Icon name={collapsed ? 'down' : 'up'} size={16} className="chev" />
+      </button>
+    </div>
+  );
+}
+
 function DateChip({ day, frac, selected, label, onClick }: { day: Day; frac: number; selected: boolean; label: string; onClick: () => void }) {
   const C = 2 * Math.PI * 18;
   return (
     <button className={`date-chip ${selected ? 'on' : ''}`} onClick={onClick} aria-label={label} aria-pressed={selected}>
-      <span className="wd">{fmtDay(day, { weekday: 'short' })}</span>
+      <span className={`wd ${dayDate(day).getUTCDate() === 1 ? 'month' : ''}`}>{fmtDay(day, dayDate(day).getUTCDate() === 1 ? { month: 'short' } : { weekday: 'short' })}</span>
       <span className="chip">
         <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden>
           <circle cx="20" cy="20" r="18" className="chip-track" />

@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react';
 import { dayToKey, isDayKey, today, type Day } from './date';
 import { nextCount } from './model';
-import { ENTRY_SKIP, ENTRY_YES, type AppState, type Entries, type Habit, type Reminder, type Settings } from './types';
+import { ENTRY_SKIP, ENTRY_YES, type AppState, type Entries, type Group, type Habit, type Reminder, type Settings } from './types';
 
 const KEY = 'habits/state/v1';
 
@@ -44,16 +44,31 @@ function normalizeHabit(raw: unknown, i: number): Habit {
     unit: str(h.unit),
     tapCount: h.tapCount === true && h.type === 'number',
     reminder: normalizeReminder(h.reminder),
+    groupId: typeof h.groupId === 'string' && h.groupId ? h.groupId : null,
     archived: h.archived === true,
     position: num(h.position, i),
     createdAt: isDayKey(h.createdAt) ? h.createdAt : dayToKey(today()),
   };
 }
 
+function normalizeGroup(raw: unknown, i: number): Group {
+  const g = isObj(raw) ? raw : {};
+  return {
+    id: str(g.id) || newId(),
+    name: str(g.name, 'Group').slice(0, 60) || 'Group',
+    position: num(g.position, i),
+    routine: normalizeReminder(g.routine),
+    routineRemind: g.routineRemind === true,
+    autoCollapse: g.autoCollapse !== false,
+  };
+}
+
 /** Validates anything (localStorage, an imported file) into a well-formed AppState. Throws if hopeless. */
 export function sanitizeState(raw: unknown): AppState {
   if (!isObj(raw) || !Array.isArray(raw.habits)) throw new Error('This file is not a habits backup.');
-  const habits = raw.habits.map(normalizeHabit);
+  const groups = (Array.isArray(raw.groups) ? raw.groups : []).map(normalizeGroup);
+  const groupIds = new Set(groups.map((g) => g.id));
+  const habits = raw.habits.map(normalizeHabit).map((h) => (h.groupId && !groupIds.has(h.groupId) ? { ...h, groupId: null } : h));
   const rawEntries = isObj(raw.entries) ? raw.entries : {};
   const entries: Record<string, Entries> = {};
   for (const h of habits) {
@@ -71,7 +86,7 @@ export function sanitizeState(raw: unknown): AppState {
     showArchived: s.showArchived === true,
     hideCompleted: s.hideCompleted === true,
   };
-  return { version: 1, habits, entries, settings };
+  return { version: 1, habits, groups, entries, settings };
 }
 
 function load(): AppState {
@@ -81,7 +96,7 @@ function load(): AppState {
   } catch (e) {
     console.error('Failed to load saved state', e);
   }
-  return { version: 1, habits: [], entries: {}, settings: defaultSettings() };
+  return { version: 1, habits: [], groups: [], entries: {}, settings: defaultSettings() };
 }
 
 let state: AppState = load();
@@ -168,6 +183,55 @@ export const actions = {
     const rest = state.habits.filter((h) => !rank.has(h.id)).sort((a, b) => a.position - b.position);
     rest.forEach((h, idx) => rank.set(h.id, order.length + idx));
     commit({ ...state, habits: state.habits.map((h) => ({ ...h, position: rank.get(h.id)! })) });
+  },
+
+  addGroup(name: string): string {
+    const id = newId();
+    const position = state.groups.reduce((m, g) => Math.max(m, g.position + 1), 0);
+    const group: Group = { id, name: name.trim() || 'Group', position, routine: null, routineRemind: false, autoCollapse: true };
+    commit({ ...state, groups: [...state.groups, group] });
+    return id;
+  },
+
+  /**
+   * Save a group and exactly which habits are in it, in order. Habits taken out go back to no
+   * group; the members keep the slots they had in the overall order, reshuffled into the new one.
+   */
+  saveGroup(id: string, patch: Partial<Omit<Group, 'id'>>, memberIds: string[]) {
+    const exists = state.groups.some((g) => g.id === id);
+    const groups = exists
+      ? state.groups.map((g) => (g.id === id ? { ...g, ...patch, id } : g))
+      : [...state.groups, { id, name: 'Group', position: state.groups.reduce((m, g) => Math.max(m, g.position + 1), 0), routine: null, routineRemind: false, autoCollapse: true, ...patch }];
+    const members = new Set(memberIds);
+    const slots = state.habits
+      .filter((h) => members.has(h.id))
+      .map((h) => h.position)
+      .sort((a, b) => a - b);
+    const slotOf = new Map(memberIds.filter((hid) => state.habits.some((h) => h.id === hid)).map((hid, i) => [hid, slots[i]]));
+    const habits = state.habits.map((h) => {
+      if (members.has(h.id)) return { ...h, groupId: id, position: slotOf.get(h.id) ?? h.position };
+      if (h.groupId === id) return { ...h, groupId: null };
+      return h;
+    });
+    commit({ ...state, groups, habits });
+  },
+
+  deleteGroup(id: string) {
+    commit({
+      ...state,
+      groups: state.groups.filter((g) => g.id !== id),
+      habits: state.habits.map((h) => (h.groupId === id ? { ...h, groupId: null } : h)),
+    });
+  },
+
+  /** Swap a group with its neighbour in the group order. */
+  moveGroup(id: string, dir: -1 | 1) {
+    const order = [...state.groups].sort((a, b) => a.position - b.position).map((g) => g.id);
+    const i = order.indexOf(id);
+    const j = i + dir;
+    if (i < 0 || j < 0 || j >= order.length) return;
+    [order[i], order[j]] = [order[j], order[i]];
+    commit({ ...state, groups: state.groups.map((g) => ({ ...g, position: order.indexOf(g.id) })) });
   },
 
   setSettings(patch: Partial<Settings>) {

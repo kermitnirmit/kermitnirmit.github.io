@@ -2,6 +2,7 @@ import { useMemo, useState, type ReactNode } from 'react';
 import { dayDate, fmtDay, startOfMonth, startOfWeek, nextBucket, type Bucket, type Day } from '../date';
 import { dayFill } from '../cells';
 import { bestStreaks, currentStreak, streaks, fmtNum, frequencyByMonth, historyBuckets, scoreBuckets, type BucketPoint, type Stats } from '../model';
+import { groupDayFraction, groupScoreBuckets, groupStart } from '../groups';
 import { ScrollEnd, Seg } from './ui';
 
 const pct = (v: number) => `${Math.round(v * 100)}%`;
@@ -330,3 +331,130 @@ export function Frequency({ stats, color, firstWeekday }: { stats: Stats; color:
   );
 }
 
+
+/** The group's score (the average of its habits') drawn over each habit's own score, faintly. */
+export function GroupScoreChart({ members, colors, firstWeekday, today }: { members: Stats[]; colors: string[]; firstWeekday: number; today: Day }) {
+  const [bucket, setBucket] = useState<Bucket>('week');
+  const pts = useMemo(() => groupScoreBuckets(members, bucket, firstWeekday, today), [members, bucket, firstWeekday, today]);
+  const lines = useMemo(
+    () =>
+      members.map((s) => {
+        const own = new Map(scoreBuckets(s, bucket, firstWeekday).map((p) => [p.start, p.value]));
+        return pts.map((p) => own.get(p.start));
+      }),
+    [members, bucket, firstWeekday, pts],
+  );
+  const width = Math.max(pts.length * COL, 1);
+  const H = TOP + PLOT_H + BOTTOM;
+  const y = (v: number) => TOP + (1 - v) * PLOT_H;
+  const x = (i: number) => i * COL + COL / 2;
+  const grid = [0, 0.25, 0.5, 0.75, 1];
+  const pathOf = (vals: (number | undefined)[]) => {
+    let d = '';
+    let pen = false;
+    vals.forEach((v, i) => {
+      if (v === undefined) return void (pen = false);
+      d += `${pen ? 'L' : 'M'}${x(i)},${y(v)}`;
+      pen = true;
+    });
+    return d;
+  };
+
+  return (
+    <Card title="Score" right={<Seg value={bucket} options={SCORE_BUCKETS} onChange={setBucket} />}>
+      <div className="chart-row">
+        <ScrollEnd resetKey={bucket}>
+          <svg width={width} height={H} className="chart">
+            {grid.map((g) => (
+              <line key={g} x1={0} x2={width} y1={y(g)} y2={y(g)} className="grid" />
+            ))}
+            {lines.map((vals, i) => (
+              <path key={members[i].habit.id} d={pathOf(vals)} fill="none" stroke={colors[i]} strokeOpacity={0.45} strokeWidth={1.5} strokeLinejoin="round" />
+            ))}
+            <path d={pathOf(pts.map((p) => p.value))} fill="none" stroke="var(--text)" strokeWidth={2.5} strokeLinejoin="round" />
+            {pts.map((p, i) => (
+              <circle key={p.start} cx={x(i)} cy={y(p.value)} r={2.75} fill="var(--text)" />
+            ))}
+            <XLabels points={pts} bucket={bucket} />
+          </svg>
+        </ScrollEnd>
+        <svg width={36} height={H} className="chart axis">
+          {grid.map((g) => (
+            <text key={g} x={32} y={y(g) + 4} textAnchor="end" className="axis-text">
+              {pct(g)}
+            </text>
+          ))}
+        </svg>
+      </div>
+      <div className="legend">
+        <span>
+          <i style={{ background: 'var(--text)', height: 2.5 }} />
+          Group
+        </span>
+        {members.map((s, i) => (
+          <span key={s.habit.id}>
+            <i style={{ background: colors[i], opacity: 0.7 }} />
+            {s.habit.name}
+          </span>
+        ))}
+      </div>
+    </Card>
+  );
+}
+
+/** One square per day since the group's first habit began; brighter = more of the group on track. */
+export function GroupHistory({ members, firstWeekday, today, resetKey }: { members: Stats[]; firstWeekday: number; today: Day; resetKey: string }) {
+  const first = startOfWeek(groupStart(members), firstWeekday);
+  const weeks = Math.floor((today - first) / 7) + 1;
+  const top = 18;
+  const H = top + STEP * 7;
+  const cells = [];
+  const months = [];
+  for (let w = 0; w < weeks; w++) {
+    const colStart = first + w * 7;
+    const m = startOfMonth(colStart + 6);
+    if (m >= colStart || (w === 0 && startOfMonth(colStart + 20) === m)) {
+      months.push(
+        <text key={`m${w}`} x={w * STEP + 2} y={12} className="axis-text">
+          {fmtDay(m, { month: 'short' })}
+        </text>,
+      );
+    }
+    for (let r = 0; r < 7; r++) {
+      const day = colStart + r;
+      if (day > today) continue;
+      const f = groupDayFraction(members, day);
+      const xx = w * STEP;
+      const yy = top + r * STEP;
+      cells.push(
+        <g key={day}>
+          <title>{`${fmtDay(day, { weekday: 'short', month: 'short', day: 'numeric' })}: ${f === null ? 'not started' : `${Math.round(f * 100)}% on track`}`}</title>
+          <rect x={xx} y={yy} width={CELL} height={CELL} rx={5} fill={f ? 'var(--text)' : 'var(--cell-empty)'} opacity={f ? 0.18 + 0.82 * f : f === null ? 0.4 : 1} />
+          {day === today && <rect x={xx - 1.5} y={yy - 1.5} width={CELL + 3} height={CELL + 3} rx={6.5} className="cal-today accent" />}
+          <text x={xx + CELL / 2} y={yy + CELL / 2 + 3.5} textAnchor="middle" className={f !== null && f > 0.6 ? 'cal-num inv' : 'cal-num'}>
+            {dayDate(day).getUTCDate()}
+          </text>
+        </g>,
+      );
+    }
+  }
+  return (
+    <Card title="History">
+      <div className="chart-row">
+        <ScrollEnd resetKey={resetKey}>
+          <svg width={weeks * STEP + 2} height={H + 2} className="chart" style={{ overflow: 'visible' }} role="img" aria-label="Each day, shaded by how much of the group was done">
+            {months}
+            {cells}
+          </svg>
+        </ScrollEnd>
+        <svg width={34} height={H} className="chart axis">
+          {Array.from({ length: 7 }, (_, r) => (
+            <text key={r} x={6} y={top + r * STEP + CELL / 2 + 4} className="axis-text">
+              {fmtDay(firstWeekday + r + 3, { weekday: 'short' })}
+            </text>
+          ))}
+        </svg>
+      </div>
+    </Card>
+  );
+}

@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo } from 'react';
+import { GroupDetail } from './components/GroupDetail';
 import { HabitDetail } from './components/HabitDetail';
 import { HabitList } from './components/HabitList';
+import { RoutineRunner } from './components/RoutineRunner';
 import { DarkContext } from './colors';
 import { hasNavigatedInApp, useDark, useHash, useToday } from './hooks';
 import { computeStats, type Stats } from './model';
@@ -41,16 +43,16 @@ export default function App() {
     else location.replace('#/');
   }, []);
 
-  const match = hash.match(/^#\/habit\/(.+)$/);
+  const habit = hash.match(/^#\/habit\/([^/]+)$/);
+  const group = hash.match(/^#\/group\/([^/]+)(\/run)?$/);
+  let screen;
+  if (habit) screen = <HabitDetail id={decodeURIComponent(habit[1])} state={state} stats={stats} today={today} onBack={goBack} />;
+  else if (group?.[2]) screen = <RoutineRunner key={hash} id={decodeURIComponent(group[1])} state={state} stats={stats} today={today} onExit={goBack} />;
+  else if (group) screen = <GroupDetail id={decodeURIComponent(group[1])} state={state} stats={stats} today={today} onBack={goBack} />;
+  else screen = <HabitList state={state} stats={stats} today={today} />;
   return (
     <DarkContext.Provider value={dark}>
-    <div className="app">
-      {match ? (
-        <HabitDetail id={decodeURIComponent(match[1])} state={state} stats={stats} today={today} onBack={goBack} />
-      ) : (
-        <HabitList state={state} stats={stats} today={today} />
-      )}
-    </div>
+      <div className="app">{screen}</div>
     </DarkContext.Provider>
   );
 }

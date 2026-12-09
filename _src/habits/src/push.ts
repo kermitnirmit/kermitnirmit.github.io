@@ -1,9 +1,10 @@
 /**
  * Reminder notifications: subscribes this device to Web Push and keeps the reminder service
  * (worker/index.ts) told which habits have reminders and which are already done today.
- * Only habit names, questions, reminder times and today's done flags are sent.
+ * Only habit and group names, questions, reminder times and today's done flags are sent.
  */
 import { dayToKey, type Day } from './date';
+import { membersOf } from './groups';
 import { isDone, type Stats } from './model';
 import { api, SERVER_URL, setSetupKey } from './server';
 import { newId } from './store';
@@ -57,17 +58,32 @@ interface Snapshot {
 }
 
 function payload({ state, stats, today }: Snapshot, sub: PushSubscription) {
-  const live = state.habits.filter((h) => !h.archived && h.reminder);
   const date = dayToKey(today);
+  const doneToday = (id: string) => {
+    const s = stats.get(id);
+    return !!s && isDone(s, today);
+  };
   const done: Record<string, string> = {};
-  for (const h of live) {
-    const s = stats.get(h.id);
-    if (s && isDone(s, today)) done[h.id] = date;
+  const reminders: { id: string; name: string; body: string; time: string; days: number; url: string }[] = [];
+  // A routine with its own reminder stands in for its habits' reminders.
+  const routineGroups = state.groups.filter((g) => g.routine && g.routineRemind);
+  const covered = new Set(routineGroups.map((g) => g.id));
+  for (const h of state.habits) {
+    if (h.archived || !h.reminder || (h.groupId && covered.has(h.groupId))) continue;
+    if (doneToday(h.id)) done[h.id] = date;
+    reminders.push({ id: h.id, name: h.name, body: h.question, time: h.reminder.time, days: h.reminder.days, url: `./#/habit/${encodeURIComponent(h.id)}` });
+  }
+  for (const g of routineGroups) {
+    const members = membersOf(state, g.id);
+    if (!members.length) continue;
+    const id = `group-${g.id}`;
+    if (members.every((h) => doneToday(h.id))) done[id] = date;
+    reminders.push({ id, name: `${g.name} routine`, body: members.map((h) => h.name).join(' · '), time: g.routine!.time, days: g.routine!.days, url: `./#/group/${encodeURIComponent(g.id)}/run` });
   }
   return {
     subscription: sub.toJSON(),
     tz: Intl.DateTimeFormat().resolvedOptions().timeZone,
-    reminders: live.map((h) => ({ id: h.id, name: h.name, body: h.question, time: h.reminder!.time, days: h.reminder!.days })),
+    reminders,
     done,
   };
 }

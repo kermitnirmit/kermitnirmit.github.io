@@ -80,6 +80,11 @@ function validSubscription(x: unknown, env: Env): PushSubscriptionJSON | null {
   return { endpoint: s.endpoint, keys: { p256dh: s.keys.p256dh, auth: s.keys.auth } };
 }
 
+/** Only links back into the app itself: "./#/" followed by a plain route. */
+function appUrl(x: unknown): string | undefined {
+  return typeof x === 'string' && x.length <= 120 && /^\.\/#\/[A-Za-z0-9/_%.-]*$/.test(x) ? x : undefined;
+}
+
 function validReminders(x: unknown): Reminder[] {
   if (!Array.isArray(x)) return [];
   return x
@@ -90,6 +95,7 @@ function validReminders(x: unknown): Reminder[] {
       body: str(r?.body, 200),
       time: str(r?.time, 5),
       days: typeof r?.days === 'number' ? r.days & 127 : 127,
+      url: appUrl(r?.url),
     }))
     .filter((r) => r.id && parseTime(r.time) !== null && r.days);
 }
@@ -220,7 +226,7 @@ export async function runReminders(env: Env, now = new Date()) {
       if (!due.length) continue;
       let gone = false;
       for (const r of due) {
-        const res = await sendPush(dev.sub, { title: r.name, body: r.body, tag: `habit-${r.id}`, url: `./#/habit/${encodeURIComponent(r.id)}` }, vapid(env));
+        const res = await sendPush(dev.sub, { title: r.name, body: r.body, tag: `habit-${r.id}`, url: r.url ?? `./#/habit/${encodeURIComponent(r.id)}` }, vapid(env));
         if (res.ok) dev.sent[r.id] = local.date;
         else if (res.gone) gone = true;
         else console.warn(`push to ${name} failed: ${res.status} ${res.body.slice(0, 200)}`);

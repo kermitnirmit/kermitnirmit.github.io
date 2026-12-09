@@ -1,6 +1,6 @@
 import { useEffect, useState, type CSSProperties } from 'react';
 import { inkOn, useColorOf } from '../colors';
-import type { Day } from '../date';
+import { fmtTime, fmtWeekdays as fmtDays, type Day } from '../date';
 import { currentStreak, fmtNum, freqLabel, scoreAt, totalReps, valueAt, type Stats } from '../model';
 import { actions } from '../store';
 import type { AppState } from '../types';
@@ -16,13 +16,6 @@ interface Props {
   today: Day;
   onBack: () => void;
 }
-
-const fmtTime = (t: string) => {
-  const [h, m] = t.split(':').map(Number);
-  return new Date(2000, 0, 1, h, m).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
-};
-const fmtDays = (mask: number) =>
-  ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].filter((_, i) => mask & (1 << i)).join(' ');
 
 /** "Up 4% this month, 31% this year. 152 check-ins, and a 12-day streak going." */
 function summary(s: Stats) {

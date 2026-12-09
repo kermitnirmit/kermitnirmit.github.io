@@ -6,7 +6,8 @@ import { ENTRY_SKIP, ENTRY_YES, type Entries, type Habit } from './types';
 const T = keyToDay('2026-12-08');
 const habit = (p: Partial<Habit> = {}): Habit => ({
   id: 'h', name: 'H', question: '', notes: '', color: 0, type: 'yesno', freqNum: 1, freqDen: 1,
-  target: 1, targetType: 'atLeast', unit: '', tapCount: false, reminder: null, archived: false, position: 0, createdAt: dayToKey(T - 100), ...p,
+  target: 1, targetType: 'atLeast', unit: '', tapCount: false, reminder: null,
+    groupId: null, archived: false, position: 0, createdAt: dayToKey(T - 100), ...p,
 });
 const yes = (...offsets: number[]): Entries => Object.fromEntries(offsets.map((o) => [dayToKey(T - o), ENTRY_YES]));
 

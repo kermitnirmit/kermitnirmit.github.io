@@ -96,3 +96,12 @@ export function fmtDay(day: Day, opts: Intl.DateTimeFormatOptions): string {
   }
   return f.format(dayDate(day));
 }
+
+/** "HH:MM" (24-hour) as the phone shows times, e.g. "9:30 PM". */
+export function fmtTime(t: string): string {
+  const [h, m] = t.split(':').map(Number);
+  return new Date(2000, 0, 1, h, m).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+}
+
+/** Weekday bitmask (bit 0 = Sunday) as "Mon Wed Fri". */
+export const fmtWeekdays = (mask: number) => ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].filter((_, i) => mask & (1 << i)).join(' ');

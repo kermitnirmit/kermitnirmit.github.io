@@ -11,6 +11,8 @@ export interface Reminder {
   time: string;
   /** Weekdays it fires on: bit 0 = Sunday … bit 6 = Saturday. */
   days: number;
+  /** Where tapping the notification goes, inside the app (e.g. "./#/group/<id>/run"). */
+  url?: string;
 }
 
 export interface Device {

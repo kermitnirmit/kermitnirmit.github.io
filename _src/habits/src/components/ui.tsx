@@ -10,6 +10,10 @@ const paths = {
   up: 'M6 15l6-6 6 6',
   down: 'M6 9l6 6 6-6',
   more: 'M5.5 12h.01M12 12h.01M18.5 12h.01',
+  right: 'M9 6l6 6-6 6',
+  play: 'M8 5.5v13l10.5-6.5z',
+  close: 'M6 6l12 12M18 6L6 18',
+  minus: 'M5 12h14',
 } as const;
 
 export type IconName = keyof typeof paths;
@@ -101,7 +105,7 @@ export function Seg<T extends string | number>({ value, options, onChange }: { v
  * changes. When the content grows on the left (an older day got logged), it keeps what you were
  * looking at in place instead of jumping.
  */
-export function ScrollEnd({ children, resetKey }: { children: ReactNode; resetKey: unknown }) {
+export function ScrollEnd({ children, resetKey, className }: { children: ReactNode; resetKey: unknown; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const last = useRef<{ key: unknown; width: number } | null>(null);
   useLayoutEffect(() => {
@@ -113,7 +117,7 @@ export function ScrollEnd({ children, resetKey }: { children: ReactNode; resetKe
     last.current = { key: resetKey, width: el.scrollWidth };
   });
   return (
-    <div className="hscroll" ref={ref}>
+    <div className={`hscroll ${className ?? ''}`} ref={ref}>
       {children}
     </div>
   );

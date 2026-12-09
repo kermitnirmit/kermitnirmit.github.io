@@ -20,9 +20,23 @@ export interface Habit {
   tapCount: boolean;
   /** Daily notification time, or null for none. */
   reminder: Reminder | null;
+  /** The group it is listed under on Today, or null. */
+  groupId: string | null;
   archived: boolean;
   position: number;
   createdAt: string; // YYYY-MM-DD
+}
+
+export interface Group {
+  id: string;
+  name: string;
+  position: number;
+  /** Optional routine: a Start button that walks through the group's habits in order, at this time. */
+  routine: Reminder | null;
+  /** One notification for the routine instead of one per habit. */
+  routineRemind: boolean;
+  /** Fold the group away on Today once everything in it is done. */
+  autoCollapse: boolean;
 }
 
 export interface Reminder {
@@ -49,6 +63,7 @@ export interface Settings {
 export interface AppState {
   version: 1;
   habits: Habit[];
+  groups: Group[];
   entries: Record<string, Entries>;
   settings: Settings;
 }

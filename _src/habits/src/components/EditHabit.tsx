@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { PALETTE, usePalette } from '../colors';
+import { sortedGroups } from '../groups';
 import { actions, getState, type HabitDraft } from '../store';
 import type { Habit, HabitType, TargetType } from '../types';
 import { Modal, Seg } from './ui';
@@ -38,7 +39,7 @@ const WEEKDAY_NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', '
 
 const toInt = (s: string, lo: number, hi: number) => Math.min(hi, Math.max(lo, Math.round(Number(s) || lo)));
 
-export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => void }) {
+export function EditHabit({ habit, onClose, groupId: initialGroup }: { habit?: Habit; onClose: () => void; groupId?: string }) {
   const palette = usePalette();
   const [kind, setKind] = useState<Kind>(habit ? (habit.tapCount ? 'multi' : habit.type) : 'yesno');
   const type: HabitType = kind === 'yesno' ? 'yesno' : 'number';
@@ -58,6 +59,9 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
   const [remind, setRemind] = useState(!!habit?.reminder);
   const [remTime, setRemTime] = useState(habit?.reminder?.time ?? '20:00');
   const [remDays, setRemDays] = useState(habit?.reminder?.days ?? 127);
+  const groups = sortedGroups(getState());
+  const [groupId, setGroupId] = useState<string | null>(habit ? habit.groupId : (initialGroup ?? null));
+  const [newGroup, setNewGroup] = useState<string | null>(null);
   const [period, setPeriod] = useState<number>(habit?.type === 'number' ? ([1, 7, 30].includes(habit.freqDen) ? habit.freqDen : 7) : 1);
 
   const save = (e: FormEvent) => {
@@ -75,6 +79,8 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
       }
     } else if (kind === 'number') freqDen = period;
 
+    let gid = groupId;
+    if (newGroup !== null && newGroup.trim()) gid = actions.addGroup(newGroup);
     const draft: HabitDraft = {
       name: name.trim(),
       question: question.trim(),
@@ -88,6 +94,7 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
       unit: kind === 'multi' ? 'times' : kind === 'number' ? unit.trim() : '',
       tapCount: kind === 'multi',
       reminder: remind && remDays && /^\d\d:\d\d$/.test(remTime) ? { time: remTime, days: remDays } : null,
+      groupId: gid,
     };
     if (habit) actions.updateHabit(habit.id, draft);
     else actions.addHabit(draft);
@@ -115,6 +122,41 @@ export function EditHabit({ habit, onClose }: { habit?: Habit; onClose: () => vo
         <div className="field">
           <label htmlFor="h-name">Name</label>
           <input id="h-name" autoFocus={!habit} value={name} onChange={(e) => setName(e.target.value)} placeholder={NAME_HINT[kind]} required />
+        </div>
+
+        <div className="field">
+          <label>Group</label>
+          <div className="chips" role="group" aria-label="Group">
+            {[{ id: null, name: 'None' }, ...groups].map((g) => (
+              <button
+                key={g.id ?? 'none'}
+                type="button"
+                className={newGroup === null && groupId === g.id ? 'chip-btn on' : 'chip-btn'}
+                aria-pressed={newGroup === null && groupId === g.id}
+                onClick={() => {
+                  setGroupId(g.id);
+                  setNewGroup(null);
+                }}
+              >
+                {g.name}
+              </button>
+            ))}
+            {newGroup === null ? (
+              <button type="button" className="chip-btn dashed" onClick={() => setNewGroup('')}>
+                + New group
+              </button>
+            ) : (
+              <input
+                className="chip-input"
+                autoFocus
+                value={newGroup}
+                onChange={(e) => setNewGroup(e.target.value)}
+                placeholder="Group name"
+                aria-label="New group name"
+                maxLength={60}
+              />
+            )}
+          </div>
         </div>
 
         <div className="field">
