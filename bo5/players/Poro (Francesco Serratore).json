@@ -1,6 +1,6 @@
 {
   "player": "Poro (Francesco Serratore)",
-  "generated": "2026-12-06",
+  "generated": "2026-12-10",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2025-03-14","Prime League 2nd Division 2025 Spring Playoffs","Round 1","TeamOrangeGaming Academy","Footprint Gaming","WWW","","dom","S"],
@@ -22,7 +22,8 @@
     ["2026-07-31","Prime League 2nd Division 2026 Season Finals","Round 2","Babos Gaming","DKB XPERION NXT","LLL","","dom","S"],
     ["2026-08-03","Prime League 2nd Division 2026 Season Finals","Round 2","Babos Gaming","Reveal Multigaming","LWWLL","p","dom","S"],
     ["2026-11-28","Prime League 2nd Division 2027 Fall Playoffs","Round 1","Babos Gaming","VfB eSports","WLLL","","dom","S"],
-    ["2026-12-05","Prime League 2nd Division 2027 Fall Playoffs","Round 1","Babos Gaming","regnum4games","WLWW","","dom","S"]
+    ["2026-12-05","Prime League 2nd Division 2027 Fall Playoffs","Round 1","Babos Gaming","regnum4games","WLWW","","dom","S"],
+    ["2026-12-08","Prime League 2nd Division 2027 Fall Playoffs","Round 2","Babos Gaming","The Bandits Prime","WLWLL","","dom","S"]
   ],
   "unknown": []
 }
