@@ -1,0 +1,28 @@
+{
+  "player": "Afriibi",
+  "generated": "2026-12-11",
+  "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
+  "series": [
+    ["2024-07-16","Elite Series 2024 Summer Playoffs","Round 1","mCon esports","Myth Esports","WLLL","","dom","S"],
+    ["2024-07-24","Elite Series 2024 Summer Playoffs","Semifinal","mCon esports","ZennIT","LLWWW","","dom","S"],
+    ["2024-07-27","Elite Series 2024 Summer Playoffs","Final","mCon esports","Myth Esports","WLWW","","dom","S"],
+    ["2024-11-04","Elite Series 2024 Benelux Masters","Quarterfinal","mCon esports","SNOOZE Esports","LWLL","","dom","S"],
+    ["2025-02-27","TransIP Road Of Legends 2025 Winter Split","Playoffs Round 1","ZennIT","A One Man Army","WWW","","dom","S"],
+    ["2025-03-06","TransIP Road Of Legends 2025 Winter Split","Final","ZennIT","mCon esports","WLWLW","","dom","S"],
+    ["2025-03-20","EMEA Masters 2025 Winter","Quarterfinal","ZennIT","Karmine Corp Blue","LWLL","","dom","S"],
+    ["2025-05-24","TransIP Road Of Legends 2025 Spring Playoffs","Final","ZennIT","mCon esports","WWW","","dom","S"],
+    ["2025-06-14","EMEA Masters 2025 Spring","Round of 16","ZennIT","Barça eSports","LLWL","","dom","S"],
+    ["2026-02-24","Prime League 2nd Division 2026 Winter Playoffs","Round 1","6GPA","VfB eSports","LWLL","","dom","S"],
+    ["2026-03-08","Prime League 2nd Division 2026 Winter Playoffs","Round 2","SixSeven","Reveal Multigaming","WWLLW","","dom","S"],
+    ["2026-03-11","Prime League 2nd Division 2026 Winter Playoffs","Round 3","SixSeven","VfB eSports","LWLL","","dom","S"],
+    ["2026-05-30","Hitpoint Masters 2026 Spring Playoffs","Round 3","CITA Kaizen","Nightbirds","LLWWW","","dom","S"],
+    ["2026-06-05","Hitpoint Masters 2026 Spring Playoffs","Final","CITA Kaizen","Nightbirds","WWW","","dom","S"],
+    ["2026-09-07","NLC 2026 Summer Split","Round 4","Ruddy Corporation","Arctic Pandas","WWW","","dom","S"],
+    ["2026-09-16","NLC 2026 Summer Split","Final","Ruddy Corporation","Verdant","LWWW","","dom","S"],
+    ["2026-10-07","EMEA Masters 2026 Summer Main Event","Round of 16","Ruddy Corporation","Anubis Gaming","LLWWL","","dom","S"],
+    ["2026-12-05","Legends Premier League Season 5","Quarterfinal","Colossal Gaming","Francesinhas","WWW","r","dom","S"],
+    ["2026-12-08","Legends Premier League Season 5","Semifinal","Colossal Gaming","Valerion","WLWLW","r","dom","S"],
+    ["2026-12-10","Legends Premier League Season 5","Final","Colossal Gaming","WLGaming Esports","LWLWL","r","dom","S"]
+  ],
+  "unknown": []
+}

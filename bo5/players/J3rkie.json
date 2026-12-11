@@ -1,6 +1,6 @@
 {
   "player": "J3rkie",
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2023-05-02","Hitpoint 3rd Division 2023 Spring Playoffs","Round 1","Go Elements","Team Meliora","LLL","r","dom","S"],
@@ -33,7 +33,8 @@
     ["2026-09-16","NLC 2026 Summer Split","Final","Ruddy Corporation","Verdant","LWWW","","dom","S"],
     ["2026-10-07","EMEA Masters 2026 Summer Main Event","Round of 16","Ruddy Corporation","Anubis Gaming","LLWWL","","dom","S"],
     ["2026-12-05","Legends Premier League Season 5","Quarterfinal","Colossal Gaming","Francesinhas","WWW","r","dom","S"],
-    ["2026-12-08","Legends Premier League Season 5","Semifinal","Colossal Gaming","Valerion","WLWLW","r","dom","S"]
+    ["2026-12-08","Legends Premier League Season 5","Semifinal","Colossal Gaming","Valerion","WLWLW","r","dom","S"],
+    ["2026-12-10","Legends Premier League Season 5","Final","Colossal Gaming","WLGaming Esports","LWLWL","r","dom","S"]
   ],
   "unknown": [
     ["2023-05-27","Hitpoint 2nd Division Challengers 2023 Summer Qualifiers","Round 1","Team UNiTY","FLY5","3-2","","dom","S"]

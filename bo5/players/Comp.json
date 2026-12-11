@@ -1,6 +1,6 @@
 {
   "player": "Comp",
-  "generated": "2026-12-08",
+  "generated": "2026-12-11",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2018-04-02","Gamers Assembly 2018","Grand Final","Team-LDLC","GamersOrigin","LLL","r","dom",""],
@@ -31,7 +31,8 @@
     ["2026-11-28","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","WLGaming Esports","Gamespace Mediterranean College Esports","WWW","","dom","S"],
     ["2026-12-03","Legends Premier League Season 5","Quarterfinal","WLGaming Esports","Forsaken (Polish Team)","WLWW","r","dom","S"],
     ["2026-12-05","Hellenic Legends League 2026 Super Cup","Stage 2 Round 2","WLGaming Esports","Valerion","LLWL","","dom","S"],
-    ["2026-12-07","Legends Premier League Season 5","Semifinal","WLGaming Esports","Arctic Pandas","LWWLW","r","dom","S"]
+    ["2026-12-07","Legends Premier League Season 5","Semifinal","WLGaming Esports","Arctic Pandas","LWWLW","r","dom","S"],
+    ["2026-12-10","Legends Premier League Season 5","Final","WLGaming Esports","Colossal Gaming","WLWLW","r","dom","S"]
   ],
   "unknown": [
     ["2017-07-05","League Greek Championship Season 2 Playoffs","Semifinal","Greek Regenesis","Different Dimension","3-1","","dom",""],
