@@ -1,6 +1,6 @@
 {
   "player": "Empyros",
-  "generated": "2026-12-10",
+  "generated": "2026-12-12",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2023-03-17","PG Nationals 2023 Spring Playoffs","Round 1","DSYRE","Axolotl","WWLW","","dom","S"],
@@ -25,7 +25,8 @@
     ["2025-10-12","EMEA Masters 2025 Summer Main Event","Round of 16","Gentle Mates","ROSSMANN Centaurs","LWLL","","dom","S"],
     ["2026-12-04","Legends Premier League Season 5","Quarterfinal","Valerion","Sawadika","WLWW","r","dom","S"],
     ["2026-12-05","Hellenic Legends League 2026 Super Cup","Stage 2 Round 2","Valerion","WLGaming Esports","WWLW","","dom","S"],
-    ["2026-12-08","Legends Premier League Season 5","Semifinal","Valerion","Colossal Gaming","LWLWL","r","dom","S"]
+    ["2026-12-08","Legends Premier League Season 5","Semifinal","Valerion","Colossal Gaming","LWLWL","r","dom","S"],
+    ["2026-12-11","Legends Premier League Season 5","Third-Place Match","Valerion","Arctic Pandas","WWW","r","dom","S"]
   ],
   "unknown": [
     ["2026-11-29","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","Valerion","Team Phantasma","3-1","WWW","dom","S"]

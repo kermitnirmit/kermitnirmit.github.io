@@ -1,6 +1,6 @@
 {
   "player": "Peppe",
-  "generated": "2026-12-10",
+  "generated": "2026-12-12",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-07-20","Greek Legends League 2020 Summer Playoffs","Semifinal","Game Changers (Greek Team)","WLGaming Esports","WLLL","","dom","S"],
@@ -59,7 +59,8 @@
     ["2026-10-06","EMEA Masters 2026 Summer Main Event","Round of 16","Valerion","Solary","LLL","","dom","S"],
     ["2026-12-04","Legends Premier League Season 5","Quarterfinal","Valerion","Sawadika","WLWW","r","dom","S"],
     ["2026-12-05","Hellenic Legends League 2026 Super Cup","Stage 2 Round 2","Valerion","WLGaming Esports","WWLW","","dom","S"],
-    ["2026-12-08","Legends Premier League Season 5","Semifinal","Valerion","Colossal Gaming","LWLWL","r","dom","S"]
+    ["2026-12-08","Legends Premier League Season 5","Semifinal","Valerion","Colossal Gaming","LWLWL","r","dom","S"],
+    ["2026-12-11","Legends Premier League Season 5","Third-Place Match","Valerion","Arctic Pandas","WWW","r","dom","S"]
   ],
   "unknown": [
     ["2019-12-01","Greek Legends League 2019 Winter Playoffs","Round 1","Aris Esports","Pyrsos Esports","2-3","LLWL","dom","S"],

@@ -1,6 +1,6 @@
 {
   "player": "DenVoksne",
-  "generated": "2026-12-08",
+  "generated": "2026-12-12",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-08-08","NLC 2021 Summer Playoffs","Final","Tricked Esport","Fnatic Rising","LLWWW","","dom","S"],
@@ -43,7 +43,8 @@
     ["2026-09-01","Prime League 1st Division 2026 Summer Playoffs","Round 2","Unicorns of Love Sexy Edition","Kaufland Hangry Knights","LWLL","","dom","S"],
     ["2026-10-07","EMEA Masters 2026 Summer Main Event","Round of 16","Unicorns of Love Sexy Edition","Kaufland Hangry Knights","WLLL","","dom","S"],
     ["2026-12-02","Legends Premier League Season 5","Quarterfinal","Arctic Pandas","regnum4games","WWW","r","dom","S"],
-    ["2026-12-07","Legends Premier League Season 5","Semifinal","Arctic Pandas","WLGaming Esports","WLLWL","r","dom","S"]
+    ["2026-12-07","Legends Premier League Season 5","Semifinal","Arctic Pandas","WLGaming Esports","WLLWL","r","dom","S"],
+    ["2026-12-11","Legends Premier League Season 5","Third-Place Match","Arctic Pandas","Valerion","LLL","r","dom","S"]
   ],
   "unknown": []
 }
