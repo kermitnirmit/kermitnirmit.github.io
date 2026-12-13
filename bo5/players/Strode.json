@@ -1,6 +1,6 @@
 {
   "player": "Strode",
-  "generated": "2026-10-23",
+  "generated": "2026-12-13",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-08-22","Hitpoint Challengers 2020 Summer Playoffs","Semifinal","eSuba Academy","Cyber Gaming Academy","WWLW","","dom","S"],
@@ -61,7 +61,8 @@
     ["2026-06-05","Hitpoint Masters 2026 Spring Playoffs","Final","Nightbirds","CITA Kaizen","LLL","","dom","S"],
     ["2026-09-08","Hitpoint Masters 2026 Summer Playoffs","Round 1","Nightbirds","EXILE esports","WWW","","dom","S"],
     ["2026-09-15","Hitpoint Masters 2026 Summer Playoffs","Round 3","Nightbirds","CITA Kaizen","WWW","","dom","S"],
-    ["2026-09-20","Hitpoint Masters 2026 Summer Playoffs","Final","Nightbirds","eSuba","WWW","","dom","S"]
+    ["2026-09-20","Hitpoint Masters 2026 Summer Playoffs","Final","Nightbirds","eSuba","WWW","","dom","S"],
+    ["2026-12-12","Streamers Clash Season 5","Final","Lynx Dark Tulenyx","Natyly Masové Kuličky","WLWW","","dom","S"]
   ],
   "unknown": [
     ["2021-04-30","ELEAGUE Spring Cup 2021 Qualifiers","Playoffs","eSuba Academy","XXXXXX","1-3","","dom","S"],

@@ -1,0 +1,36 @@
+{
+  "player": "Painful",
+  "generated": "2026-12-13",
+  "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
+  "series": [
+    ["2022-11-10","NLC 2nd Division 2023 Spring Promotion 2","Round 1","Karolinerna","Invulnerables Esports","WLLL","","dom","S"],
+    ["2022-11-15","NLC 2nd Division 2023 Spring Promotion 2","Round 1","Karolinerna","Formulation Gaming","LLL","","dom","S"],
+    ["2023-04-06","NLC 2nd Division 2023 Spring Playoffs","Round 3","THUNDR Esports","Lundqvist Lightside","WWW","r","dom","S"],
+    ["2023-08-12","NLC 2nd Division 2023 Summer Playoffs","Round 1","Lundqvist Lightside","Munster Rugby Gaming","LLL","","dom","S"],
+    ["2023-08-17","NLC 2nd Division 2023 Summer Playoffs","Round 1","Lundqvist Lightside","BlueWhites","LWLWW","","dom","S"],
+    ["2023-08-20","NLC 2nd Division 2023 Summer Playoffs","Round 2","Lundqvist Lightside","Lionscreed","LWWW","","dom","S"],
+    ["2023-08-24","NLC 2nd Division 2023 Summer Playoffs","Round 3","Lundqvist Lightside","Munster Rugby Gaming","WLWW","","dom","S"],
+    ["2023-08-27","NLC 2nd Division 2023 Summer Playoffs","Final","Lundqvist Lightside","Venomcrest Esports","LLWL","","dom","S"],
+    ["2023-09-11","NLC 2024 Promotion","Round 1","Lundqvist Lightside","Venomcrest Esports","WWLW","","dom","S"],
+    ["2023-09-13","NLC 2024 Promotion","Round 2","Lundqvist Lightside","UniQ Esports Club","WWW","","dom","S"],
+    ["2024-03-14","NLC 2024 Spring Playoffs","Round 1","Venomcrest Esports","Ruddy Esports","LLL","","dom","S"],
+    ["2024-10-30","Aurora Cup 2024","Quarterfinal","Venomcrest Esports","Bitfix Gaming","WWW","","dom","S"],
+    ["2024-11-06","Aurora Cup 2024","Semifinal","Venomcrest Esports","Ruddy Esports","LWLWW","","dom","S"],
+    ["2024-11-12","Aurora Cup 2024","Final","Venomcrest Esports","Verdant","LLWL","","dom","S"],
+    ["2025-02-27","TransIP Road Of Legends 2025 Winter Split","Playoffs Round 1","A One Man Army","ZennIT","LLL","","dom","S"],
+    ["2025-03-04","TransIP Road Of Legends 2025 Winter Split","Semifinal","A One Man Army","mCon esports","LLL","","dom","S"],
+    ["2025-05-15","TransIP Road Of Legends 2025 Spring Playoffs","Round 2","A One Man Army","Myth Esports","LWWW","","dom","S"],
+    ["2025-05-20","TransIP Road Of Legends 2025 Spring Playoffs","Semifinal","A One Man Army","mCon esports","LLL","","dom","S"],
+    ["2026-04-12","RIVALS LEAGUE 2026 Season 1","Final","Bulldog Academy","B2U","WLLL","","dom","S"],
+    ["2026-12-12","RIVALS LEAGUE 2026 Season 2 Playoffs","Round 4","Tung Sahur Mid","Turbo Gaming","WLWLW","","dom","S"]
+  ],
+  "unknown": [
+    ["2022-03-06","Svenska Onlineligan 2022 Season 4 Playoffs","Final","Viperio","Karolinerna Black","2-3","","dom","S"],
+    ["2022-12-18","Svenska Onlineligan 2022 Season 5 Playoffs","Final","Karolinerna","Blade Edge","1-3","","dom","S"],
+    ["2023-03-26","NLC 2nd Division 2023 Spring Playoffs","Round 1","THUNDR Esports","Venomcrest Esports","3-2","","dom","S"],
+    ["2023-04-16","NLC 2nd Division 2023 Spring Playoffs","Final","THUNDR Esports","Lundqvist Lightside","3-2","","dom","S"],
+    ["2026-03-10","RIVALS LEAGUE 2026 Season 1","Quarterfinal","Bulldog Academy","Team CD","3-1","","dom","S"],
+    ["2026-03-17","RIVALS LEAGUE 2026 Season 1","Semifinal","Bulldog Academy","2 Massive","3-2","","dom","S"],
+    ["2026-11-29","RIVALS LEAGUE 2026 Season 2 Playoffs","Round 4","Tung Sahur Mid","B2U","1-3","","dom","S"]
+  ]
+}
