@@ -1,6 +1,6 @@
 {
   "player": "Painful",
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2022-11-10","NLC 2nd Division 2023 Spring Promotion 2","Round 1","Karolinerna","Invulnerables Esports","WLLL","","dom","S"],
@@ -22,7 +22,8 @@
     ["2025-05-15","TransIP Road Of Legends 2025 Spring Playoffs","Round 2","A One Man Army","Myth Esports","LWWW","","dom","S"],
     ["2025-05-20","TransIP Road Of Legends 2025 Spring Playoffs","Semifinal","A One Man Army","mCon esports","LLL","","dom","S"],
     ["2026-04-12","RIVALS LEAGUE 2026 Season 1","Final","Bulldog Academy","B2U","WLLL","","dom","S"],
-    ["2026-12-12","RIVALS LEAGUE 2026 Season 2 Playoffs","Round 4","Tung Sahur Mid","Turbo Gaming","WLWLW","","dom","S"]
+    ["2026-12-12","RIVALS LEAGUE 2026 Season 2 Playoffs","Round 4","Tung Sahur Mid","Turbo Gaming","WLWLW","","dom","S"],
+    ["2026-12-13","RIVALS LEAGUE 2026 Season 2 Playoffs","Grand Final","Tung Sahur Mid","B2U","LWLL","","dom","S"]
   ],
   "unknown": [
     ["2022-03-06","Svenska Onlineligan 2022 Season 4 Playoffs","Final","Viperio","Karolinerna Black","2-3","","dom","S"],

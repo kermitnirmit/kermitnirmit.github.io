@@ -1,6 +1,6 @@
 {
   "player": "NuQ",
-  "generated": "2026-10-23",
+  "generated": "2026-12-14",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-03-27","Turkey Academy League 2021 Winter Playoffs","Semifinal","Galatasaray Academy","Team AURORA Academy","LWLWL","","dom","S"],
@@ -34,7 +34,8 @@
     ["2025-08-30","TCL 2025 Summer Playoffs","Round 1","BBL Dark Passage","Beşiktaş Esports","LLL","","dom","S"],
     ["2026-02-19","Road Of Legends 2026 Winter Playoffs","Final","Frites Esports Club","The Bandits","WWW","","dom","S"],
     ["2026-05-26","Road Of Legends 2026 Spring Playoffs","Round 3","Frites Esports Club","The Bandits","WWW","","dom","S"],
-    ["2026-06-06","Road Of Legends 2026 Spring Playoffs","Final","Frites Esports Club","mCon esports","WWW","","dom","S"]
+    ["2026-06-06","Road Of Legends 2026 Spring Playoffs","Final","Frites Esports Club","mCon esports","WWW","","dom","S"],
+    ["2026-12-12","TESFED Türkiye Cup 2026","Final","PCIFIC Esports","SU Esports","LLWL","","dom","S"]
   ],
   "unknown": []
 }

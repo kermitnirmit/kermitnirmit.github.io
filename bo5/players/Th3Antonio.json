@@ -1,6 +1,6 @@
 {
   "player": "Th3Antonio",
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2016-12-19","LVP División de Honor Season 11","Relegations","PainGaming","PAM eSports","LLL","r","dom",""],
@@ -32,7 +32,8 @@
     ["2024-03-27","LVP SuperLiga 2024 Spring Playoffs","Round 2","GIANTX PRIDE","Case Esports","WWLLW","","dom","S"],
     ["2024-03-28","LVP SuperLiga 2024 Spring Playoffs","Semifinal","GIANTX PRIDE","Guasones","WWLLL","","dom","S"],
     ["2024-08-18","LEC 2024 Season Finals","Round 1","GIANTX","G2 Esports","LLL","","dom","P"],
-    ["2026-12-11","ElmiilloR Invitational Cup 2026","Round 1","Quesazos","Los Chavalines","WWLLW","","dom","S"]
+    ["2026-12-11","ElmiilloR Invitational Cup 2026","Round 1","Quesazos","Los Chavalines","WWLLW","","dom","S"],
+    ["2026-12-12","ElmiilloR Invitational Cup 2026","Round 2","Quesazos","Pilates &amp; Matcha","WWW","","dom","S"]
   ],
   "unknown": [
     ["2017-12-17","LVP SuperLiga Orange Season 13 Playoffs","Final","Giants Only The Brave","MAD Lions E.C.","3-2","","dom",""],
