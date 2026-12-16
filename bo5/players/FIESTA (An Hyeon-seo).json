@@ -1,6 +1,6 @@
 {
   "player": "FIESTA (An Hyeon-seo)",
-  "generated": "2026-10-23",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-12-13","LCK Academy Series 2020 Championship","Semifinal","Team Dynamics Academy","Afreeca Freecs Academy","WLWW","","dom","S"],
@@ -25,10 +25,13 @@
     ["2025-03-06","TCL 2025 Winter Playoffs","Semifinal","Papara SuperMassive","Misa Esports","LLWWW","","dom","S"],
     ["2025-03-09","TCL 2025 Winter Playoffs","Final","Papara SuperMassive","Eternal Fire","WLWLW","","dom","S"],
     ["2025-03-20","EMEA Masters 2025 Winter","Quarterfinal","Papara SuperMassive","Los Ratones","WLWLL","","dom","S"],
+    ["2025-07-21","SOOP LoL League Summer 2025","Semifinal","Oehwabeoridan","Kkeokkeodo Dasinhanbeon","WWW","r","dom","S"],
     ["2026-01-27","LCK CL 2026 Kickoff","","BNK FEARX Youth","KT Rolster Challengers","LLL","","dom","S"],
     ["2026-09-05","LEC 2026 Summer Playoffs","Round 1","Team Vitality","G2 Esports","LLL","","dom","P"],
     ["2026-09-12","LEC 2026 Summer Playoffs","Round 1","Team Vitality","Movistar KOI","LWWLL","","dom","P"],
     ["2026-10-12","Demacia Cup Global Invitational 2026","Quarterfinal","Team Vitality","KT Rolster","WWLLL","","dom","S"]
   ],
-  "unknown": []
+  "unknown": [
+    ["2025-07-18","SOOP LoL League Summer 2025","Final","Oehwabeoridan","Nara (2025 SLL Summer Team)","3-1","","dom","S"]
+  ]
 }
