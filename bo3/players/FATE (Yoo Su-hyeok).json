@@ -1,6 +1,6 @@
 {
   "player": "FATE (Yoo Su-hyeok)",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2018-06-15","Challengers Korea 2018 Summer","","Winners","REVERSE Gaming","WW","","dom","S"],
@@ -196,9 +196,9 @@
     ["2025-08-17","LCP 2025 Season Finals","","Fukuoka SoftBank HAWKS gaming","DetonatioN FocusMe","WLL","","dom","P"],
     ["2025-08-23","LCP 2025 Season Finals","","Fukuoka SoftBank HAWKS gaming","Chiefs Esports Club","WLW","","dom","P"],
     ["2025-08-24","LCP 2025 Season Finals","","Fukuoka SoftBank HAWKS gaming","DetonatioN FocusMe","LL","","dom","P"],
-    ["2025-12-15","SLL Winter 2025","Group B","Rebellions of 2 amateurs","Sambon Gaming","WW","r","dom","S"]
+    ["2025-12-15","SOOP LoL League Winter 2025","Group B","Rebellions of 2 amateurs","Sambon Gaming","WW","r","dom","S"]
   ],
   "unknown": [
-    ["2025-12-17","SLL Winter 2025","Group B","Rebellions of 2 amateurs","Goodbye Jutakhan","1-2","","dom","S"]
+    ["2025-12-17","SOOP LoL League Winter 2025","Group B","Rebellions of 2 amateurs","Goodbye Jutakhan","1-2","","dom","S"]
   ]
 }

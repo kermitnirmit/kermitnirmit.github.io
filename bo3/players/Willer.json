@@ -1,6 +1,6 @@
 {
   "player": "Willer",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-07-23","LCK 2021 Summer","","Hanwha Life Esports","KT Rolster","LL","","dom","P"],
@@ -121,7 +121,7 @@
     ["2025-08-29","LCK CL 2025 Rounds 3-5","","BNK FEARX Youth","Gen.G Global Academy","WLL","","dom","S"],
     ["2025-10-06","2025 Asia Masters Finals","","BNK FEARX Youth","Gen.G Global Academy","WLW","","dom","S"],
     ["2025-10-07","2025 Asia Masters Finals","","BNK FEARX Youth","DRX Challengers","LWW","","dom","S"],
-    ["2025-12-15","SLL Winter 2025","Group A","Anarchy","Wangho's Solo Leveling","LL","r","dom","S"],
+    ["2025-12-15","SOOP LoL League Winter 2025","Group A","Anarchy","Wangho's Solo Leveling","LL","r","dom","S"],
     ["2026-01-15","LCK 2026 Cup","","DRX","Gen.G","LL","","dom","P"],
     ["2026-01-18","LCK 2026 Cup","","DRX","T1","LWL","","dom","P"],
     ["2026-01-21","LCK 2026 Cup","","DRX","DN SOOPers","WLL","","dom","P"],
@@ -160,6 +160,6 @@
     ["2026-08-22","LCK 2026 Rounds 3-4","","Kiwoom DRX","DN SOOPers","LL","","dom","P"]
   ],
   "unknown": [
-    ["2025-12-17","SLL Winter 2025","Group A","Anarchy","WJCLB","1-2","","dom","S"]
+    ["2025-12-17","SOOP LoL League Winter 2025","Group A","Anarchy","WJCLB","1-2","","dom","S"]
   ]
 }

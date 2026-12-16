@@ -1,6 +1,6 @@
 {
   "player": "Sangyoon",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2014-06-24","NLB 2014 Summer","Gold League","Anarchy","Team REC","WW","r","dom","S"],
@@ -199,13 +199,13 @@
     ["2020-04-17","Challengers Korea 2020 Spring","","Seorabeol Gaming","OZ Gaming","WLW","","dom","S"],
     ["2020-04-28","LCK 2020 Summer Promotion","Round 1","Seorabeol Gaming","Griffin (Korean Team)","LWW","","dom","P"],
     ["2020-04-29","LCK 2020 Summer Promotion","Qualifying Round","Seorabeol Gaming","Team Dynamics","LL","","dom","P"],
-    ["2025-07-17","SLL Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Nexus Hantajeu","WW","r","dom","S"],
-    ["2025-07-18","SLL Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","LL","r","dom","S"],
-    ["2025-12-15","SLL Winter 2025","Group A","Anarchy","Wangho's Solo Leveling","LL","r","dom","S"]
+    ["2025-07-17","SOOP LoL League Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Nexus Hantajeu","WW","r","dom","S"],
+    ["2025-07-18","SOOP LoL League Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","LL","r","dom","S"],
+    ["2025-12-15","SOOP LoL League Winter 2025","Group A","Anarchy","Wangho's Solo Leveling","LL","r","dom","S"]
   ],
   "unknown": [
     ["2014-06-26","NLB 2014 Summer","Gold League","Anarchy","Xenics Storm","2-1","","dom","S"],
-    ["2025-07-13","SLL Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","1-2","","dom","S"],
-    ["2025-12-17","SLL Winter 2025","Group A","Anarchy","WJCLB","1-2","","dom","S"]
+    ["2025-07-13","SOOP LoL League Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","1-2","","dom","S"],
+    ["2025-12-17","SOOP LoL League Winter 2025","Group A","Anarchy","WJCLB","1-2","","dom","S"]
   ]
 }

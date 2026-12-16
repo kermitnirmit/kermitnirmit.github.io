@@ -1,6 +1,6 @@
 {
   "player": "Summit",
-  "generated": "2026-10-23",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2019-08-23","LCK 2019 Summer Playoffs","Round 2","SANDBOX Gaming","SK Telecom T1","LLL","","dom","P"],
@@ -35,8 +35,8 @@
     ["2025-09-08","Liga Regional Norte 2025 Split 2 Playoffs","Final","Estral Esports","SDM Tigres","LLL","","dom","S"],
     ["2025-10-04","LTA North 2026 Promotion","Play-In","Estral Esports","Conviction","LWWLW","","dom","P"],
     ["2025-10-07","LTA North 2026 Promotion","Round 1","Estral Esports","Disguised","LWLL","p","dom","P"],
-    ["2025-12-19","SLL Winter 2025","Semifinal","WJCLB","Rebellions of 2 amateurs","WWW","r","dom","S"],
-    ["2025-12-24","SLL Winter 2025","Final","WJCLB","Goodbye Jutakhan","WLWW","r","dom","S"]
+    ["2025-12-19","SOOP LoL League Winter 2025","Semifinal","WJCLB","Rebellions of 2 amateurs","WWW","r","dom","S"],
+    ["2025-12-24","SOOP LoL League Winter 2025","Final","WJCLB","Goodbye Jutakhan","WLWW","","dom","S"]
   ],
   "unknown": []
 }

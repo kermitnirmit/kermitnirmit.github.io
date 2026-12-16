@@ -1,6 +1,6 @@
 {
   "player": "Khan",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2014-10-30","National Electronic Sports Tournament 2014","Quarterfinal","Team WE Academy","Team WE","LL","","dom","P"],
@@ -161,9 +161,9 @@
     ["2021-08-05","LCK 2021 Summer","","DWG KIA","Fredit BRION","WW","","dom","P"],
     ["2021-08-08","LCK 2021 Summer","","DWG KIA","Gen.G","WW","","dom","P"],
     ["2021-08-14","LCK 2021 Summer","","DWG KIA","Liiv SANDBOX","WW","","dom","P"],
-    ["2025-07-18","SLL Summer 2025","Group B","Egyeon boijeu","Bibarabida","WW","r","dom","S"],
-    ["2025-12-15","SLL Winter 2025","Group B","Sambon Gaming","Rebellions of 2 amateurs","LL","r","dom","S"],
-    ["2025-12-16","SLL Winter 2025","Group B","Sambon Gaming","Goodbye Jutakhan","LL","r","dom","S"]
+    ["2025-07-18","SOOP LoL League Summer 2025","Group B","Egyeon boijeu","Bibarabida","WW","r","dom","S"],
+    ["2025-12-15","SOOP LoL League Winter 2025","Group B","Sambon Gaming","Rebellions of 2 amateurs","LL","r","dom","S"],
+    ["2025-12-16","SOOP LoL League Winter 2025","Group B","Sambon Gaming","Goodbye Jutakhan","LL","r","dom","S"]
   ],
   "unknown": [
     ["2014-07-28","Demacia Cup Season 2","Round of 32","Team WE Academy","Kx.Happy","2-1","","dom",""],
@@ -171,7 +171,7 @@
     ["2014-11-07","G-League 2014","Quarterfinal","Team WE Academy","Invictus Gaming","1-2","","dom",""],
     ["2014-11-23","LPL 2015 Spring Promotion","Round 2","Team WE Academy","Gamtee Fenghui","2-1","","dom","P"],
     ["2014-12-09","Demacia Cup Season 2","Quarterfinal","Team WE Academy","Oh My God","1-2","","dom",""],
-    ["2025-07-14","SLL Summer 2025","Group B","Egyeon boijeu","Kkeokkeodo Dasinhanbeon","1-2","","dom","S"],
-    ["2025-07-17","SLL Summer 2025","Group B","Egyeon boijeu","Pooineun Sangsuji","2-1","","dom","S"]
+    ["2025-07-14","SOOP LoL League Summer 2025","Group B","Egyeon boijeu","Kkeokkeodo Dasinhanbeon","1-2","","dom","S"],
+    ["2025-07-17","SOOP LoL League Summer 2025","Group B","Egyeon boijeu","Pooineun Sangsuji","2-1","","dom","S"]
   ]
 }

@@ -1,6 +1,6 @@
 {
   "player": "Peter (Jeong Yoon-su)",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-12-10","LoL KeSPA Cup 2021","Round 1","Nongshim RedForce Challengers","Shadow Battlica","LL","","dom","P"],
@@ -108,7 +108,7 @@
     ["2025-08-28","LCK 2025 Rounds 3-5","","KT Rolster","Gen.G","LL","","dom","P"],
     ["2025-08-31","LCK 2025 Rounds 3-5","","KT Rolster","Nongshim RedForce","WW","","dom","P"],
     ["2025-10-17","Worlds 2025","Round 3","KT Rolster","Top Esports","WW","","worlds","P"],
-    ["2025-12-15","SLL Winter 2025","Group B","Rebellions of 2 amateurs","Sambon Gaming","WW","r","dom","S"],
+    ["2025-12-15","SOOP LoL League Winter 2025","Group B","Rebellions of 2 amateurs","Sambon Gaming","WW","r","dom","S"],
     ["2026-01-21","LCK 2026 Cup","","DN SOOPers","DRX","LWW","","dom","P"],
     ["2026-01-24","LCK 2026 Cup","","DN SOOPers","Hanwha Life Esports","LWL","","dom","P"],
     ["2026-02-06","LCK 2026 Cup","Play-In Round 1","DN SOOPers","KT Rolster","WW","","dom","P"],
@@ -144,6 +144,6 @@
     ["2026-08-22","LCK 2026 Rounds 3-4","","DN SOOPers","Kiwoom DRX","WW","","dom","P"]
   ],
   "unknown": [
-    ["2025-12-17","SLL Winter 2025","Group B","Rebellions of 2 amateurs","Goodbye Jutakhan","1-2","","dom","S"]
+    ["2025-12-17","SOOP LoL League Winter 2025","Group B","Rebellions of 2 amateurs","Goodbye Jutakhan","1-2","","dom","S"]
   ]
 }

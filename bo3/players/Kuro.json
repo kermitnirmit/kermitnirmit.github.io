@@ -1,6 +1,6 @@
 {
   "player": "Kuro",
-  "generated": "2026-11-04",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2013-06-28","AMD-INVEN GamExperience","Quarterfinal","Incredible Miracle 2","MVP Ozone","LL","r","dom",""],
@@ -217,10 +217,10 @@
     ["2020-08-20","LCK 2020 Summer","","KT Rolster","Afreeca Freecs","WLL","p","dom","P"],
     ["2020-08-22","LCK 2020 Summer","","KT Rolster","DAMWON Gaming","LL","p","dom","P"],
     ["2024-06-18","Game Not Over 2024","","티모부대","Gen.G Scholars","LL","","dom","S"],
-    ["2025-07-17","SLL Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Nexus Hantajeu","WW","r","dom","S"],
-    ["2025-07-18","SLL Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","LL","r","dom","S"],
-    ["2025-12-15","SLL Winter 2025","Group A","Wangho's Solo Leveling","Anarchy","WW","r","dom","S"],
-    ["2025-12-16","SLL Winter 2025","Group A","Wangho's Solo Leveling","WJCLB","LL","r","dom","S"],
+    ["2025-07-17","SOOP LoL League Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Nexus Hantajeu","WW","r","dom","S"],
+    ["2025-07-18","SOOP LoL League Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","LL","r","dom","S"],
+    ["2025-12-15","SOOP LoL League Winter 2025","Group A","Wangho's Solo Leveling","Anarchy","WW","r","dom","S"],
+    ["2025-12-16","SOOP LoL League Winter 2025","Group A","Wangho's Solo Leveling","WJCLB","LL","r","dom","S"],
     ["2026-10-20","Arabian Regional Championship 2026 Qualifiers Algeria","Round 5","ATLAS LEGACY","Mercy for none","WW","r","dom","S"],
     ["2026-11-01","Predator League 2027 National Tournament Vietnam Qualifier","Group G","Fish Market","Cho Ba Dau","LL","r","dom","S"],
     ["2026-11-01","Predator League 2027 National Tournament Vietnam Qualifier","Group G","Fish Market","Nice Try (Vietnamese Team)","WW","r","dom","S"],
@@ -234,7 +234,7 @@
     ["2014-04-03","SK Telecom LTE-A LoL Masters 2014","April","Incredible Miracle (Club Masters)","Jin Air Green Wings","1-2","","dom","P"],
     ["2014-04-27","SK Telecom LTE-A LoL Masters 2014","April","Incredible Miracle (Club Masters)","NaJin e-mFire","1-2","","dom","P"],
     ["2014-07-31","NLB 2014 Summer","Quarterfinal","NaJin Black Sword","CJ Entus Blaze","2-1","","dom","S"],
-    ["2025-07-13","SLL Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","1-2","","dom","S"],
+    ["2025-07-13","SOOP LoL League Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","1-2","","dom","S"],
     ["2026-10-24","Arabian Regional Championship 2026 Qualifiers Algeria","Grand Final","ATLAS LEGACY","MCA Esports","1-2","","dom","S"]
   ]
 }

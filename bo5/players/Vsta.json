@@ -1,6 +1,6 @@
 {
   "player": "Vsta",
-  "generated": "2026-10-23",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-12-26","LoL KeSPA Cup 2020","Semifinal","Hanwha Life Esports","DAMWON Gaming","LWLL","","dom","P"],
@@ -37,6 +37,6 @@
     ["2026-08-06","LCP 2026 Split 3","Round 3","Fukuoka SoftBank HAWKS gaming","Ground Zero Gaming","LLL","","dom","P"]
   ],
   "unknown": [
-    ["2025-07-20","SLL Summer 2025","Semifinal","Egyeon boijeu","Nara (2025 SLL Summer Team)","2-3","","dom","S"]
+    ["2025-07-20","SOOP LoL League Summer 2025","Semifinal","Egyeon boijeu","Nara (2025 SLL Summer Team)","2-3","","dom","S"]
   ]
 }

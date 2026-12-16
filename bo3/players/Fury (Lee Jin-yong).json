@@ -1,6 +1,6 @@
 {
   "player": "Fury (Lee Jin-yong)",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2015-01-09","Champions 2015 Spring","","Samsung Galaxy","Jin Air Green Wings","LWL","","dom","P"],
@@ -155,13 +155,13 @@
     ["2025-04-22","Legend Cup Season 3 Korea","Groups Day 8","Kakao Assassin Crew","victory (LGC Team)","WW","","dom","S"],
     ["2025-04-29","Legend Cup Season 3 Korea","Groups Day 11","Kakao Assassin Crew","Pilot's Landing Team","LWW","","dom","S"],
     ["2025-04-30","Legend Cup Season 3 Korea","Groups Day 12","Kakao Assassin Crew","Gimme More Mua","WW","","dom","S"],
-    ["2025-07-14","SLL Summer 2025","Group B","Pooineun Sangsuji","Bibarabida","LL","r","dom","S"],
+    ["2025-07-14","SOOP LoL League Summer 2025","Group B","Pooineun Sangsuji","Bibarabida","LL","r","dom","S"],
     ["2026-03-30","Esports World Cup 2026 Online Qualifiers China","Phase 2 Round 1","Invictus Gaming","Weibo Gaming","LL","r","intl","P"],
     ["2026-04-14","Esports World Cup 2026 Online Qualifiers China","Phase 2 Round 1","Invictus Gaming","Top Esports","WW","r","intl","P"],
     ["2026-04-20","Esports World Cup 2026 Online Qualifiers China","Phase 2 Round 2","Invictus Gaming","Bilibili Gaming","WLL","r","intl","P"]
   ],
   "unknown": [
     ["2018-11-16","National Electronic Sports Tournament 2018","Semifinal","Suning","Topsports Gaming","1-2","","dom","P"],
-    ["2025-07-17","SLL Summer 2025","Group B","Pooineun Sangsuji","Egyeon boijeu","1-2","","dom","S"]
+    ["2025-07-17","SOOP LoL League Summer 2025","Group B","Pooineun Sangsuji","Egyeon boijeu","1-2","","dom","S"]
   ]
 }

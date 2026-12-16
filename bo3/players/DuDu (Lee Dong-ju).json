@@ -1,6 +1,6 @@
 {
   "player": "DuDu (Lee Dong-ju)",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-06-18","LCK 2020 Summer","","Hanwha Life Esports","SeolHaeOne Prince","LWL","p","dom","P"],
@@ -177,8 +177,8 @@
     ["2025-08-23","LCK 2025 Rounds 3-5","","DN Freecs","OKSavingsBank BRION","WLW","","dom","P"],
     ["2025-08-27","LCK 2025 Rounds 3-5","","DN Freecs","BNK FEARX","LL","","dom","P"],
     ["2025-08-30","LCK 2025 Rounds 3-5","","DN Freecs","Dplus Kia","LWL","","dom","P"],
-    ["2025-12-15","SLL Winter 2025","Group B","Sambon Gaming","Rebellions of 2 amateurs","LL","r","dom","S"],
-    ["2025-12-16","SLL Winter 2025","Group B","Sambon Gaming","Goodbye Jutakhan","LL","r","dom","S"],
+    ["2025-12-15","SOOP LoL League Winter 2025","Group B","Sambon Gaming","Rebellions of 2 amateurs","LL","r","dom","S"],
+    ["2025-12-16","SOOP LoL League Winter 2025","Group B","Sambon Gaming","Goodbye Jutakhan","LL","r","dom","S"],
     ["2026-01-14","LCK 2026 Cup","","DN SOOPers","KT Rolster","WLL","","dom","P"],
     ["2026-01-16","LCK 2026 Cup","","DN SOOPers","Dplus Kia","LL","","dom","P"],
     ["2026-01-21","LCK 2026 Cup","","DN SOOPers","DRX","LWW","","dom","P"],

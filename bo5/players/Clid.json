@@ -1,6 +1,6 @@
 {
   "player": "Clid",
-  "generated": "2026-10-23",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2016-08-09","LSPL 2016 Summer Playoffs","Final","Newbee Young","Young Miracles","WLWLW","","dom","S"],
@@ -34,12 +34,12 @@
     ["2023-03-23","LCK 2023 Spring Playoffs","Round 1","Hanwha Life Esports","Dplus Kia","WLWW","","dom","P"],
     ["2023-03-26","LCK 2023 Spring Playoffs","Round 2","Hanwha Life Esports","Gen.G","LLWL","","dom","P"],
     ["2023-04-02","LCK 2023 Spring Playoffs","Round 2","Hanwha Life Esports","KT Rolster","LLWL","","dom","P"],
-    ["2025-12-19","SLL Winter 2025","Semifinal","WJCLB","Rebellions of 2 amateurs","WWW","r","dom","S"],
-    ["2025-12-24","SLL Winter 2025","Final","WJCLB","Goodbye Jutakhan","WLWW","r","dom","S"]
+    ["2025-12-19","SOOP LoL League Winter 2025","Semifinal","WJCLB","Rebellions of 2 amateurs","WWW","r","dom","S"],
+    ["2025-12-24","SOOP LoL League Winter 2025","Final","WJCLB","Goodbye Jutakhan","WLWW","","dom","S"]
   ],
   "unknown": [
     ["2017-04-18","LPL 2017 Spring Playoffs","Round 1","QG Reapers","I May","2-3","LWLL","dom","P"],
     ["2018-09-06","LPL 2018 Summer Playoffs","Round 1","JD Gaming","FunPlus Phoenix","3-1","WLW","dom","P"],
-    ["2025-07-20","SLL Summer 2025","Semifinal","Egyeon boijeu","Nara (2025 SLL Summer Team)","2-3","","dom","S"]
+    ["2025-07-20","SOOP LoL League Summer 2025","Semifinal","Egyeon boijeu","Nara (2025 SLL Summer Team)","2-3","","dom","S"]
   ]
 }

@@ -1,6 +1,6 @@
 {
   "player": "Peanut",
-  "generated": "2026-10-29",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2015-08-11","Challengers Korea 2015 Summer Playoffs","Round 1","NaJin e-mFire","Incredible Miracle","WLLL","","dom","S"],
@@ -83,6 +83,6 @@
   ],
   "unknown": [
     ["2018-08-29","Asian Games 2018","Final","South Korea","China","1-3","","intl",""],
-    ["2025-12-20","SLL Winter 2025","Semifinal","Wangho's Solo Leveling","Goodbye Jutakhan","2-3","","dom","S"]
+    ["2025-12-20","SOOP LoL League Winter 2025","Semifinal","Wangho's Solo Leveling","Goodbye Jutakhan","2-3","","dom","S"]
   ]
 }

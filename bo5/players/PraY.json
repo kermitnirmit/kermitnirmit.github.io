@@ -1,6 +1,6 @@
 {
   "player": "PraY",
-  "generated": "2026-10-23",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2012-08-17","Champions 2012 Summer","Semifinal","NaJin Sword","Counter Logic Gaming Europe","LLWL","","dom","P"],
@@ -40,6 +40,6 @@
     ["2014-01-18","NLB 2014 Winter","Final","NaJin Black Sword","CJ Entus Blaze","1-3","","dom","S"],
     ["2014-04-29","NLB 2014 Spring","Semifinal","NaJin Black Sword","KT Rolster Bullets","3-1","","dom","S"],
     ["2014-05-17","NLB 2014 Spring","Final","NaJin Black Sword","CJ Entus Frost","1-3","","dom","S"],
-    ["2025-12-20","SLL Winter 2025","Semifinal","Wangho's Solo Leveling","Goodbye Jutakhan","2-3","","dom","S"]
+    ["2025-12-20","SOOP LoL League Winter 2025","Semifinal","Wangho's Solo Leveling","Goodbye Jutakhan","2-3","","dom","S"]
   ]
 }

@@ -1,6 +1,6 @@
 {
   "player": "PraY",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2012-08-01","Champions 2012 Summer","Quarterfinal","NaJin Sword","StarTale","WW","","dom","P"],
@@ -188,8 +188,8 @@
     ["2019-08-10","LCK 2019 Summer","","KT Rolster","Jin Air Green Wings","WLW","","dom","P"],
     ["2019-08-15","LCK 2019 Summer","","KT Rolster","SANDBOX Gaming","LWL","","dom","P"],
     ["2019-08-17","LCK 2019 Summer","","KT Rolster","Kingzone DragonX","WLW","","dom","P"],
-    ["2025-12-15","SLL Winter 2025","Group A","Wangho's Solo Leveling","Anarchy","WW","r","dom","S"],
-    ["2025-12-16","SLL Winter 2025","Group A","Wangho's Solo Leveling","WJCLB","LL","r","dom","S"]
+    ["2025-12-15","SOOP LoL League Winter 2025","Group A","Wangho's Solo Leveling","Anarchy","WW","r","dom","S"],
+    ["2025-12-16","SOOP LoL League Winter 2025","Group A","Wangho's Solo Leveling","WJCLB","LL","r","dom","S"]
   ],
   "unknown": [
     ["2014-02-20","SK Telecom LTE-A LoL Masters 2014","February","NaJin e-mFire","KT Rolster","2-1","L","dom","P"],

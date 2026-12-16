@@ -1,6 +1,6 @@
 {
   "player": "vital",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-12-10","LoL KeSPA Cup 2021","Round 1","Nongshim RedForce Challengers","Shadow Battlica","LL","","dom","P"],
@@ -101,12 +101,12 @@
     ["2025-05-23","LCK 2025 Rounds 1-2","","Nongshim RedForce","KT Rolster","LWL","","dom","P"],
     ["2025-05-25","LCK 2025 Rounds 1-2","","Nongshim RedForce","OKSavingsBank BRION","LWW","p","dom","P"],
     ["2025-05-29","LCK CL 2025 Rounds 1-2","","Nongshim Esports Academy","Gen.G Global Academy","LL","","dom","S"],
-    ["2025-07-15","SLL Summer 2025","Group A","Oehwabeoridan","Nara (2025 SLL Summer Team)","LL","r","dom","S"],
-    ["2025-07-18","SLL Summer 2025","Group A","Oehwabeoridan","LeeSangho (2025 SLL Summer Team)","WW","r","dom","S"],
-    ["2025-12-15","SLL Winter 2025","Group B","Sambon Gaming","Rebellions of 2 amateurs","LL","r","dom","S"],
-    ["2025-12-16","SLL Winter 2025","Group B","Sambon Gaming","Goodbye Jutakhan","LL","r","dom","S"]
+    ["2025-07-15","SOOP LoL League Summer 2025","Group A","Oehwabeoridan","Nara (2025 SLL Summer Team)","LL","r","dom","S"],
+    ["2025-07-18","SOOP LoL League Summer 2025","Group A","Oehwabeoridan","LeeSangho (2025 SLL Summer Team)","WW","r","dom","S"],
+    ["2025-12-15","SOOP LoL League Winter 2025","Group B","Sambon Gaming","Rebellions of 2 amateurs","LL","r","dom","S"],
+    ["2025-12-16","SOOP LoL League Winter 2025","Group B","Sambon Gaming","Goodbye Jutakhan","LL","r","dom","S"]
   ],
   "unknown": [
-    ["2025-07-13","SLL Summer 2025","Group A","Oehwabeoridan","LeeSangho (2025 SLL Summer Team)","2-1","","dom","S"]
+    ["2025-07-13","SOOP LoL League Summer 2025","Group A","Oehwabeoridan","LeeSangho (2025 SLL Summer Team)","2-1","","dom","S"]
   ]
 }

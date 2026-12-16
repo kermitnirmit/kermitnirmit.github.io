@@ -1,6 +1,6 @@
 {
   "player": "TusiN",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2014-07-22","NLB 2014 Summer","Platinum League","Incredible Miracle 2","Anarchy","WW","","dom","S"],
@@ -187,10 +187,10 @@
     ["2020-08-14","LCK 2020 Summer","","KT Rolster","SeolHaeOne Prince","WW","","dom","P"],
     ["2020-08-20","LCK 2020 Summer","","KT Rolster","Afreeca Freecs","WLL","","dom","P"],
     ["2020-08-22","LCK 2020 Summer","","KT Rolster","DAMWON Gaming","LL","","dom","P"],
-    ["2025-07-17","SLL Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Nexus Hantajeu","WW","r","dom","S"],
-    ["2025-07-18","SLL Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","LL","r","dom","S"]
+    ["2025-07-17","SOOP LoL League Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Nexus Hantajeu","WW","r","dom","S"],
+    ["2025-07-18","SOOP LoL League Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","LL","r","dom","S"]
   ],
   "unknown": [
-    ["2025-07-13","SLL Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","1-2","","dom","S"]
+    ["2025-07-13","SOOP LoL League Summer 2025","Group A","LeeSangho (2025 SLL Summer Team)","Oehwabeoridan","1-2","","dom","S"]
   ]
 }

@@ -1,6 +1,6 @@
 {
   "player": "Smeb",
-  "generated": "2026-10-23",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2015-05-02","Champions 2015 Spring Playoffs","Final","GE Tigers","SK Telecom T1","LLL","","dom","P"],
@@ -29,6 +29,6 @@
     ["2020-09-07","LCK 2020 Regional Finals","Round 1","KT Rolster","Afreeca Freecs","LLL","p","dom","P"]
   ],
   "unknown": [
-    ["2025-12-20","SLL Winter 2025","Semifinal","Wangho's Solo Leveling","Goodbye Jutakhan","2-3","","dom","S"]
+    ["2025-12-20","SOOP LoL League Winter 2025","Semifinal","Wangho's Solo Leveling","Goodbye Jutakhan","2-3","","dom","S"]
   ]
 }

@@ -1,6 +1,6 @@
 {
   "player": "Peter (Jeong Yoon-su)",
-  "generated": "2026-10-23",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2022-08-16","LCK CL 2022 Summer Playoffs","Quarterfinal","Nongshim RedForce Challengers","KT Rolster Challengers","LWWLW","","dom","S"],
@@ -20,7 +20,7 @@
     ["2025-10-29","Worlds 2025","Quarterfinal","KT Rolster","CTBC Flying Oyster","WWW","","worlds","P"],
     ["2025-11-01","Worlds 2025","Semifinal","KT Rolster","Gen.G","WLWW","","worlds","P"],
     ["2025-11-09","Worlds 2025","Final","KT Rolster","T1","LWWLL","","worlds","P"],
-    ["2025-12-19","SLL Winter 2025","Semifinal","Rebellions of 2 amateurs","WJCLB","LLL","r","dom","S"],
+    ["2025-12-19","SOOP LoL League Winter 2025","Semifinal","Rebellions of 2 amateurs","WJCLB","LLL","r","dom","S"],
     ["2026-01-29","LCK 2026 Cup","","DN SOOPers","BNK FEARX","LLWL","p","dom","P"],
     ["2026-02-12","LCK 2026 Cup","Playoffs Round 1","DN SOOPers","BNK FEARX","WLLWL","","dom","P"],
     ["2026-02-19","LCK 2026 Cup","Playoffs Round 1","DN SOOPers","DRX","WWLW","","dom","P"],

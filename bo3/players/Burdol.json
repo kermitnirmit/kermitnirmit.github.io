@@ -1,6 +1,6 @@
 {
   "player": "Burdol",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-06-14","Logitech G Rookie Invitational 2020","Final","T1 Academy","Gen.G Academy","LL","r","dom","S"],
@@ -105,7 +105,7 @@
     ["2025-08-21","LCK CL 2025 Rounds 3-5","","Nongshim Esports Academy","Hanwha Life Esports Challengers","WW","","dom","S"],
     ["2025-08-26","LCK CL 2025 Rounds 3-5","","Nongshim Esports Academy","Dplus Kia Challengers","LL","","dom","S"],
     ["2025-08-29","LCK CL 2025 Rounds 3-5","","Nongshim Esports Academy","DN Freecs Challengers","LWL","","dom","S"],
-    ["2025-12-15","SLL Winter 2025","Group B","Rebellions of 2 amateurs","Sambon Gaming","WW","r","dom","S"],
+    ["2025-12-15","SOOP LoL League Winter 2025","Group B","Rebellions of 2 amateurs","Sambon Gaming","WW","r","dom","S"],
     ["2026-03-27","Esports World Cup 2026 Online Qualifiers China","Phase 1 Round 1","LGD Gaming","ThunderTalk Gaming","LL","r","intl","P"],
     ["2026-04-12","LPL 2026 Split 2","","LGD Gaming","Oh My God","LWW","","dom","P"],
     ["2026-04-23","LPL 2026 Split 2","","LGD Gaming","EDward Gaming","WW","","dom","P"],
@@ -131,6 +131,6 @@
   ],
   "unknown": [
     ["2020-08-08","LCK Academy Series 2020 August","Round 3","T1 Academy","Game Edu Black Knights A","2-1","","dom","S"],
-    ["2025-12-17","SLL Winter 2025","Group B","Rebellions of 2 amateurs","Goodbye Jutakhan","1-2","","dom","S"]
+    ["2025-12-17","SOOP LoL League Winter 2025","Group B","Rebellions of 2 amateurs","Goodbye Jutakhan","1-2","","dom","S"]
   ]
 }

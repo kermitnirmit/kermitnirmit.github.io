@@ -1,6 +1,6 @@
 {
   "player": "Burdol",
-  "generated": "2026-10-23",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2022-03-23","LCK 2022 Spring Playoffs","Quarterfinal","DWG KIA","Fredit BRION","WWW","","dom","P"],
@@ -14,7 +14,7 @@
     ["2025-09-01","LCK CL 2025 Season Play-In","Round 1","Nongshim Esports Academy","Hanwha Life Esports Challengers","WWW","","dom","S"],
     ["2025-09-02","LCK CL 2025 Season Play-In","Round 2","Nongshim Esports Academy","Gen.G Global Academy","LWLL","","dom","S"],
     ["2025-09-08","LCK CL 2025 Season Play-In","Round 2","Nongshim Esports Academy","DN Freecs Challengers","WLLL","","dom","S"],
-    ["2025-12-19","SLL Winter 2025","Semifinal","Rebellions of 2 amateurs","WJCLB","LLL","r","dom","S"],
+    ["2025-12-19","SOOP LoL League Winter 2025","Semifinal","Rebellions of 2 amateurs","WJCLB","LLL","r","dom","S"],
     ["2026-05-24","LPL 2026 Split 2 Playoffs","Play-In","LGD Gaming","Weibo Gaming","WWLLW","","dom","P"],
     ["2026-05-29","LPL 2026 Split 2 Playoffs","Round 1","LGD Gaming","Top Esports","LLL","","dom","P"],
     ["2026-06-02","LPL 2026 Split 2 Playoffs","Round 1","LGD Gaming","ThunderTalk Gaming","WWLLW","","dom","P"],

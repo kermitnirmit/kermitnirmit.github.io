@@ -1,6 +1,6 @@
 {
   "player": "Peanut",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2015-02-25","Champions 2015 Spring","","NaJin e-mFire","SK Telecom T1","LWL","","dom","P"],
@@ -375,8 +375,8 @@
     ["2025-08-27","LCK 2025 Rounds 3-5","","Hanwha Life Esports","T1","LWL","","dom","P"],
     ["2025-08-29","LCK 2025 Rounds 3-5","","Hanwha Life Esports","Nongshim RedForce","WW","","dom","P"],
     ["2025-10-22","Worlds 2025","Round 4","Hanwha Life Esports","CTBC Flying Oyster","WW","","worlds","P"],
-    ["2025-12-15","SLL Winter 2025","Group A","Wangho's Solo Leveling","Anarchy","WW","r","dom","S"],
-    ["2025-12-16","SLL Winter 2025","Group A","Wangho's Solo Leveling","WJCLB","LL","r","dom","S"]
+    ["2025-12-15","SOOP LoL League Winter 2025","Group A","Wangho's Solo Leveling","Anarchy","WW","r","dom","S"],
+    ["2025-12-16","SOOP LoL League Winter 2025","Group A","Wangho's Solo Leveling","WJCLB","LL","r","dom","S"]
   ],
   "unknown": []
 }

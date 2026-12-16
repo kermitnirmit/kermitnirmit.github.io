@@ -1,6 +1,6 @@
 {
   "player": "Mask",
-  "generated": "2026-10-23",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-05-28","Challengers Korea 2020 Summer Promotion","Qualifiers","RunAway","WhereAreyouFrom","WLWW","p","dom","S"],
@@ -24,9 +24,9 @@
     ["2023-11-01","Prime Pokal 2023 Main Event","Final","Unicorns of Love Sexy Edition","Eintracht Spandau","WWW","","dom","S"],
     ["2025-05-15","TCL 2025 Spring Playoffs","Round 1","Beşiktaş Esports","BBL Dark Passage","LLL","","dom","S"],
     ["2025-08-31","TCL 2025 Summer Playoffs","Round 1","Papara SuperMassive","ULF Esports","LLWL","","dom","S"],
-    ["2025-12-24","SLL Winter 2025","Final","Goodbye Jutakhan","WJCLB","LWLL","r","dom","S"]
+    ["2025-12-24","SOOP LoL League Winter 2025","Final","Goodbye Jutakhan","WJCLB","LWLL","","dom","S"]
   ],
   "unknown": [
-    ["2025-12-20","SLL Winter 2025","Semifinal","Goodbye Jutakhan","Wangho's Solo Leveling","3-2","","dom","S"]
+    ["2025-12-20","SOOP LoL League Winter 2025","Semifinal","Goodbye Jutakhan","Wangho's Solo Leveling","3-2","","dom","S"]
   ]
 }

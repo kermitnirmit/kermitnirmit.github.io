@@ -1,6 +1,6 @@
 {
   "player": "Lava",
-  "generated": "2026-10-25",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2017-06-29","LCK 2017 Summer","","ROX Tigers","KT Rolster","LWW","","dom","P"],
@@ -165,9 +165,9 @@
     ["2024-02-20","LLA 2024 Opening","","Movistar R7","Isurus","WW","","dom","P"],
     ["2024-02-22","LLA 2024 Opening","","Movistar R7","All Knights","WW","","dom","P"],
     ["2024-02-28","LLA 2024 Opening","","Movistar R7","Leviatan","WW","","dom","P"],
-    ["2025-07-14","SLL Summer 2025","Group B","Bibarabida","Pooineun Sangsuji","WW","r","dom","S"],
-    ["2025-07-15","SLL Summer 2025","Group B","Bibarabida","Kkeokkeodo Dasinhanbeon","LL","r","dom","S"],
-    ["2025-07-18","SLL Summer 2025","Group B","Bibarabida","Egyeon boijeu","LL","r","dom","S"]
+    ["2025-07-14","SOOP LoL League Summer 2025","Group B","Bibarabida","Pooineun Sangsuji","WW","r","dom","S"],
+    ["2025-07-15","SOOP LoL League Summer 2025","Group B","Bibarabida","Kkeokkeodo Dasinhanbeon","LL","r","dom","S"],
+    ["2025-07-18","SOOP LoL League Summer 2025","Group B","Bibarabida","Egyeon boijeu","LL","r","dom","S"]
   ],
   "unknown": []
 }

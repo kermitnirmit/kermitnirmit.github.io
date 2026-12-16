@@ -1,6 +1,6 @@
 {
   "player": "Pyosik",
-  "generated": "2026-10-23",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-01-04","LoL KeSPA Cup 2019","Semifinal","DragonX","Afreeca Freecs","LLL","","dom","P"],
@@ -26,13 +26,12 @@
     ["2024-08-24","LCK 2024 Summer Playoffs","Round 1","KT Rolster","T1","LWLL","","dom","P"],
     ["2024-09-13","LCK 2024 Regional Finals","Round 1","KT Rolster","BNK FEARX","WWW","","dom","P"],
     ["2024-09-14","LCK 2024 Regional Finals","Round 2","KT Rolster","T1","LWLWL","","dom","P"],
-    ["2025-12-24","SLL Winter 2025","Final","Goodbye Jutakhan","WJCLB","LWLL","r","dom","S"],
     ["2026-01-29","LCK 2026 Cup","","DN SOOPers","BNK FEARX","LLWL","","dom","P"],
     ["2026-02-12","LCK 2026 Cup","Playoffs Round 1","DN SOOPers","BNK FEARX","WLLWL","","dom","P"],
     ["2026-02-19","LCK 2026 Cup","Playoffs Round 1","DN SOOPers","DRX","WWLW","","dom","P"],
     ["2026-02-20","LCK 2026 Cup","Playoffs Round 2","DN SOOPers","Dplus Kia","LLWL","","dom","P"]
   ],
   "unknown": [
-    ["2025-12-20","SLL Winter 2025","Semifinal","Goodbye Jutakhan","Wangho's Solo Leveling","3-2","","dom","S"]
+    ["2025-12-20","SOOP LoL League Winter 2025","Semifinal","Goodbye Jutakhan","Wangho's Solo Leveling","3-2","","dom","S"]
   ]
 }

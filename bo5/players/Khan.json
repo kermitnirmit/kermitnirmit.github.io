@@ -1,6 +1,6 @@
 {
   "player": "Khan",
-  "generated": "2026-10-23",
+  "generated": "2026-12-16",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2015-08-11","LPL 2016 Spring Promotion","Elimination Round","Newbee","Team WE","LLL","","dom","P"],
@@ -36,6 +36,6 @@
     ["2021-11-06","Worlds 2021","Final","DWG KIA","EDward Gaming","LWWLL","","worlds","P"]
   ],
   "unknown": [
-    ["2025-07-20","SLL Summer 2025","Semifinal","Egyeon boijeu","Nara (2025 SLL Summer Team)","2-3","","dom","S"]
+    ["2025-07-20","SOOP LoL League Summer 2025","Semifinal","Egyeon boijeu","Nara (2025 SLL Summer Team)","2-3","","dom","S"]
   ]
 }
