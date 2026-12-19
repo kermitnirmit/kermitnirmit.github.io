@@ -1,6 +1,6 @@
 {
   "player": "Langx",
-  "generated": "2026-10-23",
+  "generated": "2026-12-19",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2019-08-25","LPL 2019 Summer Playoffs","Quarterfinal","Royal Never Give Up","LNG Esports","WWLW","","dom","P"],
@@ -28,7 +28,8 @@
     ["2024-12-07","Legend Cup Season 2","Semifinal","Super Gaming","Kill Baron","WWLW","","dom","S"],
     ["2024-12-08","Legend Cup Season 2","Final","Super Gaming","Blood (Chinese Team)","LWLWL","","dom","S"],
     ["2025-05-02","Legend Cup Season 3 China","Round 1","Omnipotence","All I Want","LWLWL","","dom","S"],
-    ["2025-05-03","Legend Cup Season 3 China","Round 1","Omnipotence","prismatic","WWLLL","","dom","S"]
+    ["2025-05-03","Legend Cup Season 3 China","Round 1","Omnipotence","prismatic","WWLLL","","dom","S"],
+    ["2026-12-19","League of Legends Caster &amp; Host Championship 2026","Final","Gaozi Black Sword","PIG (LCC Team)","WWW","","dom","S"]
   ],
   "unknown": []
 }
