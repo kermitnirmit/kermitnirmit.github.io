@@ -1,6 +1,6 @@
 {
   "player": "Hasmed",
-  "generated": "2026-12-18",
+  "generated": "2026-12-20",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-02-01","VCS 2020 Spring","","Dashing Buffalo","V Gaming Adonis","LWL","","dom","P"],
@@ -151,6 +151,7 @@
   ],
   "unknown": [
     ["2026-10-30","Predator League 2027 National Tournament Vietnam Qualifier","Group A","9Gaming","Danh Cho Vui","2-1","","dom","S"],
-    ["2026-12-18","RTV 2027 Spring","Round 2","ZEN Esports (Vietnamese Team)","Original Gaming","2-1","","dom","S"]
+    ["2026-12-18","RTV 2027 Spring","Round 2","ZEN Esports (Vietnamese Team)","Original Gaming","2-1","","dom","S"],
+    ["2026-12-20","RTV 2027 Spring","Round 3","ZEN Esports (Vietnamese Team)","BasaKr","2-1","","dom","S"]
   ]
 }

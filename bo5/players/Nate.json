@@ -1,6 +1,6 @@
 {
   "player": "Nate",
-  "generated": "2026-10-23",
+  "generated": "2026-12-20",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2018-03-31","CLS 2018 Opening Playoffs","Semifinal","Kaos Latin Gamers","Isurus","WWW","","dom","P"],
@@ -24,7 +24,8 @@
     ["2026-09-08","Liga Regional Sur 2026 Split 2 Playoffs","Final","9z Globant","Golden Lions","WWW","","dom","S"],
     ["2026-09-16","2026 World Star Challengers Invitational Americas Qualifier","WSCI Qualifier","9z Globant","Fuego","LLL","","dom","S"],
     ["2026-09-29","CBLOL 2027 Promotion","Round 1","9z Globant","Estral Esports","LLL","","dom","P"],
-    ["2026-10-05","CBLOL 2027 Promotion","Round 1","9z Globant","KaBuM! Ilha das Lendas","WLLL","","dom","P"]
+    ["2026-10-05","CBLOL 2027 Promotion","Round 1","9z Globant","KaBuM! Ilha das Lendas","WLLL","","dom","P"],
+    ["2026-12-19","ElmiilloR Invitational Cup 2026","Final","los xokeros","Sakura (Spanish Team)","WWW","","dom","S"]
   ],
   "unknown": []
 }

@@ -1,6 +1,6 @@
 {
   "player": "Rakyz",
-  "generated": "2026-10-23",
+  "generated": "2026-12-20",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2015-12-20","Sudamerican Master League","Grand Finals","Last Kings","Hafnet eSports","WWW","r","dom",""],
@@ -22,7 +22,8 @@
     ["2020-08-27","Liga Master Flow 2020 Closing Playoffs","Final","9z Team","Undead Gaming","LWWLL","","dom","S"],
     ["2022-03-29","Liga de Honor Entel 2022 Opening Playoffs","Round 1","Meta Gaming","Dark Horse","LWLL","","dom","S"],
     ["2022-03-31","Liga de Honor Entel 2022 Opening Playoffs","Round 1","Meta Gaming","Rebirth eSports","WLWLW","","dom","S"],
-    ["2022-04-05","Liga de Honor Entel 2022 Opening Playoffs","Round 2","Meta Gaming","Movistar Optix","LWWLL","","dom","S"]
+    ["2022-04-05","Liga de Honor Entel 2022 Opening Playoffs","Round 2","Meta Gaming","Movistar Optix","LWWLL","","dom","S"],
+    ["2026-12-19","ElmiilloR Invitational Cup 2026","Final","los xokeros","Sakura (Spanish Team)","WWW","","dom","S"]
   ],
   "unknown": []
 }
