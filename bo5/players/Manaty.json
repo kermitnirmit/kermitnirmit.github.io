@@ -1,6 +1,6 @@
 {
   "player": "Manaty",
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-06-17","Underdogs 2020","Quarterfinal","Solary","GamersOrigin","LWLL","","dom","S"],
@@ -28,7 +28,8 @@
     ["2026-12-05","Hellenic Legends League 2026 Super Cup","Stage 2 Round 2","WLGaming Esports","Valerion","LLWL","","dom","S"],
     ["2026-12-07","Legends Premier League Season 5","Semifinal","WLGaming Esports","Arctic Pandas","LWWLW","r","dom","S"],
     ["2026-12-10","Legends Premier League Season 5","Final","WLGaming Esports","Colossal Gaming","WLWLW","r","dom","S"],
-    ["2026-12-19","Hellenic Legends League 2026 Super Cup","Stage 2 Round 2","WLGaming Esports","Team Phantasma","WWW","","dom","S"]
+    ["2026-12-19","Hellenic Legends League 2026 Super Cup","Stage 2 Round 2","WLGaming Esports","Team Phantasma","WWW","","dom","S"],
+    ["2026-12-20","Hellenic Legends League 2026 Super Cup","Final","WLGaming Esports","Valerion","LWLL","","dom","S"]
   ],
   "unknown": []
 }
