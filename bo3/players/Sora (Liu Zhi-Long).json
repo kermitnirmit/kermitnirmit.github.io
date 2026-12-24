@@ -1,6 +1,6 @@
 {
   "player": "Sora (Liu Zhi-Long)",
-  "generated": "2026-10-25",
+  "generated": "2026-12-24",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2018-03-04","LDL 2018 Spring - East","","Suning-S","Game Talents","WW","","dom","S"],
@@ -102,7 +102,8 @@
     ["2021-05-08","LDL 2021 Spring","","Oh My Dream","LGD Gaming Young Team","WW","","dom","S"],
     ["2022-12-18","Demacia Cup 2022","Round 1","DYU (Chinese Team)","Rare Atom","WLL","","dom","P"],
     ["2023-07-27","2023 Asia Esports Championship Emerald Tree Frog Open Qualifiers","Quarterfinal","迎神隊","PSG Talon Academy","LWW","r","dom","S"],
-    ["2023-09-03","Asia Esports Championship 2023","Round 3","迎神隊","JGamers","LWW","r","dom","S"]
+    ["2023-09-03","Asia Esports Championship 2023","Round 3","迎神隊","JGamers","LWW","r","dom","S"],
+    ["2026-12-24","Legend Cup Season 4","Groups Day 1","OIGaming","Big Green Mood","WW","r","dom","S"]
   ],
   "unknown": [
     ["2018-11-16","National Electronic Sports Tournament 2018","Semifinal","Suning","Topsports Gaming","1-2","","dom","P"]
