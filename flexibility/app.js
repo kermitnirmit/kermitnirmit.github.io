@@ -7,13 +7,13 @@ const raw = [
       "Reach a little farther without bending your knees.",
     ],
     [
-      "0",
+      "r7Of03DkVMA",
       "Strap hamstring stretch",
       "2 × 20 s",
       "Use a towel. Keep the knee long and the foot relaxed.",
     ],
     [
-      "1",
+      "U4L_6JEv9Jg",
       "Lying straight-leg raise",
       "2 × 6",
       "Keep your pelvis still. Lower slowly.",
@@ -25,7 +25,7 @@ const raw = [
       "Keep blocks within easy reach. Hinge before reaching.",
     ],
     [
-      "2",
+      "0qrBj7LoMN8",
       "Seated straight-leg lift",
       "2 × 5",
       "Sit against a wall. Lift one heel without leaning back.",
@@ -38,13 +38,13 @@ const raw = [
       "Lower your seat support or hinge a little farther.",
     ],
     [
-      "3",
+      "uZyLZDxcD38",
       "Adductor rock-back",
       "2 × 6",
       "Extend one leg sideways. Rock back with a long spine.",
     ],
     [
-      "4",
+      "ysA66AOe8r8",
       "Stationary lateral lunge",
       "2 × 5",
       "Shift slowly toward one side. Start shallow.",
@@ -56,7 +56,7 @@ const raw = [
       "Start on a cushion. Use the unweighted version.",
     ],
     [
-      "2",
+      "0qrBj7LoMN8",
       "Seated leg lift",
       "2 × 5",
       "Keep the torso still and lift one straight leg at a time.",
@@ -69,7 +69,7 @@ const raw = [
       "Increase width slightly while keeping support within reach.",
     ],
     [
-      "5",
+      "MHwUChXNy-Y",
       "Butterfly stretch",
       "2 × 20 s",
       "Sit higher if your back rounds. Never push the knees down.",
@@ -81,7 +81,7 @@ const raw = [
       "Narrow the straddle until your pelvis can roll forward.",
     ],
     [
-      "6",
+      "iM3EDuJlpDw",
       "Frog rocks",
       "2 × 6",
       "Pad your knees. Use a small range and avoid hip pinching.",
@@ -100,19 +100,19 @@ const raw = [
       "Lower the pelvis slightly while keeping hips square.",
     ],
     [
-      "0",
+      "r7Of03DkVMA",
       "Strap hamstring stretch",
       "2 × 20 s",
       "Keep both hips grounded. Use a towel or strap.",
     ],
     [
-      "8",
+      "mzPvzMivukw",
       "Kneeling hip flexor stretch",
       "2 × 20 s",
       "Tuck your pelvis gently. Squeeze the back glute.",
     ],
     [
-      "10",
+      "dQcU_njLkOs",
       "Lunge to half split",
       "2 × 6",
       "Pad your knee. Move slowly between the two positions.",
@@ -131,19 +131,19 @@ const raw = [
       "Add a few seconds to an easy hold. Seek coaching before your first full wheel.",
     ],
     [
-      "14",
+      "ibLLAx5gt-E",
       "Wall shoulder stretch",
       "2 × 20 s",
       "Rest hands on the wall and hinge. Avoid arching your back.",
     ],
     [
-      "9",
+      "6kBi177KgMI",
       "Bent-knee hip extension",
       "2 × 6",
       "Lie face down. Lift one thigh slightly without twisting.",
     ],
     [
-      "12",
+      "PhTDzR0TpZs",
       "Glute bridge",
       "2 × 8",
       "Press through both feet. Keep the lift comfortable.",
@@ -162,7 +162,7 @@ const raw = [
       "Reach slightly higher while keeping ribs down.",
     ],
     [
-      "22",
+      "NmohIiacpK0",
       "Kneeling lat stretch",
       "2 × 20 s",
       "Rest elbows on a stable bench. Sit back gently.",
@@ -174,7 +174,7 @@ const raw = [
       "Press gently against the wall without leaning.",
     ],
     [
-      "15",
+      "LqWvJ_11zEs",
       "Forearm wall slide",
       "2 × 6",
       "Slide upward while pressing lightly into the wall.",
@@ -193,19 +193,19 @@ const raw = [
       "Lift slightly higher without tipping your trunk.",
     ],
     [
-      "17",
+      "nKItiDd5Jv0",
       "Standing dowel extension",
       "2 × 6",
       "Guide the dowel gently behind you. Stop before shoulder strain.",
     ],
     [
-      "16",
+      "DC6xPHLVJLM",
       "Prone arm lift",
       "2 × 6",
       "Lie face down with arms by your sides. Lift without bending elbows.",
     ],
     [
-      "18",
+      "-aRasrrEHNE",
       "Prone dowel raise",
       "2 × 5",
       "Use a light stick. Keep your chest on the floor.",
@@ -224,13 +224,13 @@ const raw = [
       "Use less hand support or sit slightly deeper with heels down.",
     ],
     [
-      "19",
+      "1Cj-_Eg3Lrg",
       "Ankle mobility hold",
       "2 × 20 s",
       "Use a low stable step and hand support. Keep the heel down.",
     ],
     [
-      "4",
+      "ysA66AOe8r8",
       "Stationary lateral lunge",
       "2 × 5",
       "Use shallow shifts to practice hip control. Keep feet planted.",
@@ -242,7 +242,7 @@ const raw = [
       "Use a sturdy frame for balance. Move slowly through a comfortable depth.",
     ],
     [
-      "21",
+      "D3zYzIlbjXM",
       "Deep squat hold",
       "2 × 15 s",
       "Keep heels down. Use your own comfortable stance.",
@@ -260,7 +260,7 @@ const raw = [
       "Lie on your back, legs long. Raise one straight leg yourself, then compare with a gentle strap lift. Film from the side. Repeat on both sides.",
       "Your active heel comes within one hand width of its assisted position on each side. The other thigh stays down and your pelvis stays still.",
       "mLihBR_9MN8",
-      "0",
+      "r7Of03DkVMA",
     ],
     [
       "Upright straddle",
@@ -296,7 +296,7 @@ const raw = [
       "Low lunge",
       "From half kneeling, gently tuck the pelvis and squeeze the back glute. Move forward a little without leaning. Switch sides.",
       "On both sides, your hip moves ahead of your back knee for 5 seconds while the ribs stay over your pelvis and the low back stays neutral.",
-      "8",
+      "mzPvzMivukw",
     ],
     [
       "Overhead reach & wrists",
@@ -309,7 +309,7 @@ const raw = [
       "Glute bridge",
       "Lie on your back with feet flat, knees bent and arms down. Squeeze the glutes, lift the hips, hold, then lower slowly.",
       "Hold a shoulder-to-knee line for 20 seconds with level hips and no low-back pressure. Lower smoothly. This does not clear you for a full wheel.",
-      "12",
+      "PhTDzR0TpZs",
     ],
     [
       "Supine overhead reach",
@@ -327,52 +327,27 @@ const raw = [
       "Assisted reach back",
       "Hold a light broomstick just behind your hips with both hands. Guide it away from your body gently. Check from the side.",
       "The stick moves at least one palm width behind your hips. Your elbows stay straight and your torso stays upright.",
-      "17",
+      "nKItiDd5Jv0",
     ],
     [
       "Active reach back",
       "Compare each arm with its gently assisted position. Set the stick aside. Lift one straight arm behind you and hold it. Repeat on the other side.",
       "Each wrist stays within a palm width of its assisted position for 5 seconds without leaning forward or turning the chest.",
       "EDQMlxrAHb0",
-      "17",
+      "nKItiDd5Jv0",
     ],
     [
       "Knee to wall",
       "Barefoot, set the big toe 10 cm from a wall. Guide your knee toward the wall over the middle toes. Test both ankles.",
       "Both knees can touch the wall separately with the heel down and arch steady. Use this distance as a training reference only.",
-      "knee",
+      "kbzYML05Vac",
     ],
     [
       "Resting squat",
       "Choose a comfortable stance and toe angle. Lower into a squat without holding anything. Keep your feet flat and stand slowly after the hold.",
       "Hold for 20 seconds with hips below knee height, heels down and hands free, then stand without losing balance. Use the video for posture.",
-      "21",
+      "D3zYzIlbjXM",
     ],
-  ],
-  slugs = [
-    "supine-hamstring-stretch-strap",
-    "straight-leg-raise-2-2",
-    "long-sitting-straight-leg-raise",
-    "adductor-rock-backs",
-    "lateral-lunge-no-step",
-    "butterfly-stretch",
-    "frog-stretch-dynamic",
-    "lateral-lunge",
-    "half-kneeling-hip-flexor-stretch",
-    "prone-hip-extension-knee-bent",
-    "half-kneeling-hip-flexor-and-hamstrings-stretch-dynamic",
-    "thoracic-extension-mobilization",
-    "bridge",
-    "bridging-progressions",
-    "shoulder-flexion-stretch-wall-support",
-    "wall-slide",
-    "prone-is",
-    "shoulder-extension-aarom-dowel-2",
-    "prone-shoulder-extension-aarom-dowel",
-    "ankle-dorsiflexion-mobilization-static",
-    "tempo-deep-squat-trx",
-    "deep-squat-isometric-hold",
-    "kneeling-lat-mobilization",
   ];
 const skills = raw.filter((_, i) => !(i % 5)),
   main = document.querySelector("main"),
@@ -405,12 +380,7 @@ const ready = (i) =>
             ? "In progress"
             : "Not assessed";
 function video(id, label = "Watch demo") {
-  let url =
-    id === "knee"
-      ? "https://theprehabguys.com/vimeo-video/knee-to-wall-ankle-dorsiflexion-assessment/"
-      : slugs[id]
-        ? "https://theprehabguys.com/vimeo-video/" + slugs[id] + "/"
-        : "https://www.youtube.com/watch?v=" + id;
+  const url = "https://www.youtube.com/watch?v=" + id;
   return (
     '<a class=video target=_blank rel=noopener href="' +
     url +
