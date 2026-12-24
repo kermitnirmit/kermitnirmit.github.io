@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,viewport-fit=cover"
+  /><title>Range Coach</title>
+  <link rel="stylesheet" href="range.css" />
+  <header>
+    <button class="brand" onclick="go('Assess')">Range</button>
+    <nav>
+      <button onclick="go('My plan')">My plan</button
+      ><button onclick="go('Progress')">Progress</button
+      ><button
+        class="icon"
+        aria-label="Settings and guide"
+        onclick="menu.showModal()"
+      >
+        •••
+      </button>
+    </nav>
+  </header>
+  <dialog id="menu">
+    <div class="bar">
+      <h2>Settings</h2>
+      <button onclick="menu.close()">Close</button>
+    </div>
+    <p>Appearance</p>
+    <div class="actions">
+      <button data-skin="system" onclick="setTheme('system')">System</button
+      ><button data-skin="light" onclick="setTheme('light')">Light</button
+      ><button data-skin="dark" onclick="setTheme('dark')">Dark</button>
+    </div>
+    <p>
+      Each square represents a day. Solid colors mean Clean, lighter colors mean
+      Hard, and red marks a pain report. Choose a date to review your training.
+    </p>
+    <button
+      onclick="
+        menu.close();
+        help.showModal();
+      "
+    >
+      Training guide & sources
+    </button>
+  </dialog>
+  <main></main>
+  <footer>
+    <span id="storage">Saved on this browser only</span
+    ><button onclick="help.showModal()">Training guide & sources</button>
+  </footer>
+  <dialog id="help">
+    <div class="bar">
+      <h2>How to use Range</h2>
+      <button class="choice" onclick="help.close()">Close</button>
+    </div>
+    <p>
+      Warm up for 5–10 minutes. Choose a skill, open its demos and use the green
+      criteria for scoring. A hand width means the width of your own palm. If
+      either side misses a target, choose Not yet.
+    </p>
+    <p>
+      The videos illustrate technique. The scoring targets and training doses
+      are practical coaching suggestions, not clinical cutoffs or Matthew
+      Smith’s paid assessment.
+    </p>
+    <p>
+      Start with one or two skills. Each missed check adds a targeted drill to
+      your base movement. Passing both adds a skill drill. Train twice a week on
+      nonconsecutive days and repeat the listed dose on each side when
+      applicable.
+    </p>
+    <p>
+      Log Clean when all sets feel controlled and symptom-free. Hard halves your
+      next sets. After two clean sessions at full dose, reassess and change one
+      thing at a time. Measure every four weeks using the same setup.
+    </p>
+    <p>
+      Stop for pain, pinching, numbness or tingling. Get professional advice for
+      persistent symptoms. Never force a split or load your neck in a bridge.
+    </p>
+    <p>
+      <a
+        target="_blank"
+        rel="noopener"
+        href="https://www.youtube.com/watch?v=3j7oSqCuTHs"
+        >Matthew Smith’s flexibility blueprint</a
+      >
+      ·
+      <a
+        target="_blank"
+        rel="noopener"
+        href="https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20546848"
+        >Mayo Clinic stretching guidance</a
+      >
+    </p>
+    <small
+      >Results stay on this browser. Clearing site data removes them. Demos open
+      on YouTube or Prehab.</small
+    >
+  </dialog>
+  <script src="app.js"></script>
+</html>
