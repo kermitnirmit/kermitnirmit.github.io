@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Random Disease Generator · Step 1 | Nirmit Shah</title>
+<meta name="description" content="Review 50 diseases by system or quiz yourself with clinical clues and mechanisms for USMLE Step 1.">
+<link rel="icon" href="../favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#36f9a7;--line:#35353f;--muted:#aaaab8}
+body{margin:0;color:#f4f4f6;background:radial-gradient(ellipse at 80% 0%,#25153988,transparent 55%),radial-gradient(#26262d 1px,transparent 1px) 0 0/22px 22px,#0b0b0f;font:17px/1.5 'Space Grotesk',system-ui,sans-serif;min-height:100vh}
+main{max-width:820px;margin:auto;padding:32px 24px 48px}
+nav,.bar,.actions,.meta,.modes{display:flex;align-items:center;justify-content:space-between;gap:10px}
+nav,.meta,h3,footer,.modes,select{font:13px/1.5 'Space Mono',monospace;color:var(--muted)}
+a{color:inherit;text-underline-offset:4px}a:hover{color:var(--mint)}
+nav a{text-decoration:none}nav span{color:var(--mint)}
+h1{font-size:clamp(38px,6.9vw,60px);letter-spacing:-.06em;line-height:1.04;margin:42px 0 30px}
+h1 span{color:var(--mint)}
+button,select,.modes{border-radius:12px;border:1px solid var(--line);background:#16161e;color:#eee}
+button,select{cursor:pointer;min-height:46px;padding:10px 16px}
+button{font:600 16px 'Space Grotesk',system-ui,sans-serif}
+button:hover,select:hover{border-color:var(--mint)}
+:focus-visible{outline:3px solid #ffe923;outline-offset:3px}
+.modes{padding:4px;gap:0}
+.modes button{border:0;background:transparent;color:var(--muted);min-height:36px;font-size:14px;padding:6px 16px;border-radius:8px}
+.modes [aria-pressed=true]{background:#393945;color:white}
+article{margin:16px 0;border:1px solid #3e3e49;border-radius:20px;background:linear-gradient(145deg,#1c1c25,#121218);padding:clamp(20px,4vw,34px);box-shadow:0 12px 40px #0003}
+.meta span:first-child,h3{color:var(--mint);text-transform:uppercase;letter-spacing:.08em}
+progress{display:block;width:100%;appearance:none;height:3px;border:none;background:var(--line);margin:14px 0 26px}
+progress::-webkit-progress-bar{background:var(--line)}
+progress::-webkit-progress-value{background:var(--mint)}
+progress::-moz-progress-bar{background:var(--mint)}
+h2{font-size:clamp(27px,5vw,41px);letter-spacing:-.04em;line-height:1.13;margin:0;overflow-wrap:anywhere}
+h3{font-size:12px;margin:24px 0 5px;color:#ffa6d9}
+p{margin:0;color:#dedee7}
+article a{display:inline-block;margin-top:22px;font-size:14px;color:var(--muted)}
+.actions button:last-child{background:var(--mint);color:#081910;border:0;display:flex;align-items:center;justify-content:center;gap:10px}
+.actions button:last-child:hover{background:#83ffca}
+button:disabled{opacity:.45;cursor:default}
+#reveal{margin-top:24px;color:var(--mint);border-color:var(--mint)}
+footer{margin-top:30px;font-size:12px}
+@media(max-width:540px){main{padding:22px 16px}h1{margin:32px 0 22px}.bar{align-items:stretch;flex-direction:column}.modes button{flex:1}.actions button{font-size:14px;padding:10px 12px}.meta{font-size:11px}body{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="https://nirmit.dev/">← nirmit shah</a><span>● USMLE Step 1</span></nav>
+<h1>Random disease<br>generator<span>.</span></h1>
+<div class="bar">
+<select id="system" aria-label="Filter by system"><option value="">All systems</option></select>
+<div class="modes" role="group" aria-label="Study mode">
+<button id="review" aria-pressed="true">Review</button>
+<button id="quiz" aria-pressed="false">Quiz</button>
+</div>
+</div>
+<article aria-live="polite" aria-atomic="true">
+<div class="meta"><span id="category"></span><span id="count"></span></div>
+<progress aria-label="Deck progress"></progress>
+<h2 id="title"></h2>
+<h3>Clinical clue</h3>
+<p id="clue"></p>
+<button id="reveal" hidden>Reveal diagnosis</button>
+<div id="answer">
+<h3>Mechanism</h3>
+<p id="mechanism"></p>
+<a id="source" target="_blank" rel="noopener">Read on MedlinePlus ↗</a>
+</div>
+</article>
+<div class="actions">
+<button id="back">← Previous</button>
+<button id="next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h3c5 0 7 12 12 12h3m-3-3 3 3-3 3M3 18h3q2 0 4-3M14 9q2-3 4-3h3m-3-3 3 3-3 3"/></svg><span>Next disease</span></button>
+</div>
+<footer>50 diseases · 10 categories · No repeats within a round.<br>
+Independent study aid based on the <a href="https://www.usmle.org/step-exams/step-1/step-1-exam-content">Step 1 outline</a>. For education only. Cases are illustrative.</footer>
+</main>
+<script>
+'use strict';
+const cards = [
+{"system": "Cardiovascular", "name": "Hypertrophic cardiomyopathy", "clue": "A young athlete faints during a race. Echo shows asymmetric septal thickening.", "mechanism": "Sarcomere variants can cause myocyte hypertrophy and disarray. A thick septum can obstruct left ventricular outflow.", "path": "genetics/condition/familial-hypertrophic-cardiomyopathy/"},
+{"system": "Cardiovascular", "name": "Marfan syndrome", "clue": "A tall teenager has long fingers, displaced lenses and a dilated aortic root.", "mechanism": "FBN1 variants disrupt fibrillin microfibrils, weakening connective tissue in the aorta and lens supports.", "path": "genetics/condition/marfan-syndrome/"},
+{"system": "Cardiovascular", "name": "Familial hypercholesterolemia", "clue": "A young adult has very high LDL, Achilles tendon xanthomas and a parent who had an early heart attack.", "mechanism": "Impaired hepatic clearance of LDL, often from defective LDL receptors, accelerates atherosclerosis.", "path": "genetics/condition/familial-hypercholesterolemia/"},
+{"system": "Cardiovascular", "name": "Brugada syndrome", "clue": "After unexplained nighttime syncope, an ECG shows coved ST elevation in V1 and V2.", "mechanism": "Altered cardiac ion currents, sometimes from reduced sodium channel function, predispose to ventricular arrhythmias.", "path": "genetics/condition/brugada-syndrome/"},
+{"system": "Respiratory", "name": "Cystic fibrosis", "clue": "A child has recurrent lung infections, bulky oily stools and elevated sweat chloride.", "mechanism": "Defective CFTR impairs epithelial ion transport. Thick secretions obstruct airways and pancreatic ducts.", "path": "genetics/condition/cystic-fibrosis/"},
+{"system": "Respiratory", "name": "Alpha-1 antitrypsin deficiency", "clue": "A young nonsmoker develops emphysema and has a history of neonatal jaundice.", "mechanism": "Low antiprotease activity leaves alveoli vulnerable to elastase. Misfolded protein can accumulate in hepatocytes.", "path": "genetics/condition/alpha-1-antitrypsin-deficiency/"},
+{"system": "Respiratory", "name": "Primary ciliary dyskinesia", "clue": "A child has a chronic wet cough, recurrent ear infections and a right-sided heart.", "mechanism": "Defective motile cilia impair mucus clearance and can disrupt left–right patterning in the embryo.", "path": "genetics/condition/primary-ciliary-dyskinesia/"},
+{"system": "Respiratory", "name": "Heritable pulmonary arterial hypertension", "clue": "A young adult with affected relatives develops exertional dyspnea and high pulmonary artery pressure despite normal left heart filling pressure.", "mechanism": "Reduced BMPR2 signaling can promote pulmonary arteriolar remodeling, raising resistance and right ventricular workload.", "path": "genetics/condition/pulmonary-arterial-hypertension/"},
+{"system": "Hematology", "name": "Sickle cell disease", "clue": "A child has painful swelling of the hands and feet, anemia and sickled red cells.", "mechanism": "Deoxygenated hemoglobin S forms polymers that distort red cells, causing hemolysis and small vessel occlusion.", "path": "genetics/condition/sickle-cell-disease/"},
+{"system": "Hematology", "name": "Beta thalassemia major", "clue": "Severe microcytic anemia and splenomegaly appear as fetal hemoglobin declines in infancy.", "mechanism": "Little or no beta globin leaves excess alpha chains that damage developing red cells.", "path": "genetics/condition/beta-thalassemia/"},
+{"system": "Hematology", "name": "Hemophilia A", "clue": "A boy has recurrent joint bleeds, prolonged aPTT and low factor VIII activity.", "mechanism": "Factor VIII deficiency impairs activation of factor X by factor IXa, reducing thrombin generation.", "path": "genetics/condition/hemophilia/"},
+{"system": "Hematology", "name": "G6PD deficiency", "clue": "Dark urine and jaundice develop after eating fava beans. A blood smear shows bite cells.", "mechanism": "Low NADPH limits regeneration of reduced glutathione, leaving red cells vulnerable to oxidative injury.", "path": "genetics/condition/glucose-6-phosphate-dehydrogenase-deficiency/"},
+{"system": "Renal", "name": "Alport syndrome", "clue": "A teenager with persistent hematuria develops sensorineural hearing loss and has relatives with kidney failure.", "mechanism": "Abnormal type IV collagen damages basement membranes in the glomeruli and inner ear.", "path": "genetics/condition/alport-syndrome/"},
+{"system": "Renal", "name": "Autosomal dominant polycystic kidney disease", "clue": "An adult with hypertension has bilateral enlarged cystic kidneys and an affected parent.", "mechanism": "PKD1 or PKD2 variants disrupt polycystin function in tubular cells, promoting progressive cyst formation.", "path": "genetics/condition/polycystic-kidney-disease/"},
+{"system": "Renal", "name": "Cystinuria", "clue": "A teenager passes recurrent stones. Urine microscopy shows flat hexagonal crystals.", "mechanism": "Defective proximal tubular transport reduces uptake of dibasic amino acids and cystine. Poorly soluble cystine crystallizes.", "path": "genetics/condition/cystinuria/"},
+{"system": "Renal", "name": "Gitelman syndrome", "clue": "Muscle cramps accompany low potassium, low magnesium, metabolic alkalosis and low urinary calcium.", "mechanism": "Loss of the distal tubule sodium–chloride cotransporter causes salt wasting and secondary aldosterone elevation.", "path": "genetics/condition/gitelman-syndrome/"},
+{"system": "Endocrine", "name": "Graves disease", "clue": "Weight loss, tremor, diffuse goiter and protruding eyes accompany a suppressed TSH.", "mechanism": "Antibodies stimulate TSH receptors, increasing thyroid hormone synthesis despite low pituitary TSH.", "path": "genetics/condition/graves-disease/"},
+{"system": "Endocrine", "name": "Hashimoto thyroiditis", "clue": "Fatigue, cold intolerance and a painless goiter accompany elevated TSH and anti-TPO antibodies.", "mechanism": "Autoimmune lymphocytic damage gradually reduces the thyroid’s ability to produce hormone.", "path": "genetics/condition/hashimoto-thyroiditis/"},
+{"system": "Endocrine", "name": "Type 1 diabetes", "clue": "A child with thirst, frequent urination and weight loss has high glucose, ketones and low C-peptide.", "mechanism": "T cells destroy pancreatic beta cells. Insulin deficiency promotes lipolysis and hepatic ketone production.", "path": "genetics/condition/type-1-diabetes/"},
+{"system": "Endocrine", "name": "21-hydroxylase deficiency", "clue": "A newborn with dehydration, low sodium and high potassium has markedly elevated 17-hydroxyprogesterone.", "mechanism": "In the salt-wasting form, impaired cortisol and aldosterone synthesis increases ACTH and diverts precursors toward androgens.", "path": "genetics/condition/21-hydroxylase-deficiency/"},
+{"system": "Gastrointestinal", "name": "Wilson disease", "clue": "A teenager develops tremor and hepatitis. Slit-lamp examination reveals brown corneal rings.", "mechanism": "ATP7B dysfunction impairs biliary copper excretion, leading to copper accumulation in the liver and brain.", "path": "genetics/condition/wilson-disease/"},
+{"system": "Gastrointestinal", "name": "HFE hemochromatosis", "clue": "An adult with bronze skin, diabetes and liver disease has elevated transferrin saturation.", "mechanism": "Inappropriately low hepcidin permits excess iron absorption and progressive tissue iron deposition.", "path": "genetics/condition/hereditary-hemochromatosis/"},
+{"system": "Gastrointestinal", "name": "Celiac disease", "clue": "Chronic diarrhea and iron deficiency accompany positive tissue transglutaminase IgA and flattened duodenal villi.", "mechanism": "Gluten triggers an immune response that damages small intestinal villi, reducing absorptive surface area.", "path": "genetics/condition/celiac-disease/"},
+{"system": "Gastrointestinal", "name": "Crohn disease", "clue": "Recurrent abdominal pain and diarrhea accompany patchy terminal ileitis and a perianal fistula.", "mechanism": "Inflammation extends through the bowel wall, predisposing to fistulas and fibrotic strictures.", "path": "genetics/condition/crohn-disease/"},
+{"system": "Neurology", "name": "Huntington disease", "clue": "A middle-aged adult develops chorea, behavioral changes and cognitive decline similar to a parent’s illness.", "mechanism": "An expanded CAG repeat in HTT produces a toxic protein that damages striatal neurons.", "path": "genetics/condition/huntington-disease/"},
+{"system": "Neurology", "name": "Neurofibromatosis type 1", "clue": "A child has multiple café-au-lait macules, axillary freckles and iris Lisch nodules.", "mechanism": "Loss of neurofibromin reduces inhibition of RAS signaling, promoting tumor formation.", "path": "genetics/condition/neurofibromatosis-type-1/"},
+{"system": "Neurology", "name": "Tay-Sachs disease", "clue": "An infant loses motor skills and has an exaggerated startle response and a cherry-red macula without organ enlargement.", "mechanism": "Hexosaminidase A deficiency causes GM2 ganglioside accumulation in neurons.", "path": "genetics/condition/tay-sachs-disease/"},
+{"system": "Neurology", "name": "Spinal muscular atrophy", "clue": "An alert infant has profound weakness, absent reflexes and tongue fasciculations. Testing shows biallelic SMN1 loss.", "mechanism": "Low survival motor neuron protein leads to degeneration of anterior horn cells and denervation of muscle.", "path": "genetics/condition/spinal-muscular-atrophy/"},
+{"system": "Musculoskeletal", "name": "Duchenne muscular dystrophy", "clue": "A boy uses his hands to climb up his thighs when standing. His calves are enlarged and CK is very high.", "mechanism": "Loss of functional dystrophin destabilizes muscle membranes during contraction, causing progressive fiber damage.", "path": "genetics/condition/duchenne-and-becker-muscular-dystrophy/"},
+{"system": "Musculoskeletal", "name": "Osteogenesis imperfecta", "clue": "A child has repeated fractures after minor trauma, blue sclerae and fragile teeth.", "mechanism": "Most cases involve reduced or defective type I collagen, weakening the organic matrix of bone.", "path": "genetics/condition/osteogenesis-imperfecta/"},
+{"system": "Musculoskeletal", "name": "Achondroplasia", "clue": "A newborn has disproportionately short proximal limbs, a large head and a prominent forehead.", "mechanism": "Excess FGFR3 activity inhibits growth plate chondrocytes and slows endochondral bone formation.", "path": "genetics/condition/achondroplasia/"},
+{"system": "Musculoskeletal", "name": "Myasthenia gravis", "clue": "Eyelid drooping and double vision worsen through the day and improve with rest.", "mechanism": "Antibodies commonly target postsynaptic acetylcholine receptors, reducing the reliability of neuromuscular transmission.", "path": "genetics/condition/myasthenia-gravis/"},
+{"system": "Metabolism", "name": "Phenylketonuria", "clue": "Newborn screening shows markedly elevated phenylalanine with a high phenylalanine-to-tyrosine ratio.", "mechanism": "In classic disease, deficient phenylalanine hydroxylase limits conversion to tyrosine. Excess phenylalanine harms the developing brain.", "path": "genetics/condition/phenylketonuria/"},
+{"system": "Metabolism", "name": "Classic galactosemia", "clue": "After starting milk feeds, a newborn develops jaundice, vomiting and cataracts.", "mechanism": "GALT deficiency causes galactose-1-phosphate accumulation. Galactitol buildup in the lens contributes to cataracts.", "path": "genetics/condition/galactosemia/"},
+{"system": "Metabolism", "name": "Maple syrup urine disease", "clue": "A newborn becomes lethargic and feeds poorly. The urine smells sweet and plasma leucine is elevated.", "mechanism": "Deficient branched-chain alpha-ketoacid dehydrogenase impairs breakdown of leucine, isoleucine and valine.", "path": "genetics/condition/maple-syrup-urine-disease/"},
+{"system": "Metabolism", "name": "Ornithine transcarbamylase deficiency", "clue": "A newborn boy has severe hyperammonemia, low citrulline and high urinary orotic acid.", "mechanism": "A urea cycle block prevents carbamoyl phosphate from combining with ornithine. Excess substrate enters pyrimidine synthesis.", "path": "genetics/condition/ornithine-transcarbamylase-deficiency/"},
+{"system": "Immunology", "name": "X-linked agammaglobulinemia", "clue": "After six months of age a boy has recurrent bacterial infections, tiny tonsils and almost no circulating B cells.", "mechanism": "Defective BTK signaling blocks B cell maturation, reducing all major immunoglobulin classes.", "path": "genetics/condition/x-linked-agammaglobulinemia/"},
+{"system": "Immunology", "name": "Chronic granulomatous disease", "clue": "A child has recurrent deep abscesses and an abnormal neutrophil dihydrorhodamine test.", "mechanism": "Defective phagocyte NADPH oxidase impairs the respiratory burst and intracellular microbial killing.", "path": "genetics/condition/chronic-granulomatous-disease/"},
+{"system": "Immunology", "name": "22q11.2 deletion syndrome", "clue": "A newborn has a conotruncal heart defect, hypocalcemia and very few T cells.", "mechanism": "Abnormal pharyngeal development can leave the thymus and parathyroids underdeveloped, impairing T cell maturation and calcium regulation.", "path": "genetics/condition/22q112-deletion-syndrome/"},
+{"system": "Immunology", "name": "Hereditary angioedema", "clue": "Several relatives have episodes of lip swelling and severe abdominal pain without hives. C4 is low.", "mechanism": "In common forms, deficient or dysfunctional C1 inhibitor allows excess bradykinin production, increasing vascular permeability.", "path": "genetics/condition/hereditary-angioedema/"},
+{"system": "Cardiovascular", "name": "Acute myocardial infarction", "clue": "Persistent crushing chest pain accompanies new regional ST elevation and a rising troponin level.", "mechanism": "In a typical type 1 event, disruption of an atherosclerotic plaque triggers coronary thrombosis and ischemic myocyte death.", "path": "heartattack.html"},
+{"system": "Respiratory", "name": "Asthma", "clue": "Episodic wheezing and nighttime cough accompany airflow obstruction that improves after a bronchodilator.", "mechanism": "Airway inflammation and hyperresponsiveness cause variable bronchoconstriction, mucosal swelling and mucus secretion.", "path": "asthma.html"},
+{"system": "Hematology", "name": "Iron deficiency anemia", "clue": "Heavy menstrual bleeding accompanies fatigue, microcytosis, low ferritin and high iron-binding capacity.", "mechanism": "Depleted iron stores limit heme synthesis, producing small red cells with less hemoglobin.", "path": "ency/article/000584.htm"},
+{"system": "Renal", "name": "Calcium oxalate nephrolithiasis", "clue": "After ileal resection, a patient develops colicky flank pain, hematuria and envelope-shaped urinary crystals.", "mechanism": "Unabsorbed fats bind intestinal calcium, freeing oxalate for absorption. Increased urinary oxalate promotes stone formation.", "path": "kidneystones.html"},
+{"system": "Endocrine", "name": "Cushing syndrome", "clue": "Central weight gain, easy bruising, wide purple striae and proximal weakness accompany elevated free cortisol in urine.", "mechanism": "Prolonged glucocorticoid excess promotes protein breakdown in skin and muscle and increases hepatic glucose production.", "path": "cushingsyndrome.html"},
+{"system": "Gastrointestinal", "name": "Ulcerative colitis", "clue": "Bloody diarrhea and urgency accompany continuous mucosal inflammation extending proximally from the rectum.", "mechanism": "Immune-mediated injury largely confined to the colonic mucosa produces friable tissue and superficial ulcers.", "path": "ulcerativecolitis.html"},
+{"system": "Neurology", "name": "Parkinson disease", "clue": "A patient develops asymmetric resting tremor, bradykinesia and rigidity.", "mechanism": "Loss of dopaminergic neurons in the substantia nigra pars compacta disrupts basal ganglia control of movement.", "path": "parkinsonsdisease.html"},
+{"system": "Musculoskeletal", "name": "Rheumatoid arthritis", "clue": "Symmetric swelling of the wrists and knuckles accompanies prolonged morning stiffness and anti-CCP antibodies.", "mechanism": "Autoimmune synovitis creates inflammatory tissue called pannus that erodes cartilage and bone.", "path": "rheumatoidarthritis.html"},
+{"system": "Metabolism", "name": "Gout", "clue": "Sudden pain in the first great toe joint accompanies needle-shaped, negatively birefringent crystals.", "mechanism": "Monosodium urate crystals activate the inflammasome, promoting IL-1 release and neutrophil recruitment.", "path": "gout.html"},
+{"system": "Immunology", "name": "Systemic lupus erythematosus", "clue": "Photosensitive facial rash, joint pain and proteinuria accompany anti-double-stranded DNA antibodies and low complement.", "mechanism": "Autoantibodies form immune complexes that can deposit in glomeruli and activate complement.", "path": "lupus.html"}
+];
+const get = id => document.getElementById(id);
+const filter = get('system');
+const progress = document.querySelector('progress');
+const next = get('next');
+let deck = [], position = 0, quiz = false;
+for (const system of [...new Set(cards.map(card => card.system))].sort()) {
+    filter.add(new Option(system, system));
+}
+
+function shuffle() {
+    const last = deck[position];
+    deck = cards.filter(card => !filter.value || card.system === filter.value);
+    for (let i = deck.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [deck[i], deck[j]] = [deck[j], deck[i]];
+    }
+    if (deck.length > 1 && deck[0] === last) {
+        [deck[0], deck[1]] = [deck[1], deck[0]];
+    }
+    position = 0;
+    render();
+}
+
+function render(revealed = false) {
+    const card = deck[position];
+    const hide = quiz && !revealed;
+    get('category').textContent = card.system;
+    get('count').textContent = (position + 1) + ' / ' + deck.length;
+    progress.max = deck.length;
+    progress.value = position + 1;
+    get('title').textContent = hide ? 'What’s the diagnosis?' : card.name;
+    get('clue').textContent = card.clue;
+    get('answer').hidden = hide;
+    get('reveal').hidden = !hide;
+    get('mechanism').textContent = card.mechanism;
+    get('source').href = 'https://medlineplus.gov/' + card.path;
+    get('back').disabled = position === 0;
+    next.querySelector('span').textContent = position === deck.length - 1 ? 'New round' : 'Next disease';
+}
+
+function setMode(isQuiz) {
+    if (quiz === isQuiz) return;
+    quiz = isQuiz;
+    get('quiz').setAttribute('aria-pressed', String(quiz));
+    get('review').setAttribute('aria-pressed', String(!quiz));
+    // Start a fresh quiz so the first answer hasn't just been shown.
+    if (quiz) shuffle();
+    else render();
+}
+filter.onchange = shuffle;
+get('review').onclick = () => setMode(false);
+get('quiz').onclick = () => setMode(true);
+get('reveal').onclick = () => {
+    render(true);
+    next.focus({preventScroll:true});
+};
+get('back').onclick = () => { position--; render(); };
+next.onclick = () => {
+    if (position === deck.length - 1) shuffle();
+    else { position++; render(); }
+};
+shuffle();
+</script>
+</body>
+</html>
