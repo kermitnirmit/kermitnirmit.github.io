@@ -1,6 +1,6 @@
 {
   "player": "957",
-  "generated": "2026-10-25",
+  "generated": "2026-12-25",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2014-11-19","Tencent Games Arena Grand Prix Winter 2014","Quarterfinal","Mighty Eagle","China Korea Dragonz","WW","r","dom",""],
@@ -104,7 +104,8 @@
     ["2018-09-02","LPL 2018 Summer","","Team WE","Rogue Warriors","LWW","","dom","P"],
     ["2019-05-24","National Electronic Sports Tournament 2019","Quarterfinal","Team WE","Bilibili Gaming","LL","r","dom","P"],
     ["2019-06-12","LPL 2019 Summer","","Team WE","Suning","LL","p","dom","P"],
-    ["2022-12-11","LPL All-Star 2022","","Legend LLC (LPL AS 2022)","Legend LPL (LPL AS 2022)","WW","r","intl","S"]
+    ["2022-12-11","LPL All-Star 2022","","Legend LLC (LPL AS 2022)","Legend LPL (LPL AS 2022)","WW","r","intl","S"],
+    ["2026-12-24","Legend Cup Season 4","Swiss Round 1","7H (LGC Team)","K.O","WLW","r","dom","S"]
   ],
   "unknown": [
     ["2014-12-06","National Electronic Sports Open 2014","Quarterfinal","Team WE Future","Snake.Q","2-1","","dom",""],

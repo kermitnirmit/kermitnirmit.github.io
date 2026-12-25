@@ -1,6 +1,6 @@
 {
   "player": "Xiaopeng",
-  "generated": "2026-10-25",
+  "generated": "2026-12-25",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2017-03-23","LSPL 2017 Spring","W8(2)","DS Gaming","Gama E-Sport Dream","LWL","p","dom","S"],
@@ -142,5 +142,7 @@
     ["2022-01-23","LPL 2022 Spring","","Top Esports","Victory Five","WLL","","dom","P"],
     ["2022-01-27","LPL 2022 Spring","","Top Esports","Oh My God","LL","","dom","P"]
   ],
-  "unknown": []
+  "unknown": [
+    ["2026-12-25","Legend Cup Season 4","Swiss Round 1","Three Six Nine","Omnipotence","1-2","","dom","S"]
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "player": "Captain (Luo Fei-Yang)",
-  "generated": "2026-10-25",
+  "generated": "2026-12-25",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2017-12-28","Demacia Championship 2017 Season","","Oh My Dream","Vici Gaming","WLL","","dom","P"],
@@ -124,7 +124,8 @@
     ["2023-02-15","LDL 2023 Split 1","","ThunderTalk Gaming Young","Weibo Gaming Youth Team","LL","","dom","S"],
     ["2023-02-17","LDL 2023 Split 1","","ThunderTalk Gaming Young","Invictus Gaming Young","LWL","","dom","S"],
     ["2023-02-19","LDL 2023 Split 1","","ThunderTalk Gaming Young","Oh My Dream","LL","","dom","S"],
-    ["2023-03-07","LDL 2023 Split 1","","ThunderTalk Gaming Young","Royal Club","LWW","p","dom","S"]
+    ["2023-03-07","LDL 2023 Split 1","","ThunderTalk Gaming Young","Royal Club","LWW","p","dom","S"],
+    ["2026-12-24","Legend Cup Season 4","Swiss Round 1","K.O","7H (LGC Team)","LWL","r","dom","S"]
   ],
   "unknown": []
 }

@@ -1,6 +1,6 @@
 {
   "player": "369",
-  "generated": "2026-10-30",
+  "generated": "2026-12-25",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2018-04-21","LDL 2018 Spring - West","","King of Future","Mighty Eagle","LL","p","dom","S"],
@@ -256,6 +256,7 @@
   "unknown": [
     ["2018-08-05","LDL 2018 Summer - West","","King of Future","Shadow Cream","1-2","","dom","S"],
     ["2018-11-16","National Electronic Sports Tournament 2018","Semifinal","Topsports Gaming","Suning","2-1","","dom","P"],
-    ["2018-11-18","National Electronic Sports Tournament 2018","Final","Topsports Gaming","JD Gaming","1-2","","dom","P"]
+    ["2018-11-18","National Electronic Sports Tournament 2018","Final","Topsports Gaming","JD Gaming","1-2","","dom","P"],
+    ["2026-12-25","Legend Cup Season 4","Swiss Round 1","Three Six Nine","Omnipotence","1-2","","dom","S"]
   ]
 }

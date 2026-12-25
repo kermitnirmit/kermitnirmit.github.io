@@ -1,6 +1,6 @@
 {
   "player": "Wayward",
-  "generated": "2026-10-25",
+  "generated": "2026-12-25",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2019-06-19","LDL 2019 Summer","","Top Esports Challenger","Shu Dai Xiong Gaming","LL","","dom","S"],
@@ -141,5 +141,7 @@
     ["2026-03-26","Uzi Cup","","LUG","Blood (Chinese Team)","LWL","r","dom","S"],
     ["2026-03-27","Uzi Cup","","LUG","Le Tian Gaming","LL","r","dom","S"]
   ],
-  "unknown": []
+  "unknown": [
+    ["2026-12-25","Legend Cup Season 4","Swiss Round 1","Three Six Nine","Omnipotence","1-2","","dom","S"]
+  ]
 }

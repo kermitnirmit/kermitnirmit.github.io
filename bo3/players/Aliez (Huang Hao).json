@@ -1,6 +1,6 @@
 {
   "player": "Aliez (Huang Hao)",
-  "generated": "2026-10-25",
+  "generated": "2026-12-25",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2019-02-28","LDL 2019 Spring","","V5 87","Invictus Gaming Young","LL","p","dom","S"],
@@ -128,7 +128,8 @@
     ["2025-04-18","Legend Cup Season 3 China","Groups Day 6","All I Want","prismatic","WW","","dom","S"],
     ["2025-04-20","Legend Cup Season 3 China","Groups Day 8","All I Want","Happy Game (LGC Team)","LL","","dom","S"],
     ["2025-04-25","Legend Cup Season 3 China","Groups Day 10","All I Want","GaoziGaming","WLL","","dom","S"],
-    ["2025-04-26","Legend Cup Season 3 China","Groups Day 11","All I Want","Herald Protection Association","WW","","dom","S"]
+    ["2025-04-26","Legend Cup Season 3 China","Groups Day 11","All I Want","Herald Protection Association","WW","","dom","S"],
+    ["2026-12-24","Legend Cup Season 4","Swiss Round 1","K.O","7H (LGC Team)","LWL","r","dom","S"]
   ],
   "unknown": []
 }
