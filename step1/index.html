@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Random Disease Generator · Step 1 | Nirmit Shah</title>
-<meta name="description" content="Review 50 diseases by system or quiz yourself with clinical clues and mechanisms for USMLE Step 1.">
+<meta name="description" content="Generate random diseases by system and explore clinical clues and mechanisms for USMLE Step 1.">
 <link rel="icon" href="../favicon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -12,36 +12,42 @@
 :root{color-scheme:dark;--mint:#36f9a7;--line:#35353f;--muted:#aaaab8}
 body{margin:0;color:#f4f4f6;background:radial-gradient(ellipse at 80% 0%,#25153988,transparent 55%),radial-gradient(#26262d 1px,transparent 1px) 0 0/22px 22px,#0b0b0f;font:17px/1.5 'Space Grotesk',system-ui,sans-serif;min-height:100vh}
 main{max-width:820px;margin:auto;padding:32px 24px 48px}
-nav,.bar,.actions,.meta,.modes{display:flex;align-items:center;justify-content:space-between;gap:10px}
-nav,.meta,h3,footer,.modes,select{font:13px/1.5 'Space Mono',monospace;color:var(--muted)}
+nav,.bar,.actions,.meta{display:flex;align-items:center;justify-content:space-between;gap:10px}
+nav,.meta,summary,select{font:13px/1.5 'Space Mono',monospace;color:var(--muted)}
 a{color:inherit;text-underline-offset:4px}a:hover{color:var(--mint)}
 nav a{text-decoration:none}nav span{color:var(--mint)}
 h1{font-size:clamp(38px,6.9vw,60px);letter-spacing:-.06em;line-height:1.04;margin:42px 0 30px}
 h1 span{color:var(--mint)}
-button,select,.modes{border-radius:12px;border:1px solid var(--line);background:#16161e;color:#eee}
+button,select{border-radius:12px;border:1px solid var(--line);background:#16161e;color:#eee}
 button,select{cursor:pointer;min-height:46px;padding:10px 16px}
 button{font:600 16px 'Space Grotesk',system-ui,sans-serif}
 button:hover,select:hover{border-color:var(--mint)}
 :focus-visible{outline:3px solid #ffe923;outline-offset:3px}
-.modes{padding:4px;gap:0}
-.modes button{border:0;background:transparent;color:var(--muted);min-height:36px;font-size:14px;padding:6px 16px;border-radius:8px}
-.modes [aria-pressed=true]{background:#393945;color:white}
 article{margin:16px 0;border:1px solid #3e3e49;border-radius:20px;background:linear-gradient(145deg,#1c1c25,#121218);padding:clamp(20px,4vw,34px);box-shadow:0 12px 40px #0003}
-.meta span:first-child,h3{color:var(--mint);text-transform:uppercase;letter-spacing:.08em}
+.meta span:first-child,summary{color:var(--mint);text-transform:uppercase;letter-spacing:.08em}
 progress{display:block;width:100%;appearance:none;height:3px;border:none;background:var(--line);margin:14px 0 26px}
 progress::-webkit-progress-bar{background:var(--line)}
 progress::-webkit-progress-value{background:var(--mint)}
 progress::-moz-progress-bar{background:var(--mint)}
 h2{font-size:clamp(27px,5vw,41px);letter-spacing:-.04em;line-height:1.13;margin:0;overflow-wrap:anywhere}
-h3{font-size:12px;margin:24px 0 5px;color:#ffa6d9}
+summary{font-size:12px;color:#ffa6d9}
 p{margin:0;color:#dedee7}
 article a{display:inline-block;margin-top:22px;font-size:14px;color:var(--muted)}
 .actions button:last-child{background:var(--mint);color:#081910;border:0;display:flex;align-items:center;justify-content:center;gap:10px}
 .actions button:last-child:hover{background:#83ffca}
 button:disabled{opacity:.45;cursor:default}
-#reveal{margin-top:24px;color:var(--mint);border-color:var(--mint)}
-footer{margin-top:30px;font-size:12px}
-@media(max-width:540px){main{padding:22px 16px}h1{margin:32px 0 22px}.bar{align-items:stretch;flex-direction:column}.modes button{flex:1}.actions button{font-size:14px;padding:10px 12px}.meta{font-size:11px}body{font-size:16px}}
+details{border-top:1px solid var(--line)}
+h2+details{margin-top:24px}
+summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;list-style:none;padding:16px 0;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:22px/1 monospace}
+details[open] summary::after{content:"−"}
+summary:hover{color:var(--mint)}
+details p{padding-bottom:20px}
+select{width:100%}
+.meta span:last-child{white-space:nowrap}
+.meta span:first-child{overflow-wrap:anywhere}
+@media(max-width:540px){main{padding:22px 16px}h1{margin:32px 0 22px}.bar{align-items:stretch;flex-direction:column}.actions button{font-size:14px;padding:10px 12px}.meta{font-size:11px}body{font-size:16px}}
 </style>
 </head>
 <body>
@@ -50,30 +56,27 @@ footer{margin-top:30px;font-size:12px}
 <h1>Random disease<br>generator<span>.</span></h1>
 <div class="bar">
 <select id="system" aria-label="Filter by system"><option value="">All systems</option></select>
-<div class="modes" role="group" aria-label="Study mode">
-<button id="review" aria-pressed="true">Review</button>
-<button id="quiz" aria-pressed="false">Quiz</button>
-</div>
+
 </div>
 <article aria-live="polite" aria-atomic="true">
 <div class="meta"><span id="category"></span><span id="count"></span></div>
 <progress aria-label="Deck progress"></progress>
 <h2 id="title"></h2>
-<h3>Clinical clue</h3>
+<details id="clinical">
+<summary>Clinical clue</summary>
 <p id="clue"></p>
-<button id="reveal" hidden>Reveal diagnosis</button>
-<div id="answer">
-<h3>Mechanism</h3>
+</details>
+<details id="explanation">
+<summary>Mechanism</summary>
 <p id="mechanism"></p>
+</details>
 <a id="source" target="_blank" rel="noopener">Read on MedlinePlus ↗</a>
-</div>
 </article>
 <div class="actions">
 <button id="back">← Previous</button>
 <button id="next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h3c5 0 7 12 12 12h3m-3-3 3 3-3 3M3 18h3q2 0 4-3M14 9q2-3 4-3h3m-3-3 3 3-3 3"/></svg><span>Next disease</span></button>
 </div>
-<footer>50 diseases · 10 categories · No repeats within a round.<br>
-Independent study aid based on the <a href="https://www.usmle.org/step-exams/step-1/step-1-exam-content">Step 1 outline</a>. For education only. Cases are illustrative.</footer>
+
 </main>
 <script>
 'use strict';
@@ -133,7 +136,7 @@ const get = id => document.getElementById(id);
 const filter = get('system');
 const progress = document.querySelector('progress');
 const next = get('next');
-let deck = [], position = 0, quiz = false;
+let deck = [], position = 0;
 for (const system of [...new Set(cards.map(card => card.system))].sort()) {
     filter.add(new Option(system, system));
 }
@@ -152,39 +155,26 @@ function shuffle() {
     render();
 }
 
-function render(revealed = false) {
+function render() {
     const card = deck[position];
-    const hide = quiz && !revealed;
+    get('clinical').open = false;
+    get('explanation').open = false;
     get('category').textContent = card.system;
     get('count').textContent = (position + 1) + ' / ' + deck.length;
     progress.max = deck.length;
     progress.value = position + 1;
-    get('title').textContent = hide ? 'What’s the diagnosis?' : card.name;
+    get('title').textContent = card.name;
     get('clue').textContent = card.clue;
-    get('answer').hidden = hide;
-    get('reveal').hidden = !hide;
     get('mechanism').textContent = card.mechanism;
-    get('source').href = 'https://medlineplus.gov/' + card.path;
+    const source = get('source');
+    source.textContent = card.path ? 'Read on MedlinePlus ↗' : 'Search NCBI Bookshelf ↗';
+    source.href = card.path ? 'https://medlineplus.gov/' + card.path
+        : 'https://www.ncbi.nlm.nih.gov/books/?term=' + encodeURIComponent(card.name);
     get('back').disabled = position === 0;
     next.querySelector('span').textContent = position === deck.length - 1 ? 'New round' : 'Next disease';
 }
 
-function setMode(isQuiz) {
-    if (quiz === isQuiz) return;
-    quiz = isQuiz;
-    get('quiz').setAttribute('aria-pressed', String(quiz));
-    get('review').setAttribute('aria-pressed', String(!quiz));
-    // Start a fresh quiz so the first answer hasn't just been shown.
-    if (quiz) shuffle();
-    else render();
-}
 filter.onchange = shuffle;
-get('review').onclick = () => setMode(false);
-get('quiz').onclick = () => setMode(true);
-get('reveal').onclick = () => {
-    render(true);
-    next.focus({preventScroll:true});
-};
 get('back').onclick = () => { position--; render(); };
 next.onclick = () => {
     if (position === deck.length - 1) shuffle();
