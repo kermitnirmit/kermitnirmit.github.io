@@ -37,11 +37,20 @@ html, body {
 }
 
 body {
+    min-height: 100vh;
+}
+
+/* Keep the gradient behind the dots even while mobile browser controls resize. */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
     background:
         radial-gradient(1200px 700px at 78% -10%, rgba(158,54,249,0.10), transparent 60%),
         radial-gradient(1000px 600px at -10% 110%, rgba(54,249,167,0.09), transparent 55%),
         var(--bg);
-    min-height: 100vh;
 }
 
 ::selection {
