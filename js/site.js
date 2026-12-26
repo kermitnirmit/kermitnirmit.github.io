@@ -91,7 +91,13 @@
             var half = pop.offsetWidth / 2;
             cx = Math.max(half + margin, Math.min(window.innerWidth - half - margin, cx));
             pop.style.left = cx + 'px';
-            pop.style.top = r.top + 'px';
+            pop.style.setProperty('--arrow-x', (half + r.left + r.width / 2 - cx) + 'px');
+
+            var above = r.top - margin;
+            var below = window.innerHeight - r.bottom - margin;
+            var flip = above < pop.offsetHeight + 10 && below > above;
+            pop.classList.toggle('below', flip);
+            pop.style.top = (flip ? r.bottom : r.top) + 'px';
         }
 
         function show(badge) { place(badge); }
