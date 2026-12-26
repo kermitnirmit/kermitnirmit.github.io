@@ -334,10 +334,10 @@ body::before {
     font-family: 'Space Mono', monospace;
     font-size: .78rem;
     letter-spacing: .06em;
-    color: var(--faint);
+    color: var(--muted);
+    text-shadow: 0 0 3px var(--bg);
 }
 
-.footer-hint { color: var(--muted); }
 
 /* ---------- reduced motion ---------- */
 
