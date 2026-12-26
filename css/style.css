@@ -234,7 +234,9 @@ body::before {
     transform: translate(-50%, calc(-100% - 4px)) scale(.94);
     transform-origin: bottom center;
     transition: opacity .16s ease, transform .16s cubic-bezier(.34,1.56,.64,1);
-    white-space: nowrap;
+    max-width: calc(100vw - 24px);
+    width: max-content;
+    overflow-wrap: anywhere;
 }
 
 .copop.show {
@@ -242,10 +244,22 @@ body::before {
     transform: translate(-50%, calc(-100% - 10px)) scale(1);
 }
 
+.copop.below {
+    transform-origin: top center;
+    transform: translate(-50%, 4px) scale(.94);
+}
+
+.copop.below.show { transform: translate(-50%, 10px); }
+.copop.below::after {
+    top: -6px;
+    bottom: auto;
+    transform: rotate(225deg);
+}
+
 .copop::after {
     content: "";
     position: absolute;
-    left: 50%;
+    left: var(--arrow-x, 50%);
     bottom: -6px;
     width: 11px;
     height: 11px;
