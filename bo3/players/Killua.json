@@ -1,6 +1,6 @@
 {
   "player": "Killua",
-  "generated": "2026-10-25",
+  "generated": "2026-12-27",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2016-01-19","LPPL 2016 Spring","","Royal Never Give Up","LGD Gaming","WW","r","dom",""],
@@ -127,7 +127,9 @@
     ["2020-04-16","LPL 2020 Spring","","LGD Gaming","FunPlus Phoenix","LL","","dom","P"],
     ["2020-04-19","LPL 2020 Spring","","LGD Gaming","JD Gaming","LL","","dom","P"],
     ["2020-04-20","LPL 2020 Spring","","LGD Gaming","Rogue Warriors","LWL","","dom","P"],
-    ["2020-08-05","LPL 2020 Summer","","LGD Gaming","LNG Esports","LL","p","dom","P"]
+    ["2020-08-05","LPL 2020 Summer","","LGD Gaming","LNG Esports","LL","p","dom","P"],
+    ["2026-12-25","Legend Cup Season 4","Swiss Round 1","Zeal Temperature","PE (LGC Team)","LL","r","dom","S"],
+    ["2026-12-26","Legend Cup Season 4","Swiss Round 2","Zeal Temperature","K.O","WW","r","dom","S"]
   ],
   "unknown": [
     ["2016-01-26","LPPL 2016 Spring","","Royal Never Give Up","Snake Esports","2-1","","dom",""],

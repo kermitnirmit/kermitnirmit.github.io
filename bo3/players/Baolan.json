@@ -1,6 +1,6 @@
 {
   "player": "Baolan",
-  "generated": "2026-12-25",
+  "generated": "2026-12-27",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2016-07-24","LPL 2016 Summer","","Invictus Gaming","Snake Esports","WLL","","dom","P"],
@@ -139,6 +139,7 @@
     ["2026-12-24","Legend Cup Season 4","Swiss Round 1","Big Green Mood","OIGaming","LL","r","dom","S"]
   ],
   "unknown": [
-    ["2018-01-07","Demacia Championship 2017 Season","Losers Round 4","Invictus Gaming","Snake Esports","1-2","","dom","P"]
+    ["2018-01-07","Demacia Championship 2017 Season","Losers Round 4","Invictus Gaming","Snake Esports","1-2","","dom","P"],
+    ["2026-12-26","Legend Cup Season 4","Swiss Round 2","Big Green Mood","Three Six Nine","1-2","","dom","S"]
   ]
 }

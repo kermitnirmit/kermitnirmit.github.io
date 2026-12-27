@@ -1,6 +1,6 @@
 {
   "player": "Wink",
-  "generated": "2026-12-25",
+  "generated": "2026-12-27",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2019-01-20","LPL 2019 Spring","","Royal Never Give Up","Suning","LL","","dom","P"],
@@ -164,5 +164,7 @@
     ["2026-03-27","Uzi Cup","","Omnipotence","Blood (Chinese Team)","WLW","r","dom","S"],
     ["2026-12-24","Legend Cup Season 4","Swiss Round 1","Big Green Mood","OIGaming","LL","r","dom","S"]
   ],
-  "unknown": []
+  "unknown": [
+    ["2026-12-26","Legend Cup Season 4","Swiss Round 2","Big Green Mood","Three Six Nine","1-2","","dom","S"]
+  ]
 }
