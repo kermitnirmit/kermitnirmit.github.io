@@ -67,7 +67,7 @@ export function ScoreRing({ score, color, size = 26, stroke = 4 }: { score: numb
   );
 }
 
-export function Modal({ onClose, children, title }: { onClose: () => void; children: ReactNode; title?: string }) {
+export function Modal({ onClose, children, title, customHeader }: { onClose: () => void; children: ReactNode; title?: string; customHeader?: boolean }) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
     window.addEventListener('keydown', onKey);
@@ -81,7 +81,7 @@ export function Modal({ onClose, children, title }: { onClose: () => void; child
   return (
     <div className="overlay" onClick={onClose}>
       <div className="sheet" role="dialog" aria-label={title} onClick={(e) => e.stopPropagation()}>
-        {title && <h3 className="sheet-title">{title}</h3>}
+        {title && !customHeader && <h3 className="sheet-title">{title}</h3>}
         {children}
       </div>
     </div>

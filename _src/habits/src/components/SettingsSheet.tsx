@@ -7,7 +7,7 @@ import { actions } from '../store';
 import type { AppState, SortMode, Theme } from '../types';
 import { BackupSection } from './BackupSection';
 import { EditGroup } from './EditGroup';
-import { Modal, Seg } from './ui';
+import { IconButton, Modal, Seg } from './ui';
 
 function Row({ label, children }: { label: string; children: ReactNode }) {
   return (
@@ -130,7 +130,11 @@ export function SettingsSheet({
   };
 
   return (
-    <Modal onClose={onClose} title="Settings">
+    <Modal onClose={onClose} title="Settings" customHeader>
+      <header className="settings-head">
+        <h3 className="sheet-title">Settings</h3>
+        <IconButton name="close" label="Close settings" className="square" onClick={onClose} />
+      </header>
       <Row label="Sort by">
         <select value={s.sort === 'status' ? 'manual' : s.sort} onChange={(e) => set({ sort: e.target.value as SortMode })}>
           <option value="manual">Manual</option>
@@ -192,6 +196,9 @@ export function SettingsSheet({
       </button>
       <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={onImport} />
       <p className="muted small">Your data lives on this device. Turn on Backup above, or export a file every so often.</p>
+      <footer className="settings-foot">
+        <button className="btn primary" type="button" onClick={onClose}>Done</button>
+      </footer>
     </Modal>
   );
 }
