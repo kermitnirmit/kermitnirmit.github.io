@@ -70,38 +70,115 @@ const SCORE_BUCKETS: [Bucket, string][] = [
   ['year', 'Y'],
 ];
 
+interface ScorePlotProps {
+  points: BucketPoint[];
+  bucket: Bucket;
+  today: Day;
+  color: string;
+  lines?: { color: string; values: (number | undefined)[] }[];
+}
+
+/** A score point represents the last observed day in its period, not the axis label. */
+function ScorePlot({ points, bucket, today, color, lines }: ScorePlotProps) {
+  const [picked, setPicked] = useState<Day | null>(null);
+  const selected = points.findIndex(p => p.start === picked);
+  const point = points[selected];
+  const width = Math.max(points.length * COL, 1);
+  const height = TOP + PLOT_H + BOTTOM;
+  const x = (i: number) => i * COL + COL / 2;
+  const y = (v: number) => TOP + (1 - v) * PLOT_H;
+  const grid = [0, 0.25, 0.5, 0.75, 1];
+  const dateOf = (p: BucketPoint) => fmtDay(Math.min(today, nextBucket(p.start, bucket) - 1), {
+    weekday: 'short', month: 'short', day: 'numeric', year: 'numeric',
+  });
+  const pathOf = (values: (number | undefined)[]) => {
+    let path = '';
+    let pen = false;
+    values.forEach((value, i) => {
+      if (value === undefined) return void (pen = false);
+      path += `${pen ? 'L' : 'M'}${x(i)},${y(value)}`;
+      pen = true;
+    });
+    return path;
+  };
+  if (!points.length) return null;
+  const current = point ?? points[points.length - 1];
+
+  return (
+    <>
+      <div className="score-inspect">
+        {point ? (
+          <><span>{dateOf(point)}</span><strong style={{ color }}>{pct(point.value)}</strong></>
+        ) : (
+          <span>Tap the graph for a score</span>
+        )}
+      </div>
+      <div className="chart-row">
+        <ScrollEnd resetKey={bucket}>
+          <svg
+            width={width}
+            height={height}
+            className="chart score-plot"
+            role="slider"
+            tabIndex={0}
+            aria-label={lines ? 'Group score history' : 'Habit score history'}
+            aria-valuemin={1}
+            aria-valuemax={points.length}
+            aria-valuenow={selected < 0 ? points.length : selected + 1}
+            aria-valuetext={current && `${dateOf(current)}, ${pct(current.value)}`}
+            onClick={e => {
+              // Measure against the whole SVG, including the part scrolled out of view.
+              const bounds = e.currentTarget.getBoundingClientRect();
+              const index = Math.floor((e.clientX - bounds.left) / bounds.width * points.length);
+              setPicked(index === selected ? null : points[index]?.start ?? null);
+            }}
+            onKeyDown={e => {
+              if (e.key === 'Escape') return setPicked(null);
+              const i = selected < 0 ? points.length - 1 : selected;
+              const keys: Record<string, number> = {
+                ArrowLeft: i - 1, ArrowDown: i - 1, ArrowRight: i + 1, ArrowUp: i + 1,
+                Home: 0, End: points.length - 1,
+              };
+              if (!(e.key in keys) || !points.length) return;
+              e.preventDefault();
+              const next = Math.max(0, Math.min(points.length - 1, keys[e.key]));
+              setPicked(points[next].start);
+              const scroller = e.currentTarget.parentElement!;
+              if (next * COL < scroller.scrollLeft) scroller.scrollLeft = next * COL;
+              else if ((next + 1) * COL > scroller.scrollLeft + scroller.clientWidth) {
+                scroller.scrollLeft = (next + 1) * COL - scroller.clientWidth;
+              }
+            }}
+          >
+            {grid.map(g => <line key={g} x1={0} x2={width} y1={y(g)} y2={y(g)} className="grid" />)}
+            {lines?.map((line, i) => (
+              <path key={i} d={pathOf(line.values)} fill="none" stroke={line.color} strokeOpacity={0.45} strokeWidth={1.5} strokeLinejoin="round" />
+            ))}
+            <path d={pathOf(points.map(p => p.value))} fill="none" stroke={color} strokeWidth={lines ? 2.5 : 2} strokeLinejoin="round" />
+            {points.map((p, i) => <circle key={p.start} cx={x(i)} cy={y(p.value)} r={2.75} fill={color} />)}
+            {point && (
+              <g className="score-marker">
+                <line x1={x(selected)} x2={x(selected)} y1={TOP} y2={TOP + PLOT_H} stroke={color} opacity=".6" strokeDasharray="3 3" />
+                <circle cx={x(selected)} cy={y(point.value)} r={6} fill="var(--card)" stroke={color} strokeWidth={3} />
+              </g>
+            )}
+            <XLabels points={points} bucket={bucket} />
+          </svg>
+        </ScrollEnd>
+        <svg width={36} height={height} className="chart axis" aria-hidden="true">
+          {grid.map(g => <text key={g} x={32} y={y(g) + 4} textAnchor="end" className="axis-text">{pct(g)}</text>)}
+        </svg>
+      </div>
+    </>
+  );
+}
+
 export function ScoreChart({ stats, color, firstWeekday }: { stats: Stats; color: string; firstWeekday: number }) {
   const [bucket, setBucket] = useState<Bucket>('week');
   const pts = useMemo(() => scoreBuckets(stats, bucket, firstWeekday), [stats, bucket, firstWeekday]);
-  const width = Math.max(pts.length * COL, 1);
-  const H = TOP + PLOT_H + BOTTOM;
-  const y = (v: number) => TOP + (1 - v) * PLOT_H;
-  const path = pts.map((p, i) => `${i ? 'L' : 'M'}${i * COL + COL / 2},${y(p.value)}`).join('');
-  const grid = [0, 0.25, 0.5, 0.75, 1];
-
   return (
     <Card title="Score" right={<Seg value={bucket} options={SCORE_BUCKETS} onChange={setBucket} />}>
-      <div className="chart-row">
-        <ScrollEnd resetKey={bucket}>
-          <svg width={width} height={H} className="chart">
-            {grid.map((g) => (
-              <line key={g} x1={0} x2={width} y1={y(g)} y2={y(g)} className="grid" />
-            ))}
-            <path d={path} fill="none" stroke={color} strokeWidth={2} strokeLinejoin="round" />
-            {pts.map((p, i) => (
-              <circle key={p.start} cx={i * COL + COL / 2} cy={y(p.value)} r={2.75} fill={color} />
-            ))}
-            <XLabels points={pts} bucket={bucket} />
-          </svg>
-        </ScrollEnd>
-        <svg width={36} height={H} className="chart axis">
-          {grid.map((g) => (
-            <text key={g} x={32} y={y(g) + 4} textAnchor="end" className="axis-text">
-              {pct(g)}
-            </text>
-          ))}
-        </svg>
-      </div>
+      <ScorePlot key={bucket} points={pts} bucket={bucket} today={stats.today} color={color} />
     </Card>
   );
 }
@@ -344,48 +421,10 @@ export function GroupScoreChart({ members, colors, firstWeekday, today }: { memb
       }),
     [members, bucket, firstWeekday, pts],
   );
-  const width = Math.max(pts.length * COL, 1);
-  const H = TOP + PLOT_H + BOTTOM;
-  const y = (v: number) => TOP + (1 - v) * PLOT_H;
-  const x = (i: number) => i * COL + COL / 2;
-  const grid = [0, 0.25, 0.5, 0.75, 1];
-  const pathOf = (vals: (number | undefined)[]) => {
-    let d = '';
-    let pen = false;
-    vals.forEach((v, i) => {
-      if (v === undefined) return void (pen = false);
-      d += `${pen ? 'L' : 'M'}${x(i)},${y(v)}`;
-      pen = true;
-    });
-    return d;
-  };
-
   return (
     <Card title="Score" right={<Seg value={bucket} options={SCORE_BUCKETS} onChange={setBucket} />}>
-      <div className="chart-row">
-        <ScrollEnd resetKey={bucket}>
-          <svg width={width} height={H} className="chart">
-            {grid.map((g) => (
-              <line key={g} x1={0} x2={width} y1={y(g)} y2={y(g)} className="grid" />
-            ))}
-            {lines.map((vals, i) => (
-              <path key={members[i].habit.id} d={pathOf(vals)} fill="none" stroke={colors[i]} strokeOpacity={0.45} strokeWidth={1.5} strokeLinejoin="round" />
-            ))}
-            <path d={pathOf(pts.map((p) => p.value))} fill="none" stroke="var(--text)" strokeWidth={2.5} strokeLinejoin="round" />
-            {pts.map((p, i) => (
-              <circle key={p.start} cx={x(i)} cy={y(p.value)} r={2.75} fill="var(--text)" />
-            ))}
-            <XLabels points={pts} bucket={bucket} />
-          </svg>
-        </ScrollEnd>
-        <svg width={36} height={H} className="chart axis">
-          {grid.map((g) => (
-            <text key={g} x={32} y={y(g) + 4} textAnchor="end" className="axis-text">
-              {pct(g)}
-            </text>
-          ))}
-        </svg>
-      </div>
+      <ScorePlot key={bucket} points={pts} bucket={bucket} today={today} color="var(--text)"
+        lines={lines.map((values, i) => ({ values, color: colors[i] }))} />
       <div className="legend">
         <span>
           <i style={{ background: 'var(--text)', height: 2.5 }} />

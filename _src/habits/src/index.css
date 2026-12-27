@@ -1531,3 +1531,18 @@ textarea {
   background: var(--bg);
   isolation: isolate;
 }
+
+.score-inspect {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 22px;
+  gap: 8px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+.score-inspect strong { font: 600 15px var(--mono); }
+.score-plot { cursor: crosshair; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.score-plot:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.score-plot:focus:not(:focus-visible) { outline: none; }
