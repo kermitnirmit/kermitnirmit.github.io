@@ -1427,3 +1427,46 @@ textarea {
 .chip-input {
   padding: 0 14px;
 }
+
+/* Today and the individual habit share a quiet, edge-to-edge color wash. */
+.list-head, .habit-detail .hero { position: relative; isolation: isolate; }
+.list-head { background: radial-gradient(ellipse 85% 110% at 95% 0%, #2dd4bf1c, transparent); }
+.list-head h1 { font-size: 40px; }
+.date-line { font-size: 12px; }
+.habit-detail {
+  background: radial-gradient(ellipse 90% 270px at 94% 0%, color-mix(in srgb, var(--habit) 15%, transparent), transparent), var(--bg);
+}
+.habit-detail .detail-head {
+  background: linear-gradient(var(--bg), color-mix(in srgb, var(--bg) 45%, transparent));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.habit-waves {
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  right: -12px;
+  top: -48px;
+  width: 90%;
+  height: 225px;
+  mask-image: linear-gradient(90deg, transparent 12%, black 95%);
+  fill: none;
+  stroke: var(--habit, #2dd4bf);
+  stroke-width: .8;
+}
+.list-head .habit-waves { right: 0; top: -20px; height: 160px; opacity: .66; }
+.habit-detail .hero-name { font-size: 25px; line-height: 1.15; letter-spacing: -.03em; overflow-wrap: anywhere; }
+.habit-detail .hero-name span { font-size: 14px; letter-spacing: 0; }
+.habit-detail .hero-score { font-size: 72px; margin-top: 9px; }
+.habit-detail .hero-score span { font-size: 32px; }
+.habit-detail .card h2 { font-size: 16px; }
+.habit-detail .card { margin-bottom: 12px; }
+.day-btn { touch-action: manipulation; }
+.skip-dash { width: 19px; height: 3px; border-radius: 3px; background: currentColor; }
+@media (prefers-reduced-motion: no-preference) {
+  .day-btn { transition: background-color .16s, border-color .16s, transform .12s; }
+  .day-btn svg, .skip-dash { animation: mark-day .2s cubic-bezier(.2,.8,.36,1.3); }
+  @keyframes mark-day { from { opacity: .2; transform: scale(.55); } }
+}
+.habit-detail { position: relative; z-index: 1; }
+.habit-detail .hero-name { transform-origin: top left; }

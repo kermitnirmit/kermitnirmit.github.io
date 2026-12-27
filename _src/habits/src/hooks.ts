@@ -1,3 +1,4 @@
+import { navigateHabit } from './habitMotion';
 import { useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react';
 import { today } from './date';
 
@@ -37,12 +38,21 @@ export const hasNavigatedInApp = () => navigatedInApp;
 export function useHash() {
   const [hash, setHash] = useState(location.hash);
   useEffect(() => {
+    // Let the transition restore the list position before the browser paints.
+    const restore = history.scrollRestoration;
+    history.scrollRestoration = 'manual';
+    let previous = location.hash;
     const f = () => {
       navigatedInApp = true;
-      setHash(location.hash);
+      const next = location.hash;
+      navigateHabit(previous, next, () => setHash(next));
+      previous = next;
     };
     window.addEventListener('hashchange', f);
-    return () => window.removeEventListener('hashchange', f);
+    return () => {
+      window.removeEventListener('hashchange', f);
+      history.scrollRestoration = restore;
+    };
   }, []);
   return hash;
 }

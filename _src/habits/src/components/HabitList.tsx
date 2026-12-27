@@ -1,3 +1,4 @@
+import { Waves } from './Waves';
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import { dayFill, tint } from '../cells';
 import { inkOn, useColorOf } from '../colors';
@@ -55,7 +56,7 @@ function useCollapseOverrides(dayKey: string) {
   return [map, (key: string, collapsed: boolean) => setMap((m) => ({ ...m, [key]: collapsed }))] as const;
 }
 
-export function HabitList({ state, stats, today }: Props) {
+export function HabitList({ state, stats: liveStats, today }: Props) {
   const { habits, settings } = state;
   const colorOf = useColorOf();
   const [creating, setCreating] = useState(false);
@@ -72,22 +73,22 @@ export function HabitList({ state, stats, today }: Props) {
   const nSquares = Math.max(7, Math.min(42, Math.floor((width - 24 - 26 - 12 - (reorder ? 96 : 52) + SQUARE_GAP) / (SQUARE + SQUARE_GAP))));
   const [overrides, setOverride] = useCollapseOverrides(dayToKey(sel));
 
-  const st = (h: Habit) => stats.get(h.id)!;
-
-  // A card you just tapped keeps its place until taps stop for a moment, so it doesn't jump
-  // from To do to Done under your finger (and a quick second tap can't hit another habit).
-  const [held, setHeld] = useState<ReadonlyMap<string, boolean>>(new Map());
-  const holdTimer = useRef<number | undefined>(undefined);
-  const hold = (h: Habit) => {
-    if (!held.has(h.id)) setHeld(new Map(held).set(h.id, isDone(st(h), sel)));
-    window.clearTimeout(holdTimer.current);
-    holdTimer.current = window.setTimeout(() => setHeld(new Map()), 1200);
+  // Persist taps immediately. Only the day buttons read through to the new
+  // values until the burst ends, so sorting, rings and auto-folding agree.
+  const [held, setHeld] = useState<{ day: Day; stats: Map<string, Stats> } | null>(null);
+  const timer = useRef<number | undefined>(undefined);
+  const stats = held?.day === sel ? held.stats : liveStats;
+  const st = (h: Habit) => stats.get(h.id) ?? liveStats.get(h.id)!;
+  const hold = () => {
+    setHeld({ day: sel, stats });
+    window.clearTimeout(timer.current);
+    timer.current = window.setTimeout(() => setHeld(null), 400);
   };
-  useEffect(() => () => window.clearTimeout(holdTimer.current), []);
-  const doneIn = (h: Habit) => held.get(h.id) ?? isDone(st(h), sel);
+  useEffect(() => () => window.clearTimeout(timer.current), []);
+  const doneIn = (h: Habit) => isDone(st(h), sel);
   const pick = (d: Day) => {
-    window.clearTimeout(holdTimer.current);
-    setHeld(new Map());
+    window.clearTimeout(timer.current);
+    setHeld(null);
     setBack(today - d);
   };
 
@@ -106,11 +107,11 @@ export function HabitList({ state, stats, today }: Props) {
         list.sort((a, b) => a.color - b.color);
         break;
       case 'score':
-        list.sort((a, b) => scoreAt(stats.get(b.id)!, today) - scoreAt(stats.get(a.id)!, today));
+        list.sort((a, b) => scoreAt(stats.get(b.id) ?? liveStats.get(b.id)!, today) - scoreAt(stats.get(a.id) ?? liveStats.get(a.id)!, today));
         break;
     }
     return list;
-  }, [manualOrder, settings.sort, stats, today]);
+  }, [manualOrder, settings.sort, stats, liveStats, today]);
 
   const active = habits.filter((h) => !h.archived);
   const doneOn = (d: Day) => {
@@ -154,7 +155,7 @@ export function HabitList({ state, stats, today }: Props) {
   }
 
   const tap = (h: Habit, day: Day) => {
-    hold(h);
+    if (h.tapCount || h.type !== 'number') hold();
     if (h.tapCount) actions.bump(h.id, day, h.target);
     else if (h.type === 'number') setPrompt({ habit: h, day });
     else actions.cycle(h.id, day);
@@ -173,6 +174,7 @@ export function HabitList({ state, stats, today }: Props) {
       <HabitCard
         key={h.id}
         stats={st(h)}
+        live={liveStats.get(h.id)!}
         sel={sel}
         today={today}
         nSquares={nSquares}
@@ -194,6 +196,7 @@ export function HabitList({ state, stats, today }: Props) {
     <div className="screen list-screen">
       <div className="safe-top" />
       <header className="list-head">
+        <Waves />
         <div className="title-row">
           <div className="title-block">
             <h1>{reorder ? 'Reorder' : title}</h1>
@@ -312,12 +315,12 @@ export function HabitList({ state, stats, today }: Props) {
       )}
 
       {creating && <EditHabit onClose={() => setCreating(false)} />}
-      {menu && <SettingsSheet state={state} stats={stats} today={today} onClose={() => setMenu(false)} onReorder={() => setReorder(true)} />}
+      {menu && <SettingsSheet state={state} stats={liveStats} today={today} onClose={() => setMenu(false)} onReorder={() => setReorder(true)} />}
       {prompt && (
         <NumberPrompt
           habit={prompt.habit}
           day={prompt.day}
-          current={valueAt(stats.get(prompt.habit.id)!, prompt.day)}
+          current={valueAt(liveStats.get(prompt.habit.id)!, prompt.day)}
           onClose={() => setPrompt(null)}
         />
       )}
@@ -395,6 +398,7 @@ function DateChip({ day, frac, selected, label, onClick }: { day: Day; frac: num
 }
 
 interface CardProps {
+  live: Stats;
   stats: Stats;
   sel: Day;
   today: Day;
@@ -405,7 +409,7 @@ interface CardProps {
   reorder?: { up?: () => void; down?: () => void };
 }
 
-function HabitCard({ stats, sel, today, nSquares, color, onTap, onLong, reorder }: CardProps) {
+function HabitCard({ live, stats, sel, today, nSquares, color, onTap, onLong, reorder }: CardProps) {
   const h = stats.habit;
   const streak = currentStreak(stats);
   let sub = freqLabel(h);
@@ -445,7 +449,7 @@ function HabitCard({ stats, sel, today, nSquares, color, onTap, onLong, reorder 
           </button>
         </div>
       ) : (
-        <DayButton stats={stats} day={sel} color={color} onTap={onTap} onLong={onLong} />
+        <DayButton stats={live} day={sel} color={color} onTap={onTap} onLong={onLong} />
       )}
     </div>
   );
@@ -498,7 +502,7 @@ function DayButton({ stats, day, color, onTap, onLong }: { stats: Stats; day: Da
       aria-label={`${h.name}, ${when}: ${state}. Tap to change`}
     >
       {(c === C_YES || c === C_AUTO) && <Icon name="check" />}
-      {c === C_SKIP && <Icon name="skip" size={20} />}
+      {c === C_SKIP && <span aria-hidden="true" className="skip-dash" />}
     </button>
   );
 }

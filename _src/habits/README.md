@@ -5,7 +5,7 @@ A personal habit tracker modeled on the behavior of [Loop Habit Tracker](https:/
 - Yes/no habits with flexible frequency (every day, every week, N times per week or month, N times in M days)
 - Measurable habits (at least / at most a target per day, week or month)
 - Loop-style habit score (exponential moving average), plus streaks, history, calendar and weekday frequency charts
-- Tap to cycle a day: ✓ done → » skipped → ✗ empty. Skipped days don't hurt your score or break your streak.
+- Tap to cycle a day: ✓ done → — skipped → empty. Each tap saves immediately. Progress, ordering, and group folding wait 400 ms after the last tap. Skipped days don't hurt your score or break your streak.
 - Days covered by a frequency target (e.g. 3×/week already met) show a faded ✓
 - Archive, sort, reorder, light and dark themes
 - Works offline. All data lives on the device (localStorage). JSON backup/restore and CSV export are in Settings.

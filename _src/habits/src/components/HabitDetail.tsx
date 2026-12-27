@@ -1,3 +1,4 @@
+import { Waves } from './Waves';
 import { useEffect, useState, type CSSProperties } from 'react';
 import { inkOn, useColorOf } from '../colors';
 import { fmtTime, fmtWeekdays as fmtDays, type Day } from '../date';
@@ -62,7 +63,7 @@ export function HabitDetail({ id, state, stats, onBack }: Props) {
   const sum = summary(s);
 
   return (
-    <div className="screen detail" style={{ '--habit': color, '--on-habit': inkOn(color) } as CSSProperties}>
+    <div className="screen detail habit-detail" style={{ '--habit': color, '--on-habit': inkOn(color) } as CSSProperties}>
       <div className="safe-top" />
       <header className="detail-head">
         <IconButton name="back" label="Back" className="square" onClick={onBack} />
@@ -73,6 +74,7 @@ export function HabitDetail({ id, state, stats, onBack }: Props) {
 
       <main className="detail-body">
         <section className="hero">
+          <Waves />
           <h1 className="hero-name">
             {habit.name} <span>· {freqLabel(habit)}</span>
           </h1>
