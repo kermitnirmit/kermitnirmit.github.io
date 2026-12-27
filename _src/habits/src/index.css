@@ -1519,3 +1519,15 @@ textarea {
   padding-bottom: calc(12px + env(safe-area-inset-bottom));
 }
 .settings-foot .btn { min-height: 46px; width: 100%; }
+
+/* The prior list sits underneath the real detail screen while dragging. */
+.swipe-preview {
+  position: fixed;
+  inset: 0;
+  max-width: 720px;
+  margin-inline: auto;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--bg);
+  isolation: isolate;
+}

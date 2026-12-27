@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { GroupDetail } from './components/GroupDetail';
 import { HabitDetail } from './components/HabitDetail';
 import { HabitList } from './components/HabitList';
@@ -8,6 +8,7 @@ import { hasNavigatedInApp, useDark, useHash, useToday } from './hooks';
 import { computeStats, type Stats } from './model';
 import { autoBackup } from './backup';
 import { syncPush } from './push';
+import { enableHabitSwipe } from './habitMotion';
 import { useAppState } from './store';
 
 export default function App() {
@@ -43,6 +44,9 @@ export default function App() {
     else location.replace('#/');
   }, []);
 
+  const [preview, setPreview] = useState(false);
+  useEffect(() => enableHabitSwipe(hash, setPreview, goBack), [hash, goBack]);
+
   const habit = hash.match(/^#\/habit\/([^/]+)$/);
   const group = hash.match(/^#\/group\/([^/]+)(\/run)?$/);
   let screen;
@@ -52,7 +56,14 @@ export default function App() {
   else screen = <HabitList state={state} stats={stats} today={today} />;
   return (
     <DarkContext.Provider value={dark}>
-      <div className="app">{screen}</div>
+      <div className="app">
+        {screen}
+        {habit && preview && (
+          <div className="swipe-preview" inert aria-hidden="true">
+            <HabitList state={state} stats={stats} today={today} />
+          </div>
+        )}
+      </div>
     </DarkContext.Provider>
   );
 }
