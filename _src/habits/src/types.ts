@@ -54,6 +54,7 @@ export const ENTRY_SKIP = 3;
 
 export interface Settings {
   theme: Theme;
+  dayStart: number; // Local hour when a new habit day begins
   firstWeekday: number; // 0 = Sunday, 1 = Monday
   sort: SortMode;
   showArchived: boolean;

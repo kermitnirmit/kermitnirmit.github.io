@@ -1,12 +1,12 @@
 import { useSyncExternalStore } from 'react';
-import { dayToKey, isDayKey, today, type Day } from './date';
+import { DAY_START_OPTIONS, DEFAULT_DAY_START, dayToKey, isDayKey, today, type Day } from './date';
 import { nextCount } from './model';
 import { ENTRY_SKIP, ENTRY_YES, type AppState, type Entries, type Group, type Habit, type Reminder, type Settings } from './types';
 
 const KEY = 'habits/state/v1';
 
 export function defaultSettings(): Settings {
-  return { theme: 'system', firstWeekday: 0, sort: 'manual', showArchived: false, hideCompleted: false };
+  return { theme: 'system', dayStart: DEFAULT_DAY_START, firstWeekday: 0, sort: 'manual', showArchived: false, hideCompleted: false };
 }
 
 // crypto.randomUUID only exists in secure contexts; plain-http LAN testing needs a fallback.
@@ -81,6 +81,7 @@ export function sanitizeState(raw: unknown): AppState {
   const d = defaultSettings();
   const settings: Settings = {
     theme: s.theme === 'light' || s.theme === 'dark' ? s.theme : d.theme,
+    dayStart: DAY_START_OPTIONS.find((hour) => hour === s.dayStart) ?? d.dayStart,
     firstWeekday: s.firstWeekday === 1 ? 1 : 0,
     sort: (['manual', 'name', 'color', 'score', 'status'] as const).find((x) => x === s.sort) ?? d.sort,
     showArchived: s.showArchived === true,
@@ -138,7 +139,7 @@ export const actions = {
   addHabit(draft: HabitDraft): string {
     const id = newId();
     const position = state.habits.reduce((m, h) => Math.max(m, h.position + 1), 0);
-    const habit: Habit = { ...draft, id, position, archived: false, createdAt: dayToKey(today()) };
+    const habit: Habit = { ...draft, id, position, archived: false, createdAt: dayToKey(today(state.settings.dayStart)) };
     commit({ ...state, habits: [...state.habits, habit], entries: { ...state.entries, [id]: {} } });
     return id;
   },

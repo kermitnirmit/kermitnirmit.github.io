@@ -2,19 +2,30 @@ import { navigateHabit } from './habitMotion';
 import { useEffect, useLayoutEffect, useRef, useState, type MouseEvent, type RefObject } from 'react';
 import { today } from './date';
 
-/** Current local day; rolls over at midnight and when the app comes back to the foreground. */
-export function useToday() {
-  const [t, setT] = useState(today);
-  useEffect(() => {
-    const tick = () => setT(today());
-    const id = setInterval(tick, 30_000);
-    document.addEventListener('visibilitychange', tick);
-    return () => {
-      clearInterval(id);
-      document.removeEventListener('visibilitychange', tick);
+/** Refresh at the local cutoff and on wake. Recheck periodically for clock or zone changes. */
+export function useToday(startHour: number) {
+  const [day, setDay] = useState(() => today(startHour));
+  useLayoutEffect(() => {
+    let timer: number;
+    const tick = () => {
+      window.clearTimeout(timer);
+      const now = new Date();
+      setDay(today(startHour, now));
+      const next = new Date(now);
+      if (now.getHours() >= startHour) next.setDate(next.getDate() + 1);
+      next.setHours(startHour, 0, 0, 0);
+      timer = window.setTimeout(tick, Math.min(30_000, next.getTime() - now.getTime()));
     };
-  }, []);
-  return t;
+    tick();
+    document.addEventListener('visibilitychange', tick);
+    window.addEventListener('pageshow', tick);
+    return () => {
+      window.clearTimeout(timer);
+      document.removeEventListener('visibilitychange', tick);
+      window.removeEventListener('pageshow', tick);
+    };
+  }, [startHour]);
+  return day;
 }
 
 export function useWidth(ref: RefObject<HTMLElement | null>) {

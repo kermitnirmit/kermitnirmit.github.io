@@ -13,7 +13,7 @@ import { useAppState } from './store';
 
 export default function App() {
   const state = useAppState();
-  const today = useToday();
+  const today = useToday(state.settings.dayStart);
   const hash = useHash();
 
   const theme = state.settings.theme;

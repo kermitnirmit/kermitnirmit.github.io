@@ -63,7 +63,7 @@ export function HabitList({ state, stats: liveStats, today }: Props) {
   const [menu, setMenu] = useState(false);
   const [reorder, setReorder] = useState(false);
   const [prompt, setPrompt] = useState<{ habit: Habit; day: Day } | null>(null);
-  // Days back from today, so the selection follows "today" across midnight.
+  // Days back from today, so the selection follows "today" across the configured day boundary.
   const [back, setBack] = useState(0);
   const sel = today - back;
   const ref = useRef<HTMLElement>(null);

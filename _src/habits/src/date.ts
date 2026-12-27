@@ -31,9 +31,13 @@ export function dayDate(day: Day): Date {
   return new Date(day * MS_PER_DAY);
 }
 
-export function today(): Day {
-  const n = new Date();
-  return ymdToDay(n.getFullYear(), n.getMonth(), n.getDate());
+export const DEFAULT_DAY_START = 3;
+export const DAY_START_OPTIONS = [0, 1, 2, 3, 4, 5, 6];
+
+// Compare local clock fields, not elapsed hours, so DST changes don't move the cutoff.
+// Calendar operations such as backup filenames still use midnight.
+export function today(startHour = 0, now = new Date()): Day {
+  return ymdToDay(now.getFullYear(), now.getMonth(), now.getDate()) - (now.getHours() < startHour ? 1 : 0);
 }
 
 /** 0 = Sunday … 6 = Saturday */

@@ -58,7 +58,9 @@ interface Snapshot {
 }
 
 function payload({ state, stats, today }: Snapshot, sub: PushSubscription) {
-  const date = dayToKey(today);
+  // The worker compares completion with the calendar date the reminder fires.
+  const reminderDate = (time: string) =>
+    dayToKey(today + (Number(time.slice(0, 2)) < state.settings.dayStart ? 1 : 0));
   const doneToday = (id: string) => {
     const s = stats.get(id);
     return !!s && isDone(s, today);
@@ -70,14 +72,14 @@ function payload({ state, stats, today }: Snapshot, sub: PushSubscription) {
   const covered = new Set(routineGroups.map((g) => g.id));
   for (const h of state.habits) {
     if (h.archived || !h.reminder || (h.groupId && covered.has(h.groupId))) continue;
-    if (doneToday(h.id)) done[h.id] = date;
+    if (doneToday(h.id)) done[h.id] = reminderDate(h.reminder.time);
     reminders.push({ id: h.id, name: h.name, body: h.question, time: h.reminder.time, days: h.reminder.days, url: `./#/habit/${encodeURIComponent(h.id)}` });
   }
   for (const g of routineGroups) {
     const members = membersOf(state, g.id);
     if (!members.length) continue;
     const id = `group-${g.id}`;
-    if (members.every((h) => doneToday(h.id))) done[id] = date;
+    if (members.every((h) => doneToday(h.id))) done[id] = reminderDate(g.routine!.time);
     reminders.push({ id, name: `${g.name} routine`, body: members.map((h) => h.name).join(' · '), time: g.routine!.time, days: g.routine!.days, url: `./#/group/${encodeURIComponent(g.id)}/run` });
   }
   return {

@@ -1,5 +1,5 @@
 import { useRef, useState, type ChangeEvent, type FormEvent, type ReactNode } from 'react';
-import type { Day } from '../date';
+import { DAY_START_OPTIONS, fmtTime, type Day } from '../date';
 import { exportCSV, exportJSON, readBackup } from '../io';
 import type { Stats } from '../model';
 import { disablePush, enablePush, pushStatus, sendTestPush } from '../push';
@@ -156,6 +156,16 @@ export function SettingsSheet({
           onChange={(v) => set({ theme: v })}
         />
       </Row>
+      <Row label="Day starts at">
+        <select aria-label="Day starts at" value={s.dayStart} onChange={(e) => set({ dayStart: Number(e.target.value) })}>
+          {DAY_START_OPTIONS.map((hour) => (
+            <option key={hour} value={hour}>{hour === 0 ? 'Midnight' : fmtTime(`${hour}:00`)}</option>
+          ))}
+        </select>
+      </Row>
+      {s.dayStart > 0 && (
+        <p className="muted small">Check-ins before {fmtTime(`${s.dayStart}:00`)} count toward the previous day. Saved entries stay on their original dates.</p>
+      )}
       <Row label="Week starts on">
         <Seg<number>
           value={s.firstWeekday}
