@@ -1,6 +1,12 @@
 <!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Body Atlas • Muscles & exercises</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono&display=swap">
 <style>
-*{box-sizing:border-box}body{margin:0;color:#163339;font:15px system-ui;background:#fff}main{display:grid;grid-template-columns:1fr min(36%,394px);height:100dvh}section{position:relative;overflow:hidden;background:radial-gradient(ellipse,#fff,#e4efef)}canvas,svg{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}svg{pointer-events:none}aside{padding:28px;overflow:auto;border-left:1px solid #d9e4e3}h1{font:normal 36px Georgia;margin:5px 0 22px}small{font:bold 11px system-ui;letter-spacing:1.7px;color:#157468;text-transform:uppercase}button,select{font:600 13px system-ui;border:1px solid #cfddda;background:#ffffffed;color:inherit;cursor:pointer;border-radius:9px;padding:10px 13px}button:hover,button.on{background:#145c58;color:white}select{min-width:0;width:100%;font-size:16px;margin:8px 0 12px}optgroup{font-size:14px}p{line-height:1.52;margin:6px 0 17px}h2{font:normal 28px Georgia;margin:8px 0}article{background:#eef6f4;padding:16px;border-radius:12px;margin:18px 0}article p{margin-bottom:2px}.bar{display:flex;gap:5px;flex-wrap:wrap}.top,.bottom,.zoom,.hint,#tag{position:absolute}.top{top:16px;left:16px}.bottom{bottom:18px;left:50%;transform:translateX(-50%);flex-wrap:nowrap}.zoom{right:14px;bottom:16px;display:grid;gap:4px}.zoom button{font-size:19px;padding:6px 12px}.hint{top:25px;right:18px;color:#476461;font-size:12px}#tag{background:#143e40;color:white;border:none;box-shadow:0 4px 15px #18343322;max-width:45%;pointer-events:none}details{margin-top:20px;font-size:13px;color:#506569}summary{cursor:pointer}a{color:#157468}hr{margin:20px 0;border:0;border-top:1px solid #dde6e4}.key{font-size:12px;margin:18px 0;color:#456261}i{display:inline-block;width:10px;height:10px;background:#cd5846;border-radius:50%;margin-right:5px}b{font-size:13px} @media(max-width:960px){.hint{display:none}aside{padding:18px}.bottom{left:12px;transform:none}button{padding:9px}}@media(max-width:700px){main{display:block;height:auto}section{height:54dvh;min-height:335px;position:sticky;top:0;z-index:2}aside{overflow:visible}h1{display:none}.top{top:9px;left:9px}.bottom{bottom:9px}.zoom{bottom:9px}#tag{font-size:11px}hr{margin:13px 0}}
+:root{color-scheme:dark;--bg:#0b0b0f;--card:#15151c;--ink:#f4f4f6;--muted:#9a9aa7;--line:#33333e;--mint:#36f9a7;--help:#7fb8a3;--yellow:#ffe923;--red:#ff5b5d;--blue:#6b98ff;--font:'Space Grotesk',system-ui,sans-serif;--mono:'Space Mono',ui-monospace,monospace}
+p,.field p,.answer div,td{color:#cfcfd6}.muted,.fine{color:var(--muted)}::selection{background:var(--mint);color:var(--bg)}:focus-visible{outline:2px solid var(--mint);outline-offset:2px}nav button.on{background:var(--mint)}option,optgroup{background:var(--card)}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px var(--font);background:var(--bg)}main{display:grid;grid-template-columns:1fr min(36%,394px);height:100dvh}section{position:relative;overflow:hidden;background:radial-gradient(#ffffff1a 1px,transparent 1.4px) 0 0/42px 42px,radial-gradient(900px 600px at 85% -10%,#9e36f924,transparent 60%),radial-gradient(800px 500px at 0 110%,#36f9a71c,transparent 55%),var(--bg)}canvas,svg{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}svg{pointer-events:none}aside{padding:28px;overflow:auto;border-left:1px solid var(--line)}h1{font:700 38px/1 var(--font);letter-spacing:-.03em;margin:5px 0 22px}small{font:400 11px var(--mono);letter-spacing:1.7px;color:var(--muted);text-transform:uppercase}button,select{font:600 13px var(--font);border:1px solid var(--line);background:var(--card);color:inherit;cursor:pointer;border-radius:9px;padding:10px 13px}button:hover,button.on{background:var(--mint);border-color:var(--mint);color:var(--bg)}select{min-width:0;width:100%;font-size:16px;margin:8px 0 12px}optgroup{font-size:14px}p{line-height:1.52;margin:6px 0 17px}h2{font:700 28px/1.05 var(--font);letter-spacing:-.02em;margin:8px 0}article{background:var(--card);padding:16px;border-radius:12px;margin:18px 0}article p{margin-bottom:2px}.bar{display:flex;gap:5px;flex-wrap:wrap}.top,.bottom,.zoom,.hint,#tag{position:absolute}.top{top:16px;left:16px}.bottom{bottom:18px;left:50%;transform:translateX(-50%);flex-wrap:nowrap}.zoom{right:14px;bottom:16px;display:grid;gap:4px}.zoom button{font-size:19px;padding:6px 12px}.hint{top:25px;right:18px;color:var(--muted);font-size:12px}#tag{background:var(--card);color:var(--ink);border:1.5px solid var(--mint);box-shadow:0 14px 40px #0008;max-width:45%;pointer-events:none}details{margin-top:20px;font-size:13px;color:var(--muted)}summary{cursor:pointer}a{color:var(--mint)}hr{margin:20px 0;border:0;border-top:1px solid var(--line)}.key{font-size:12px;margin:18px 0;color:var(--muted)}i{display:inline-block;width:10px;height:10px;background:#8b8ea6;border-radius:50%;margin-right:5px}b{font-size:13px} @media(max-width:960px){.hint{display:none}aside{padding:18px}.bottom{left:12px;transform:none}button{padding:9px}}@media(max-width:700px){main{display:block;height:auto}section{height:54dvh;min-height:335px;position:sticky;top:0;z-index:2}aside{overflow:visible}h1{display:none}.top{top:9px;left:9px}.bottom{bottom:9px}.zoom{bottom:9px}#tag{font-size:11px}hr{margin:13px 0}}
 
 section {height:100vh;height:100dvh;isolation:isolate}
 canvas{inset:0;display:block;-webkit-user-select:none;user-select:none}
@@ -24,37 +30,30 @@ aside{overflow:auto} .hint{display:none}
 }
 
 [hidden]{display:none!important}
-nav{display:flex;background:#eaf2f1;padding:4px;border-radius:12px;margin:0 0 16px}
+nav{display:flex;background:var(--card);padding:4px;border-radius:12px;margin:0 0 16px}
 nav button{flex:1;background:none;border:0;padding:11px 4px}
-.setup{color:#14675e;font-weight:600;font-size:14px;margin:0 0 15px}
+.setup{color:var(--mint);font-weight:600;font-size:14px;margin:0 0 15px}
 .roles{margin:12px 0}.roles>div{margin:5px 0 9px}
 .badge{margin:0 4px 4px 0;border-radius:18px;padding:8px 11px}
-.mainRole{background:#ffedca;border-color:#e4b263;color:#723f04}
-.helpRole{background:#d5f5ef;border-color:#76cabc;color:#095449}
-.fine,.brief,.shared{font-size:13px;line-height:1.55}.fine{margin:17px 0;color:#44615e}
-.shared{background:#eef6f4;padding:12px;border-radius:10px;margin:10px 0}
-.versus{padding:12px;margin:10px 0;border-radius:12px;border:1px solid #c6d9d6}
-.active{border:2px solid #18776e;padding:11px}
-.versus select{margin-top:0;font-size:16px;padding:9px 5px}
-.versus p{font-size:14px;margin:10px 0}
-.presets{display:flex;gap:5px;margin-top:8px}
-.related{display:grid;margin:8px 0 17px}.related button{border:0;text-align:left;border-bottom:1px solid #dae4e2;border-radius:0}.related span{float:right}
-#readout{position:absolute;right:12px;bottom:167px;display:grid;gap:5px;font-size:11px;color:#345450;background:#ffffffd9;padding:8px;border-radius:9px;pointer-events:none}
-#readout i{background:#f09b28}#readout div+div i{background:#149e98}
+.mainRole{background:color-mix(in srgb,var(--mint) 12%,var(--bg));border-color:color-mix(in srgb,var(--mint) 45%,transparent);color:var(--mint)}
+.helpRole{background:var(--card);border-color:var(--line);color:var(--help)}
+.fine{font-size:13px;line-height:1.55}.fine{margin:17px 0;color:var(--muted)}
+.related{display:grid;margin:8px 0 17px}.related button{border:0;text-align:left;border-bottom:1px solid var(--line);border-radius:0}.related span{float:right}
+#readout{position:absolute;right:12px;bottom:167px;display:grid;gap:5px;font-size:11px;color:var(--muted);background:var(--card);padding:8px;border-radius:9px;pointer-events:none}
+#readout i{background:var(--mint)}#readout div+div i{background:var(--help)}
 @media(min-width:1000px){main{grid-template-columns:1fr min(42%,465px)}}
 @media(max-width:700px) and (orientation:portrait){
 section{height:42vh;height:42svh;min-height:265px}
 #readout{right:auto;left:9px;bottom:59px;font-size:10px;padding:5px}
 nav{margin-bottom:10px}aside{padding-top:10px}aside>small:first-child{display:none}
-nav button{padding:8px 4px}.presets button{flex:1}
+nav button{padding:8px 4px}
 #tag{max-width:35%}
 }
 @media(max-width:360px){.bottom button{padding:6px;font-size:11px}}
-table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.4;text-align:left}td,th{padding:7px 4px;border-bottom:1px solid #d9e4e3}td:first-child{width:38%}td button{padding:3px 3px 3px 0;color:#11635e;text-align:left;border:none;text-decoration:underline;text-underline-offset:3px}
 @media(min-width:701px) and (max-width:960px){main{grid-template-columns:1fr 335px}}
-#regions,.presets{display:flex;gap:5px;flex-wrap:wrap;margin:0 0 14px}
-#regions button,.presets button{font-size:12px;flex:0 0 auto;min-height:34px;padding:7px 10px;border-radius:18px}
-#regions button.on{background:#d9efe9;color:#105c53;border-color:#87b7ad}
+#regions{display:flex;gap:5px;flex-wrap:wrap;margin:0 0 14px}
+#regions button{font-size:12px;flex:0 0 auto;min-height:34px;padding:7px 10px;border-radius:18px}
+#regions button.on{background:var(--mint);color:var(--bg);border-color:var(--mint)}
 .bottom button{padding:9px;white-space:nowrap}
 #tag{max-width:34%}nav{margin-bottom:10px}
 @media(max-width:700px){#regions{flex-wrap:nowrap;overflow:auto;margin-bottom:8px;scrollbar-width:thin}#regions button{min-height:38px}
@@ -63,57 +62,52 @@ table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.4;text-al
 .hint{max-width:87px;font-size:10px}
 }
 @media(max-width:380px){.bottom button{padding:5px;font-size:10px}}
-#findLift{display:block;width:100%;margin-top:8px;padding:10px 12px;border:1px solid #c8d9d5;border-radius:9px;background:#f5f9f8;color:inherit;font:16px system-ui}#matches{padding:6px 0;max-height:215px;overflow:auto}#matches button{display:block;text-align:left;border-width:0 0 1px;width:100%;border-radius:0;padding:12px}#matches small{font-size:10px;letter-spacing:0;text-transform:none;color:inherit;display:block}
+#findLift{display:block;width:100%;margin-top:8px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:inherit;font:16px var(--font)}#matches{padding:6px 0;max-height:215px;overflow:auto}#matches button{display:block;text-align:left;border-width:0 0 1px;width:100%;border-radius:0;padding:12px}#matches small{font-size:10px;letter-spacing:0;text-transform:none;color:inherit;display:block}
 #regions[hidden]{display:none}
 @media(max-width:700px){#findLift{padding:8px 10px}#tag{max-width:31%}}
-#player{position:absolute;left:50%;transform:translateX(-50%);bottom:68px;background:#ffffffef;border-radius:14px;width:min(430px,calc(100% - 110px));padding:7px 10px;box-shadow:0 2px 10px #153d4212}#strip,#footer{display:flex;align-items:center;gap:8px}#seek{accent-color:#145c58;min-width:0;flex:1;touch-action:none}#play,#track.on{color:white;background:#145c58}#play{min-width:78px}#player button{padding:7px 9px;min-height:31px}#footer{justify-content:space-between;font-size:13px;text-align:center}#footer button{border:none;font-size:11px;color:#15635b;background:transparent}#action{border-radius:12px;overflow:hidden;margin:2px 0 12px;font-size:13px}#effort,#support{padding:8px 10px;background:#ffedca;color:#743e00}#support{background:#d5f5ef;color:#095449}
-#readout{top:65px;bottom:auto;right:10px;left:auto}#readout div:first-child i{background:#ff9827}
+#player{position:absolute;left:50%;transform:translateX(-50%);bottom:68px;background:var(--card);border-radius:14px;width:min(430px,calc(100% - 110px));padding:7px 10px;box-shadow:0 10px 30px #0006}#strip,#footer{display:flex;align-items:center;gap:8px}#seek{accent-color:var(--mint);min-width:0;flex:1;touch-action:none}#play,#track.on{color:var(--bg);background:var(--mint)}#play{min-width:78px}#player button{padding:7px 9px;min-height:31px}#footer{justify-content:space-between;font-size:13px;text-align:center}#footer button{border:none;font-size:11px;color:var(--mint);background:transparent}#action{margin:2px 0 14px;font-size:13px}#power>div{display:grid;grid-template-columns:62px 1fr;align-items:baseline;margin-top:4px}#power span{color:var(--muted);font-size:12px}#power button{margin:2px 4px 2px 0;padding:6px 10px;font-size:12px}#power p{margin:8px 0 0}
+#readout{top:65px;bottom:auto;right:10px;left:auto}
 @media(max-width:700px){section{height:55svh;min-height:350px}#player{width:calc(100% - 66px);left:6px;transform:none;bottom:56px;padding:4px 6px}#player button{font-size:11px;min-height:30px;padding:5px}#player #play{min-width:60px}#footer{gap:3px;font-size:11px}#readout{top:53px}#tag{max-width:29%}.bottom button{padding:7px}#regions{margin-bottom:3px}nav{margin-bottom:5px}}
 @media(max-height:490px) and (orientation:landscape){#player{width:calc(100% - 66px);left:5px;transform:none;bottom:51px;padding:3px}section{height:100dvh;min-height:0}.bottom{bottom:5px;left:5px;transform:none}#readout{top:55px}}
-#inspect{margin:0 0 10px;background:#f2f8f7;font-size:14px;color:#1d5854}#effort,#support{font-size:12px}#action{line-height:1.4}
+#inspect{margin:0 0 10px;background:var(--card);font-size:14px;color:var(--ink)}#action{line-height:1.4}
 @media(max-width:700px){#player{width:calc(100% - 60px)}#footer strong{font-size:10px}#regions button{min-height:34px}#tag{max-width:28%}}
-nav button{font-size:12px;padding:10px 3px}#wires.on,.wire{background:#fff4b3;color:#493d06;border-color:#d9b742}#wires.on:before{content:"● ";color:#836914}
-#studyFind{width:100%;border:1px solid #bed5d3;border-radius:9px;padding:11px;font:16px system-ui;margin-bottom:12px}#studyHits{max-height:190px;overflow:auto;margin-bottom:12px}#info h2,#nerveInfo h2{margin-bottom:12px}h3{font:700 14px system-ui;color:#165f5a;margin:17px 0 5px}.field{border-bottom:1px solid #e2ebe9}.field p,.answer div{font-size:14px;line-height:1.55;margin-bottom:12px}.plain{margin:14px 0;padding:12px;background:#eff6f5;border-radius:10px}.muted,.refs{font-size:13px;line-height:1.55;color:#506b6b;margin-top:16px}.refs a{display:block;padding:6px 0}.wire,.mus{display:inline-block;margin:4px 5px 5px 0;padding:8px 11px;white-space:normal;text-align:left}.mus{background:#e4f5f1;color:#135b52}.wire:hover,.mus:hover{background:#154f50;color:white}.answer{margin:0;border-bottom:1px solid #d9e3e2;padding:14px 0;font-size:14px}.answer summary,.refs summary{font-weight:650;color:#164f50}.answer div{margin-top:9px}.netControls{display:flex;gap:6px;margin-bottom:18px}#nerveInfo{border-top:1px solid #dbe8e4;padding-top:16px}
+nav button{font-size:12px;padding:10px 3px}#wires.on,.wire{background:color-mix(in srgb,var(--yellow) 10%,var(--bg));color:var(--yellow);border-color:color-mix(in srgb,var(--yellow) 45%,transparent)}
+#studyFind{width:100%;background:var(--card);color:inherit;border:1px solid var(--line);border-radius:9px;padding:11px;font:16px var(--font);margin-bottom:12px}#studyHits{max-height:190px;overflow:auto;margin-bottom:12px}#info h2,#nerveInfo h2{margin-bottom:12px}h3{font:700 14px var(--font);color:var(--ink);margin:17px 0 5px}.field{border-bottom:1px solid var(--line)}.field p,.answer div{font-size:14px;line-height:1.55;margin-bottom:12px}.plain{margin:14px 0;padding:12px;background:var(--card);border-radius:10px}.muted,.refs{font-size:13px;line-height:1.55;color:var(--muted);margin-top:16px}.refs a{display:block;padding:6px 0}.wire,.mus{display:inline-block;margin:4px 5px 5px 0;padding:8px 11px;white-space:normal;text-align:left}.mus{background:color-mix(in srgb,var(--mint) 10%,var(--bg));border-color:color-mix(in srgb,var(--mint) 40%,transparent);color:var(--mint)}.wire:hover{background:var(--yellow);color:var(--bg)}.mus:hover{background:var(--mint);color:var(--bg)}.answer{margin:0;border-bottom:1px solid var(--line);padding:14px 0;font-size:14px}.answer summary,.refs summary{font-weight:650;color:var(--ink)}.answer div{margin-top:9px}.netControls{display:flex;gap:6px;margin-bottom:18px}#nerveInfo{border-top:1px solid var(--line);padding-top:16px}
 @media(max-width:1000px){.hint{display:none}}
 @media(max-width:700px){nav{gap:0}nav button{padding:8px 1px;font-size:11px}#regions button{font-size:11px}.top button{padding:8px}.hint{display:none}main:has(#anatomy:not([hidden])) section,main:has(#neuro:not([hidden])) section{height:40svh;min-height:264px}aside{padding:10px 14px 48px}}
 @media(max-width:350px){nav button{font-size:10px}.top button{font-size:11px}}
 #tag{overflow-wrap:anywhere;pointer-events:none}
 @media(min-width:1001px) and (max-width:1220px){.hint{display:none}}
 @media(max-height:490px) and (orientation:landscape){main:has(#anatomy:not([hidden])) section,main:has(#neuro:not([hidden])) section{height:100dvh}}
-.hint{display:none}.top{gap:4px}.top button{padding:9px 10px}#redLayer,#blueLayer{border-color:#cfdbdc}#redLayer:before,#blueLayer:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:#ea3544}#blueLayer:before{background:#2a79df}
-#redLayer.on,#vArtery.on,.branch.A{background:#ffeaeb;border-color:#ec9096;color:#9b2330}
-#blueLayer.on,#vVein.on,.branch.V{background:#e2f0ff;border-color:#82b2ec;color:#16559b}
-.branch,.trace{margin:5px 4px 3px 0;font-size:12px;text-align:left;padding:8px 10px}.branch:hover{filter:brightness(.94)}
+.hint{display:none}.top{gap:4px}.top button{padding:9px 10px}#wires:before,#redLayer:before,#blueLayer:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--red)}#wires:before{background:var(--yellow)}#blueLayer:before{background:var(--blue)}
+#redLayer.on,#vArtery.on,.branch.A{background:color-mix(in srgb,var(--red) 12%,var(--bg));border-color:color-mix(in srgb,var(--red) 50%,transparent);color:var(--red)}
+#blueLayer.on,#vVein.on,.branch.V{background:color-mix(in srgb,var(--blue) 14%,var(--bg));border-color:color-mix(in srgb,var(--blue) 55%,transparent);color:var(--blue)}
+.branch,.trace{margin:5px 4px 3px 0;font-size:12px;text-align:left;padding:8px 10px}.branch.A:hover,.branch.A.on{background:var(--red);color:var(--bg)}.branch.V:hover,.branch.V.on{background:var(--blue);color:var(--bg)}.wire.on{background:var(--yellow);color:var(--bg)}
 .vBar{display:flex;gap:6px;margin-bottom:16px}.vBar button{flex:1}
-.flow{background:#f0f6f5;padding:12px;border-radius:12px;text-align:center;margin-top:9px}
-.flow span{font-size:13px;line-height:1.55}.flow button{font-size:13px;border:none;background:none;color:#285854;padding:5px 8px;min-height:28px}.flow button:hover{text-decoration:underline}.flow .here{background:white;font-weight:750}.flow .A{color:#ab2530}.flow .V{color:#16559b}.flow div{font-size:15px;color:#688884}
+.flow{background:var(--card);padding:12px;border-radius:12px;text-align:center;margin-top:9px}
+.flow span{font-size:13px;line-height:1.55}.flow button{font-size:13px;border:none;background:none;color:var(--ink);padding:5px 8px;min-height:28px}.flow button:hover{text-decoration:underline}.flow .here{background:var(--bg);font-weight:750}.flow .A{color:var(--red)}.flow .V{color:var(--blue)}.flow div{font-size:15px;color:var(--muted)}
 nav button{font-size:12px;padding:10px 2px}
-@media(max-width:960px){nav{gap:0;padding:2px}nav button{font-size:11px;padding:8px 1px}.top{left:6px;right:6px;gap:3px;flex-wrap:nowrap}.top button{padding:6px 4px;font-size:11px;flex:1;min-height:38px}#redLayer:before,#blueLayer:before{width:6px;height:6px;margin-right:3px}#wires.on:before{display:none}}
+@media(max-width:960px){nav{gap:0;padding:2px}nav button{font-size:11px;padding:8px 1px}.top{left:6px;right:6px;gap:3px;flex-wrap:nowrap}.top button{padding:6px 4px;font-size:11px;flex:1 1 auto;white-space:nowrap;min-height:38px}#wires:before,#redLayer:before,#blueLayer:before{width:6px;height:6px;margin-right:3px}}
 @media(max-width:700px) and (orientation:portrait){main:has(#vascular:not([hidden])) section{height:42svh;min-height:270px}}
-@media(max-width:360px){nav button,.top button{font-size:10px}.top button{padding:6px 2px}#redLayer:before,#blueLayer:before{display:none}}
+@media(max-width:360px){nav button,.top button{font-size:10px}.top button{padding:6px 2px}#wires:before,#redLayer:before,#blueLayer:before{display:none}}
 </style>
-<main><section><canvas tabindex=0 aria-label="Body model. Drag to rotate, use arrow keys or view buttons, and select a muscle."></canvas><svg><path stroke="#245855" fill="none" stroke-width="1.4"/><circle r="4" stroke="white" stroke-width="2" fill="#145c58"/></svg><button id=tag></button>
+<main><section><canvas tabindex=0 aria-label="Body model. Drag to rotate, use arrow keys or view buttons, and select a muscle."></canvas><svg><path stroke="#36f9a7" fill="none" stroke-width="1.4"/><circle r="4" stroke="#0b0b0f" stroke-width="2" fill="#36f9a7"/></svg><button id=tag></button>
 <div class="top bar"><button id=front>Front</button><button id=side>Side</button><button id=back>Back</button><button id=wires aria-pressed=false>Nerves</button><button id=redLayer aria-pressed=false>Arteries</button><button id=blueLayer aria-pressed=false>Veins</button></div><div class=hint>Drag to rotate · Pinch or scroll to zoom</div>
 <div class="bottom bar"><button id=all>All muscles</button><button id=solo>Isolate</button><button id=track>Focus</button><button id=bones>Bones</button></div>
-<div id=player><div id=strip><button id=play>▶ Play</button><input aria-label="Exercise position" type=range id=seek min=0 max=1000 value=0><button id=speed>1×</button></div><div id=footer><button id=rew>Start</button><strong id=phase></strong><button id=mid>Midpoint</button></div></div><div class=zoom><button id=plus aria-label="Zoom in">+</button><button id=minus aria-label="Zoom out">−</button><button id=reset title="Reset view" aria-label="Reset view">↺</button></div><div id="readout"><div><i id=swatch></i><span id=keyRole>Main</span></div><div><i></i>Support</div></div></section>
+<div id=player><div id=strip><button id=play>▶ Play</button><input aria-label="Exercise position" type=range id=seek min=0 max=1000 value=0><button id=speed>1×</button></div><div id=footer><button id=rew>Start</button><strong id=phase></strong><button id=mid>Midpoint</button></div></div><div class=zoom><button id=plus aria-label="Zoom in">+</button><button id=minus aria-label="Zoom out">−</button><button id=reset title="Reset view" aria-label="Reset view">↺</button></div><div id="readout"><div><i></i>Working</div><div><i></i>Also helping</div></div></section>
 <aside><small>Muscles · nerves · blood vessels</small><h1>Body atlas</h1>
-<nav><button id=tab0 data-tab=0>Exercises</button><button id=tab1 data-tab=1>Compare</button><button id=tab2 data-tab=2>Muscles</button><button id=tab3 data-tab=3>Nerves</button><button id=tab4 data-tab=4>Vessels</button></nav>
+<nav><button id=tab0 data-tab=0>Exercises</button><button id=tab1 data-tab=1>Muscles</button><button id=tab2 data-tab=2>Nerves</button><button id=tab3 data-tab=3>Vessels</button></nav>
 <div id=regions><button data-region="60">Legs</button><button data-region="74">Hips</button><button data-region="34">Chest</button><button data-region="40">Back</button><button data-region="49">Core</button><button data-region="27">Shoulders</button><button data-region="0">Arms</button><button data-region="83">Calves</button></div>
 <div id=train>
 <label for=lift><b>Choose an exercise · 87</b></label>
 <input type=search id=findLift aria-label="Search exercises or muscles" placeholder="Search exercises or muscles…" autocomplete=off><div id=matches hidden></div><select id=lift></select>
-<select id=inspect aria-label="Focus on any muscle during exercise"></select><div id=action><div id=effort></div><div id=support></div></div><div id=work aria-live=polite></div>
-</div>
-<div id=compare hidden>
-<b>Compare three exercises</b>
-<div class=presets><button data-preset="60,61,62">Squats</button><button data-preset="70,71,72">Hinges</button><button data-preset="34,35,36">Chest</button><button data-preset="40,41,43">Back</button><button data-preset="49,50,51">Core</button><button data-preset="74,75,78">Glutes</button><button data-preset="65,66,68">Legs</button><button data-preset="83,84,85">Calves</button><button data-preset="27,28,29">Shoulders</button><button data-preset="0,1,2">Curl styles</button><button data-preset="0,3,5">Grips</button><button data-preset="14,15,17">Triceps</button></div>
-<div id=vs></div>
+<select id=inspect aria-label="Focus on any muscle during exercise"></select><div id=action><b>What’s powering it</b><div id=power></div></div><div id=work aria-live=polite></div>
 </div>
 <div id=notes>
-<p class=fine>Tap a colored muscle name to isolate it. Tap a muscle to pause and focus on it. Open Muscles to see its exercises. Choose All muscles to restore the full view. Press Play or drag the timeline. Gold marks the main muscles driving or holding a position. Orange marks the muscles controlling a lowering phase as they lengthen. Teal marks selected helpers. These are illustrative roles, not measured activation. Equipment and joint paths are simplified. Use the form cues alongside the animation.</p>
-<details><summary>How to read the highlights</summary><p>Gold and orange mark the main muscles for the current phase. Static holds use a ten-second loop. One-sided exercises show a representative side. Carries and walking lunges demonstrate steps in place. Teal marks selected helpers and stabilizers. Gray muscles may still be active. Colors describe roles, not activation percentages. A deep muscle such as the brachialis can hide beneath the biceps.</p><p>Muscles on both sides light up, including for one-sided movements. Some muscles are shown as groups. The model covers major training muscles and selected stabilizers. For the deltoid and triceps, the whole muscle lights up even when one part has a larger role.</p></details>
+<p class=fine>Tap a colored muscle name to isolate it. Tap a muscle to pause and focus on it. Open Muscles to see its exercises. Choose All muscles to restore the full view. Press Play or drag the timeline. Bright green marks the muscles doing the work, whether they are lifting, lowering or holding. Soft green marks selected helpers. Tap a nerve, artery or vein to see only that route. These are illustrative roles, not measured activation. Equipment and joint paths are simplified. Use the form cues alongside the animation.</p>
+<details><summary>How to read the highlights</summary><p>Bright green marks the main muscles for the current phase. Static holds use a ten-second loop. One-sided exercises show a representative side. Carries and walking lunges demonstrate steps in place. Soft green marks selected helpers and stabilizers. Gray muscles may still be active. Colors describe roles, not activation percentages. A deep muscle such as the brachialis can hide beneath the biceps.</p><p>Muscles on both sides light up, including for one-sided movements. Some muscles are shown as groups. The model covers major training muscles and selected stabilizers. For the deltoid and triceps, the whole muscle lights up even when one part has a larger role.</p></details>
 <details><summary>What research tells us</summary>
-<p><a href="https://pubmed.ncbi.nlm.nih.gov/24150552/" target="_blank" rel="noopener">Curl angles</a> change when the biceps works hardest. <a href="https://www.mdpi.com/2075-4663/11/3/64" target="_blank" rel="noopener">Grip studies</a> measure electrical activity during a lift. In this small study, palms-up curls produced slightly more brachioradialis activity than neutral or palms-down curls, so the main and support labels here reflect leverage, not measured activity. Such studies cannot establish which grip builds the most muscle over time.</p>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/24150552/" target="_blank" rel="noopener">Curl angles</a> change when the biceps works hardest. <a href="https://www.mdpi.com/2075-4663/11/3/64" target="_blank" rel="noopener">Grip studies</a> measure electrical activity during a lift. In this small study, palms-up curls produced slightly more brachioradialis activity than neutral or palms-down curls, so the working and helping labels here reflect leverage, not measured activity. Such studies cannot establish which grip builds the most muscle over time.</p>
 <p>One <a href="https://pubmed.ncbi.nlm.nih.gov/42829982/" target="_blank" rel="noopener">incline vs. preacher training study</a> found similar overall elbow-flexor growth. Incline curls favored biceps growth, while preacher curls favored brachialis and brachioradialis growth. This comparison did not test waiter curls.</p>
 <p>A <a href="https://pubmed.ncbi.nlm.nih.gov/35819335/" target="_blank" rel="noopener">cable extension study</a> found greater triceps growth with the arms overhead than at the sides. Both positions trained the triceps.</p>
 <p>A <a href="https://pubmed.ncbi.nlm.nih.gov/38156065/" target="_blank" rel="noopener">calf training study</a> found greater gastrocnemius growth with standing raises than seated raises. Soleus growth was similar in the two conditions.</p><p>See the <a href="https://www.acefitness.org/resources/everyone/exercise-library/" target="_blank" rel="noopener">ACE exercise library</a> for movement demonstrations.</p></details></div>
@@ -121,7 +115,7 @@ nav button{font-size:12px;padding:10px 2px}
 <div class="vBar"><button id=vArtery>Arteries</button><button id=vVein>Veins</button></div>
 <label for=vPicker><b>Trace a blood vessel</b></label><select id=vPicker></select>
 <div class=netControls><button id=vWide>All routes</button><button id=vFit>Fit vessel</button></div>
-<p class="muted">Red arrows show arterial supply and blue arrows show venous return. Tap a vessel to trace it or a muscle to see both routes.</p>
+<p class="muted">Red shows arterial supply and blue shows venous return. Moving pulses follow the usual direction of flow. Tap a vessel to trace it or a muscle to see both routes.</p>
 <div id=vInfo></div></div>
 <div id=neuro hidden>
 <label for=netPick><b>Explore 28 nerves and nerve groups</b></label>
@@ -132,10 +126,10 @@ nav button{font-size:12px;padding:10px 2px}
 <input id=studyFind type=search aria-label="Search muscle notes" placeholder="Muscle, vessel, nerve or landmark" autocomplete=off><div id=studyHits hidden></div>
 <label for=pick><b>Explore a muscle or group</b></label><select id=pick></select><div class=bar><button id=prev>← Previous</button><button id=next>Next →</button><button id=focusBtn>Zoom to muscle</button></div>
 <hr><div id=info aria-live=polite></div>
-<div class=key><i style="background:#ec982a"></i>Selected &nbsp; <i></i>Muscle &nbsp; <i style="background:#ded1b9"></i>Bone / tendon</div>
+<div class=key><i style="background:#e2432f"></i>Selected &nbsp; <i style="background:#8f5a53"></i>Muscle &nbsp; <i style="background:#ded1b9"></i>Bone / tendon</div>
 <div id="related"></div></div><details><summary>Navigation & model notes</summary><p>Drag or use the arrow keys to turn the model. Pinch or scroll to zoom. Move two fingers together or hold Shift while dragging to pan. Tap a muscle to identify it. Choose one from the list to see its best view.</p><p>This simplified teaching model shows selected muscles. Shapes, attachments and tendon paths are approximate. The pale base gives body landmarks. This is a simplified teaching model. The yellow nerve overlay shows approximate paths through tissue, including deep branches. Tap Nerves above the model to switch it on or off. Use Focus to follow a muscle, or Bones to inspect the simplified skeleton throughout a movement. For deep muscles, use Isolate. The radius is on the thumb side, the ulna on the little-finger side.</p><p>Full-body references from OpenStax<br><a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs">Shoulders and upper limbs</a> · <a href="https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs">Pelvis and lower limbs</a></p>Further reading at TeachMeAnatomy<br><a href="https://teachmeanatomy.info/upper-limb/muscles/upper-arm/">Upper arm</a> · <a href="https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/">Front forearm</a> · <a href="https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/">Back forearm</a> · <a href="https://teachmeanatomy.info/encyclopaedia/d/deltoid/">Deltoid</a></details></aside></main>
 <script>
-const $=s=>document.querySelector(s),c=$('canvas'),ctx=c.getContext('2d'),pick=$('#pick'),tag=$('#tag'),pi=Math.PI;
+const $=s=>document.querySelector(s),c=$('canvas'),pick=$('#pick'),tag=$('#tag'),pi=Math.PI;
 const data=[
 ['Deltoid',.86,'Raises the arm out to the side. Its front fibers help reach forward and its rear fibers pull the arm back.','Collarbone and shoulder blade to the outer upper arm bone (humerus).','Imagine lifting your arm sideways to signal a turn.'],
 ['Biceps brachii',0,'Bends the elbow and turns the forearm palm up. This rotation is called supination.','Two heads start on the shoulder blade and join at the radius, the thumb-side forearm bone.','Hold your elbow at your side, bent at a right angle. Turn your palm up as if holding a bowl.'],
@@ -161,13 +155,13 @@ let building=false
 // Cross sections [height, lateral offset, anterior offset, width radius, depth radius]
 const meshes=[];
 function tube(id,P,start=0,end=1){
-let n=building?26:id<0?20:start===2?16:80,m=building?20:id<0?18:start===2?24:46,V=[],F=[];
+let n=building?36:id<0?20:start===2?16:80,m=building?32:id<0?18:start===2?24:46,V=[],F=[];
 for(let j=0;j<=m;j++){
 let t=j/m,u=t*(P.length-1),k=Math.min(P.length-2,Math.floor(u)),v=u-k;
 let [y,x,z,w,h]=P[k].map((b,i)=>{let a=P[Math.max(0,k-1)][i],d=P[Math.min(P.length-1,k+2)][i],e=P[k+1][i];return b+.5*v*(e-a+v*(2*a-5*b+4*e-d+v*(3*(b-e)+d-a)))});
 let tendon=id<0?1:Math.min(1,Math.max(0,(start-t)*13+.45,(t-end)*13+.45));
 for(let l=0;l<n;l++){
-let a=l*2*pi/n,grain=id<0?1:1+.047*Math.cos(39*a+2*t)+.038*Math.sin(23*a-t*3)+.03*Math.sin(11*a+t);
+let a=l*2*pi/n,grain=id<0||building?1:1+.047*Math.cos(39*a+2*t)+.038*Math.sin(23*a-t*3)+.03*Math.sin(11*a+t);
 V.push([x+Math.max(.03,w)*Math.cos(a),y-38,z+Math.max(.03,h)*Math.sin(a),grain,tendon]);
 if(j){let b=j*n+l,e=j*n+(l+1)%n;F.push(b-n,b,e-n,e-n,b,e)}
 }}
@@ -390,7 +384,7 @@ Single-leg calf raise|26 27|22|One foot · knee nearly straight|The working calf
  lifts.push({name,p:parts(p),a:parts(a),setup,why,cue,alias,category})
 })
 for(let [k,entries] of Object.entries({43:[27,30,48],44:[44,46,29],45:[18,34,35,37,38],46:[25,58,66,67,68,83,86],47:[54,82],48:[79,80,82],49:[49,50,51,55,56,58,60,61,70,71]}))for(let i of entries)lifts[i].a.push(+k)
-let tab=0,current=60,comparison=[60,61,62]
+let tab=0,current=60
 const namesFor=ids=>ids.map(i=>data[i][0]).join(', ')
 function options(selected){
  let html='',cat=''
@@ -408,30 +402,19 @@ inspect.innerHTML='<option value="">Inspect a muscle during playback</option>'+[
 
  const ex=lifts[current]
  $('#lift').innerHTML=options(current)
- $('#work').innerHTML='<div class="setup">'+ex.setup+'</div><div class="roles"><b>Main muscles</b><div>'+badges(ex.p,'mainRole')+'</div>'+
- (ex.a.length?'<b>Assist or stabilize</b><div>'+badges(ex.a,'helpRole')+'</div>':'')+'</div><p>'+ex.why+'</p><article><small>Form cue</small><p>'+ex.cue+'</p></article><button data-compare="'+current+'">Compare this exercise →</button>'
-}
-const differences=["Free weight is usually hardest near midrange.", "Pad limits swing. A dumbbell loads the curl earlier.", "Two palms support one weight. No proven peak advantage.", "Neutral grip keeps thumbs up.", "Neutral grip with a diagonal path.", "Overhand grip reduces biceps leverage.", "Biceps starts longer at the shoulder.", "Thigh support limits swing.", "Chest support with arms hanging vertically.", "Angled grip allows a less turned-out wrist.", "Both hands follow one fixed path.", "Pulley distance changes the hardest point.", "Cable loads a curl with the arm behind the torso.", "Lift palms up and lower palms down.", "Elbows stay at your sides.", "Long head starts in a longer position.", "Lying down lets you adjust upper-arm angle.", "Most demanding near full extension.", "Chest and triceps share a barbell press.", "Hand elevation adjusts bodyweight resistance.", "Triceps and chest lift your body on bars.", "Palm-side muscles bend the wrist.", "Back-of-forearm muscles lift the knuckles.", "Turn the palm down against resistance.", "Turn the palm up against resistance.", "Sustain your grip while walking.", "Close your fingers against resistance.", "Middle deltoid lifts the arm sideways.", "Front deltoid lifts the arm forward.", "Rear deltoid moves the arm back.", "Deltoid raises the arm as triceps extends the elbow.", "Underhand grip supports biceps involvement.", "Overhand grip changes elbow leverage.", "Pull the elbow back with a neutral grip."]
-differences.push(...lifts.slice(34).map(e=>e.alias))
-function suggest(){
-if(comparison.includes(current))return
-let choices=lifts.map((e,i)=>i).filter(i=>lifts[i].category===lifts[current].category&&i!==current)
-comparison=[current,...choices.slice(0,2)]
-}
-function comparePanel(){
- const list=comparison.map(i=>lifts[i]),common=list[0].p.concat(list[0].a).filter(i=>list.every(e=>e.p.includes(i)||e.a.includes(i)))
- $('#vs').innerHTML='<p class="shared">'+(common.length?'<b>All three use</b><br>'+namesFor(common):'No single highlighted muscle is shared by all three.')+'</p><table><thead><tr><th>Exercise</th><th>What changes</th></tr></thead><tbody>'+comparison.map(id=>'<tr><td><button data-view="'+id+'">'+lifts[id].name+'</button></td><td>'+differences[id]+'</td></tr>').join('')+'</tbody></table>'+list.map((e,i)=>'<div class="versus '+(current===comparison[i]?'active':'')+'"><select aria-label="Exercise '+(i+1)+'" data-slot="'+i+'">'+options(comparison[i])+'</select><div class="setup">'+e.setup+'</div><div class="brief"><b>Main</b> '+namesFor(e.p)+(e.a.length?'<br><b>Support</b> '+namesFor(e.a):'')+'</div><p>'+e.why+'</p><button data-view="'+comparison[i]+'">'+(current===comparison[i]?'Open exercise →':'Show on model')+'</button></div>').join('')
+ $('#work').innerHTML='<div class="setup">'+ex.setup+'</div><div class="roles"><b>Working</b><div>'+badges(ex.p,'mainRole')+'</div>'+
+ (ex.a.length?'<b>Also helping</b><div>'+badges(ex.a,'helpRole')+'</div>':'')+'</div><p>'+ex.why+'</p><article><small>Form cue</small><p>'+ex.cue+'</p></article>'
 }
 function showTab(n){
- tab=n;$("#regions").hidden=n===1||n>=3;nerveOn=n===2||n===3;arteries=false;veins=false;clearStudy()
- ;['train','compare','anatomy','neuro','vascular'].forEach((v,i)=>{$('#'+v).hidden=i!==n;$('#tab'+i).classList.toggle('on',i===n);$('#tab'+i).setAttribute('aria-pressed',i===n)})
- $('#notes').hidden=n>=2;if(n===4){openVessel(vKey);return} if(n===3){neural(nerveKey);return}
- if(n===2){restart();manual=false;mode=0;choose(last);return}
+ tab=n;$("#regions").hidden=n>=2;nerveOn=n!==3;arteries=veins=n===0;iso='';clearStudy()
+ ;['train','anatomy','neuro','vascular'].forEach((v,i)=>{$('#'+v).hidden=i!==n;$('#tab'+i).classList.toggle('on',i===n);$('#tab'+i).setAttribute('aria-pressed',i===n)})
+ $('#notes').hidden=n>=1;if(n===3){openVessel(vKey);return} if(n===2){neural(nerveKey);return}
+ if(n===1){restart();manual=false;mode=0;choose(last);return}
  loadLift(current)
 }
 function loadLift(i){
- clearSearch();current=i;restart();manual=false;mode=0;sel=last=lifts[i].p[0];home(is(i,27,30,38,44,45,46,47,50,57,69,79,80,81)?0:is(i,29,31,32,33,40,41,42,43,48,74,78)?2.38:is(i,18,19,34,35,36,37,38,39,52,53,54,55,56,59,60,61,62,63,64,65,66,67,68,70,71,72,73,75,76,77,82,83,84,85,86)?1.26:.92);update()
- if(tab===0)exercisePanel();else comparePanel()
+ clearSearch();current=i;iso='';restart();manual=false;mode=0;sel=last=lifts[i].p[0];home(is(i,27,30,38,44,45,46,47,50,57,69,79,80,81)?0:is(i,29,31,32,33,40,41,42,43,48,74,78)?2.38:is(i,18,19,34,35,36,37,38,39,52,53,54,55,56,59,60,61,62,63,64,65,66,67,68,70,71,72,73,75,76,77,82,83,84,85,86)?1.26:.92);update()
+ exercisePanel()
 }
 function topPanel(){document.querySelector('aside').scrollTop=0;window.scrollTo(0,0)}
 function related(i){
@@ -439,7 +422,7 @@ function related(i){
  let html='<h2>Exercises</h2>'
  for(const type of ['p','a']){
  let rows=lifts.map((e,j)=>hasRole(e[type],i)&&(type==='p'||!hasRole(e.p,i))?'<button data-open="'+j+'">'+e.name+' <span>→</span></button>':'').join('')
- if(rows)html+='<small>'+(type==='p'?'Main muscle':'Assists or stabilizes')+'</small><div class="related">'+rows+'</div>'
+ if(rows)html+='<small>'+(type==='p'?'Working muscle':'Also helping')+'</small><div class="related">'+rows+'</div>'
  }
  return html
 }
@@ -453,24 +436,21 @@ let found=lifts.map((e,i)=>i).filter(i=>searchKeys[i].some(k=>k.includes(q))).so
 $('#matches').innerHTML=found.map(i=>'<button data-open="'+i+'">'+lifts[i].name+'<small>'+namesFor(lifts[i].p)+'</small></button>').join('')||'Try a movement like “squat” or a muscle like “glutes”.'
 }
 $('#lift').onchange=e=>loadLift(+e.target.value)
-$('#vs').onchange=e=>{let k=+e.target.dataset.slot,i=+e.target.value,j=comparison.indexOf(i);if(j>=0)comparison[j]=comparison[k];comparison[k]=i;loadLift(i)}
 $('aside').onclick=e=>{
  const button=e.target.closest('button');if(!button)return
  const d=button.dataset
- if(d.vessel){vKey=d.vessel;showTab(4);follow=true;update();topPanel();return}
- if(d.trace!=null){last=+d.trace;showTab(2);nerveOn=false;arteries=veins=true;focusBody(last);update();topPanel();return}
- if(d.tab==='4'&&tab!==4)vKey=muscleFeed(last,veins&&!arteries?'V':'A')[0]
- if(d.wire){nerveKey=d.wire;netAll=false;showTab(3);follow=true;update();topPanel();return}
- if(d.mus!=null){let fromVessel=tab===4;last=+d.mus;showTab(2);if(fromVessel){nerveOn=false;arteries=veins=true;focusBody(last);update()}topPanel();return}
+ if(d.iso!=null){isolate(d.iso);return}
+ if(d.vessel){vKey=d.vessel;showTab(3);follow=true;update();topPanel();return}
+ if(d.trace!=null){last=+d.trace;showTab(1);nerveOn=false;arteries=veins=true;focusBody(last);update();topPanel();return}
+ if(d.tab==='3'&&tab!==3)vKey=muscleFeed(last,veins&&!arteries?'V':'A')[0]
+ if(d.wire){nerveKey=d.wire;netAll=false;showTab(2);follow=true;update();topPanel();return}
+ if(d.mus!=null){let fromVessel=tab===3;last=+d.mus;showTab(1);if(fromVessel){nerveOn=false;arteries=veins=true;focusBody(last);update()}topPanel();return}
  if(d.recall){recall=!recall;$('#info').innerHTML=card(sel);return}
- if(d.tab==='3'&&tab===2)nerveKey=supply(last)[0]
- if(d.region!=null){clearSearch();current=+d.region;last=lifts[current].p[0];manual=false;mode=0;showTab(tab===2?2:0);topPanel()}
- if(d.tab!=null){if(+d.tab===1)suggest();showTab(+d.tab);topPanel()}
+ if(d.tab==='2'&&tab===1)nerveKey=supply(last)[0]
+ if(d.region!=null){clearSearch();current=+d.region;last=lifts[current].p[0];manual=false;mode=0;showTab(tab===1?1:0);topPanel()}
+ if(d.tab!=null){showTab(+d.tab);topPanel()}
  if(d.open!=null){current=+d.open;showTab(0);topPanel()}
  if(d.show!=null){sel=last=+d.show;mode=1;home(data[sel][1]);focusBody(sel);update()}
- if(d.view!=null){if(current===+d.view){showTab(0);topPanel()}else loadLift(+d.view)}
- if(d.compare!=null){suggest();showTab(1);topPanel()}
- if(d.preset){comparison=d.preset.split(',').map(Number);loadLift(comparison[0])}
 }
 
 const rad=pi/180,cs=a=>Math.cos(rad*a),sn=a=>Math.sin(rad*a),clamp=x=>Math.max(0,Math.min(1,x))
@@ -776,13 +756,12 @@ function restart(){pause();phase=0;follow=false;cacheView=null;hot=false;highlig
 const motionLabels=`Curl up|Curl up the pad|Lift with both palms|Curl thumbs up|Curl across chest|Curl palms down|Curl beside torso|Curl on supported arm|Curl below shoulders|Curl the angled bar|Curl the bar|Curl against cable|Curl from behind|Curl palms up|Press down|Extend overhead|Straighten elbows|Reach back|Press up|Lower chest|Press up|Flex wrists|Extend wrists|Turn palm down|Turn palm up|Step|Close fingers|Raise sideways|Raise forward|Open arms|Press overhead|Pull up|Pull up|Row to ribs|Press up|Press up|Bring hands together|Lower chest|Bring hands together|Reach through shoulders|Pull to chest|Row to ribs|Row toward bench|Sweep arms down|Pull and rotate out|Raise shoulders|Rotate outward|Turn head|Reach into Y|Hold trunk steady|Hold hips up|Press hands forward|Curl ribs up|Curl pelvis up|Lift knees|Extend opposite limbs|Reach long|Chop across|Step|Extend trunk|Sit down and back|Descend upright|Lower with weight close|Bend knees|Straighten knees|Lower into split stance|Step back|Step forward|Step up|Shift sideways|Hinge to floor|Push hips back|Bend hips and knees|Reach back with one leg|Extend hips|Lift hips|Bend knees|Bend knees|Extend hip|Raise top leg|Step sideways|Draw knees together|Lift knee|Raise heels|Raise heels|Lift toes|Raise heel`.split('|')
 const lowering=[19,37,60,61,62,63,65,66,67,69,70,71,72,73]
 function roles(i,t){
-let first=t<.5,hold=is(i,49,50),out=lowering.includes(i)!==first,primary=lifts[i].p,assist=lifts[i].a,action=first?motionLabels[i]:'Controlled return'
-let task=out?'Drive':'Control'
+let first=t<.5,hold=is(i,49,50),primary=lifts[i].p,assist=lifts[i].a,action=first?motionLabels[i]:'Controlled return'
 if(lowering.includes(i)&&!first)action=i===63?'Press away':i===69?'Push back to center':'Stand tall'
-if(is(i,25,58,80)){action=t<.5?'Step and stabilize':'Transfer weight';task='Steady the load'}
-if(is(i,51,55,56)){task='Brace';if(!first)action='Return without twisting'}
-if(i===47){action=t<.25?'Turn left':t<.75?'Turn right':'Return to center';task='Turn'}
-if(i===13){if(t>.39&&t<.52){action='Turn palms down';task='Rotate';primary=[5];assist=[1,2,4,9,11]}else if(t>=.52){action='Lower palms down';primary=[2,4];assist=[1,9,11]}}
+if(is(i,25,58,80)){action=t<.5?'Step and stabilize':'Transfer weight'}
+if(is(i,51,55,56)){if(!first)action='Return without twisting'}
+if(i===47){action=t<.25?'Turn left':t<.75?'Turn right':'Return to center'}
+if(i===13){if(t>.39&&t<.52){action='Turn palms down';primary=[5];assist=[1,2,4,9,11]}else if(t>=.52){action='Lower palms down';primary=[2,4];assist=[1,9,11]}}
 if(i===44&&t>.32&&t<.68){action=first?'Rotate outward':'Ease out of rotation';primary=[29,44,0];assist=[53,54,16,1,2]}
 if(i===70||i===72){if(t<.2||t>.8){primary=i===70?[21,25]:[21,23];assist=[24,17,14,8]}}
 if(i===30&&t>.32&&t<.68){primary=[3,0];assist=[13,52,54,18,43];action=first?'Finish overhead':'Lower with control'}
@@ -790,21 +769,15 @@ if(i===54&&t>.32&&t<.68){action=first?'Curl pelvis':'Uncurl pelvis';primary=[18]
 if(i===68&&!first)action='Step down slowly'
 if(i===80)action=t<.5?'Step out':'Bring feet closer'
 if(i===21||i===22||i===26)action=first?motionLabels[i]:'Open under control'
-if(i===47)task='Turn'
 if(i===39){primary=[13];assist=[12,3,18]}
-if(hold){action='Hold · breathe';task='Stabilize'}
-return {action,task,primary,assist}
+if(hold){action='Hold · breathe'}
+return {action,primary,assist}
 }
 function phaseText(){
 let r=roles(current,phase),label=r.action
 if(is(current,49,50))label+=' · '+(phase*10).toFixed(1)+' s'
-let ecc=r.task==='Control'
 $('#phase').textContent=label
-$('#keyRole').textContent=r.task
-$('#swatch').style.background=ecc?'#d95e29':'#ed9623'
-$('#effort').style.background=ecc?'#ffe0d2':'#ffedca'
-$('#effort').textContent=r.task+' · '+namesFor(r.primary)
-$('#support').textContent=r.assist.length?'Support · '+namesFor(r.assist):'Other stabilizers omitted'
+powerPanel()
 seek.value=Math.round(phase*1000)
 return r
 }
@@ -813,15 +786,6 @@ seek.oninput=()=>{pause();phase=+seek.value/1000;movingFrame()}
 $('#speed').onclick=()=>{speed=speed===1?.5:speed===.5?.25:1;$('#speed').textContent=speed+'×'}
 $('#rew').onclick=()=>{pause();phase=0;request()}
 $('#mid').onclick=()=>{pause();phase=.5;request()}
-function rod(a,b,r,color){
-let d=unit(sub(b,a)),[x,,z]=frame(d),V=[],F=[]
-for(let i=0;i<12;i++){
-let u=add(mul(x,r*cs(30*i)),z,r*sn(30*i))
-V.push([...add(a,u),1,0],[...add(b,u),1,0])
-let j=i*2,k=(j+2)%24;F.push(j,j+1,k,k,j+1,k+1)
-if(i>1)F.push(0,j-2,j,1,j+1,j-1)}
-return {id:-20,V,F,col:[[56,75,85],[40,64,77],[45,132,138],[107,134,145]][color]}
-}
 for(let mesh of bodyMeshes){
 for(let v of mesh.V)v.bind=bind(mesh,v)
 }
@@ -840,7 +804,7 @@ return [u*d+(n[0]*x+n[1]*y+n[2]*z+n[3])*k,w*d+(n[4]*x+n[5]*y+n[6]*z+n[7])*k,l*d+
 }
 
 const med=[["ax", "C5\u2013C6", "Scapulohumeral \u00b7 superficial", "Anterior fibers arise from the lateral third of the clavicle, middle fibers from the acromion and posterior fibers from the lower lip of the scapular spine.", "Deltoid tuberosity on the lateral humeral shaft.", "Posterior circumflex humeral and deltoid branch of thoracoacromial artery.", "Middle fibers abduct the glenohumeral joint. Anterior fibers flex and internally rotate. Posterior fibers extend and externally rotate. The cuff centers the humeral head against the upward pull.", "Resist abduction around 60\u201390\u00b0 and palpate the middle deltoid. Compare shoulder contours and sensation over the lateral shoulder.", "The axillary nerve runs deep to the muscle around the surgical neck. Loss of shoulder contour after dislocation raises concern for axillary injury. Pain can also inhibit movement."], ["mc", "C5\u2013C6", "Arm \u00b7 anterior, superficial", "Long head arises from the supraglenoid tubercle and superior labrum. Short head shares the coracoid tip with coracobrachialis.", "Radial tuberosity and bicipital aponeurosis into deep forearm fascia.", "Muscular branches of brachial artery.", "Supinates the forearm particularly effectively with the elbow flexed. Assists elbow flexion and contributes to shoulder flexion. Rotation of the radius changes its leverage.", "With elbow flexed 90\u00b0, resist supination, then resist elbow flexion with the palm up. The biceps reflex checks C5\u2013C6, predominantly C5.", "The long tendon is intracapsular but extrasynovial before entering the intertubercular groove. Proximal rupture can give a distal bulge. Distal rupture particularly impairs loaded supination."], ["mc ra", "C5\u2013C6, variable radial contribution to lateral fibers", "Arm \u00b7 anterior, deep to biceps", "Distal half of the anterior humeral shaft and adjoining intermuscular septa.", "Ulnar tuberosity and anterior coronoid process.", "Brachial and radial recurrent arteries.", "Flexes the elbow in all forearm positions. Its attachment to the ulna makes its action relatively independent of pronation.", "Resist elbow flexion with the forearm pronated to reduce biceps leverage. Brachioradialis still assists.", "Forms much of the cubital fossa floor. A small radial branch may preserve some lateral fibers after musculocutaneous injury."], ["ra", "C6\u2013C8, chiefly C7", "Arm \u00b7 posterior", "Long head from infraglenoid tubercle. Lateral head from posterior humerus above the radial groove. Medial head from posterior humerus below it.", "Common tendon on the olecranon with expansions into forearm fascia.", "Profunda brachii and superior ulnar collateral arteries.", "All heads extend the elbow. Only the long head crosses the shoulder, assisting extension and adduction of the arm.", "Support the arm and resist elbow extension. The triceps reflex mainly assesses C7 through the radial nerve.", "The radial nerve and profunda brachii cross the humerus between the lateral and medial heads. A radial groove lesion often spares most elbow extension."], ["ra", "C5\u2013C6, especially C6", "Forearm \u00b7 lateral mobile wad", "Proximal two thirds of the lateral supracondylar ridge and adjacent septum.", "Lateral distal radius just proximal to the styloid.", "Radial recurrent and radial arteries.", "Flexes the elbow efficiently in neutral rotation. Can return the forearm toward neutral from either extreme.", "Resist flexion with the thumb upward. Palpate the lateral forearm. The brachioradialis reflex is predominantly C6.", "Forms the lateral cubital fossa border. The superficial radial nerve runs deep to it distally. It is usually spared in isolated posterior interosseous lesions."], ["me", "C6\u2013C7", "Forearm \u00b7 superficial anterior", "Humeral head from medial epicondyle and common flexor origin. Ulnar head from medial coronoid process.", "Middle third of lateral radius.", "Ulnar and anterior ulnar recurrent arteries.", "Pronates the radius across the ulna and weakly flexes the elbow. Pronator quadratus also pronates.", "With elbow bent and forearm supinated, resist pronation while stabilizing the humerus against internal rotation.", "The median nerve usually passes between the two heads. Proximal median compression may involve sensation over the thenar eminence, unlike classic carpal tunnel compression."], ["me", "C6\u2013C7", "Forearm \u00b7 superficial anterior", "Medial epicondyle via common flexor tendon.", "Palmar base of metacarpal II, often with a slip to III.", "Radial and ulnar muscular branches.", "Flexes and radially deviates the wrist. Coactivation with flexor carpi ulnaris balances the sideways pull.", "Resist wrist flexion toward the thumb with the fingers relaxed. The tendon is immediately medial to the radial artery at the wrist.", "Its tendon has a separate fibro-osseous tunnel at the trapezium. It lies outside the carpal tunnel proper."], ["ul", "C8\u2013T1, sometimes C7", "Forearm \u00b7 superficial anterior", "Medial epicondyle, olecranon and proximal posterior ulnar border.", "Pisiform, then through pisohamate and pisometacarpal ligaments to hamate hook and metacarpal V.", "Ulnar artery.", "Flexes and ulnarly deviates the wrist. Extensor carpi ulnaris helps deviate without flexion.", "Resist flexion toward the little finger and palpate the tendon just proximal to the pisiform.", "The ulnar nerve passes between its heads. Weakness suggests injury proximal to the wrist because Guyon canal lesions spare forearm motor branches."], ["me", "C7\u2013T1, chiefly C8", "Forearm \u00b7 intermediate anterior", "Humeroulnar head from medial epicondyle, ulnar collateral ligament and coronoid. Radial head from anterior radius.", "Each tendon divides around the deep flexor tendon and attaches to both sides of the middle phalanx of digits II\u2013V.", "Ulnar and radial muscular branches.", "Flexes proximal interphalangeal joints. Also assists knuckle and wrist flexion. The deep flexor alone crosses the distal finger joint.", "Hold the other fingers extended and ask for isolated bending at the target proximal interphalangeal joint. The little finger may have a variant tendon.", "Four tendons pass through the carpal tunnel. The motor branches arise proximally, so tunnel compression can impair thumb function while preserving this muscle."], ["ra", "C6\u2013C7", "Forearm \u00b7 lateral mobile wad", "Distal third of lateral supracondylar ridge and lateral septum.", "Dorsal base of metacarpal II.", "Radial and radial recurrent arteries.", "Extends and radially deviates the wrist. Stabilizes it against finger-flexor pull during grip.", "Resist wrist extension toward the thumb. Extensor carpi radialis brevis shares this action.", "The tendon runs in dorsal compartment 2. Motor supply arises before the posterior interosseous nerve, explaining preserved radial wrist extension in a distal lesion."], ["pin", "C7\u2013C8", "Forearm \u00b7 superficial posterior", "Common extensor origin on lateral epicondyle.", "Dorsal expansions of digits II\u2013V. Central slips reach middle phalanges and lateral bands reach distal phalanges.", "Posterior interosseous and interosseous recurrent arteries.", "Extends the metacarpophalangeal joints. Works with lumbricals and interossei to straighten the interphalangeal joints.", "Stabilize the wrist and resist extension of the proximal phalanges. Watch for passive motion from wrist flexion.", "Tendons share dorsal compartment 4 and communicate through juncturae tendinum. These connections can mask a single tendon injury."], ["pin", "C7\u2013C8", "Forearm \u00b7 superficial posterior", "Lateral epicondyle via common extensor tendon and posterior border of ulna.", "Ulnar aspect of base of metacarpal V.", "Posterior interosseous and ulnar branches.", "Extends and ulnarly deviates the wrist. Its tendon also contributes to dynamic stability at the ulnar wrist.", "Resist extension toward the little finger with forearm pronated. Palpate behind the distal ulna.", "The tendon lies in dorsal compartment 6 in an ulnar groove. A disrupted subsheath can allow painful snapping with forearm rotation."], ["lp mp", "C5\u2013T1 across both pectoral nerves", "Anterior thoracic wall \u00b7 superficial", "Medial clavicle, sternum, upper costal cartilages and external oblique aponeurosis.", "Lateral lip of the intertubercular sulcus of the humerus through a layered tendon.", "Pectoral, clavicular and deltoid branches of the thoracoacromial trunk, lateral thoracic artery and internal thoracic perforators.", "Adducts and internally rotates the humerus. Clavicular fibers flex it. Sternocostal fibers extend it from a flexed position.", "Resist horizontal adduction with the shoulder elevated. Compare the anterior axillary folds and vary arm angle to bias different fibers.", "Forms the anterior axillary fold. A tear during loaded eccentric pressing can flatten the fold and weaken adduction and internal rotation."], ["lt", "C5\u2013C7", "Thoracic wall \u00b7 deep to scapula", "Outer surfaces of ribs 1\u20138 or 9 by separate slips.", "Costal surface of medial scapular border, especially inferior angle.", "Lateral thoracic, superior thoracic and thoracodorsal branches.", "Protracts and holds the scapula against the thorax. Inferior slips cooperate with trapezius in upward rotation for overhead movement.", "Observe the medial scapular borders during a gentle wall press and forward reach. Compare active overhead elevation.", "Long thoracic nerve injury may produce medial winging, particularly on a forward press. Trapezius weakness produces a different pattern."], ["td", "C6\u2013C8", "Back \u00b7 superficial extrinsic", "Lower thoracic spines, thoracolumbar fascia, posterior iliac crest and lower three or four ribs. A scapular slip is variable.", "Floor of the intertubercular sulcus between the pectoralis major and teres major attachments.", "Thoracodorsal artery with segmental perforators.", "Extends, adducts and internally rotates the humerus. With the hands fixed, it helps lift the trunk during climbing.", "Resist pulling the elevated arm down and back. Palpate the posterior axillary fold, also formed by teres major.", "Thoracodorsal injury during axillary surgery may weaken pulling and climbing. The vascular pedicle is important in flap reconstruction."], ["xi", "CN XI motor, C3\u2013C4 sensory with variable motor input", "Back \u00b7 superficial extrinsic", "Medial superior nuchal line, external occipital protuberance, nuchal ligament and C7\u2013T12 spinous processes.", "Lateral clavicle, acromion and scapular spine.", "Superficial transverse cervical and dorsal scapular branches.", "Upper fibers elevate, middle fibers retract and lower fibers depress the scapula. Upper and lower fibers cooperate with serratus anterior in upward rotation.", "Compare resisted shrug, retraction and diagonal arm elevation. Inspect shoulder height and the scapular border.", "Accessory injury in the posterior triangle can cause shoulder droop and lateral winging, often accentuated during abduction. Sternocleidomastoid can remain functional."], ["ds", "Mainly C5, variable C4", "Back \u00b7 deep to trapezius", "Minor arises from lower nuchal ligament and C7\u2013T1 spines. Major arises from T2\u2013T5 spines.", "Minor reaches the root of the scapular spine. Major runs down the medial border toward the inferior angle.", "Dorsal scapular artery.", "Retract and downwardly rotate the scapula while fixing its medial border to the thorax.", "Hand on lower back, draw the elbow backward against resistance. Palpate between the medial scapular border and spine.", "Dorsal scapular neuropathy can weaken retraction. Middle trapezius can compensate, making an isolated deficit subtle."], ["dr", "Segmental posterior rami at corresponding vertebral levels", "Back \u00b7 intrinsic longitudinal columns", "Broad common tendon from posterior iliac crest, sacrum, sacroiliac ligaments and lumbar spinous processes.", "Iliocostalis reaches ribs and cervical transverse processes. Longissimus reaches transverse processes, ribs and mastoid. Spinalis joins spinous processes.", "Dorsal branches of posterior intercostal, subcostal and lumbar arteries, plus cervical branches.", "Bilateral action extends the spine and checks forward flexion eccentrically. Unilateral action produces ipsilateral side bending.", "Observe controlled trunk extension with the pelvis stabilized. Distinguish spinal movement from gluteal and hamstring-driven hip extension.", "The columns lie within thoracolumbar fascia. Segmental innervation explains why a single peripheral limb nerve lesion does not denervate the paraspinal muscles."], ["ta sc", "T7\u2013T12, variable T6 contribution", "Anterior abdominal wall \u00b7 rectus sheath", "Pubic crest and pubic symphysis.", "Xiphoid process and cartilages of ribs 5\u20137.", "Superior and inferior epigastric arteries with segmental branches.", "Flexes the trunk, posteriorly tilts the pelvis and resists lumbar extension. Tendinous intersections divide the visible segments.", "Observe a small trunk curl with knees bent and the pelvis supported. Note symmetry of contraction and the umbilicus.", "Below the arcuate line the posterior aponeurotic sheath is absent. Inferior epigastric bleeding can therefore spread more freely behind the muscle."], ["ta sc l1", "T7\u2013T12, plus L1 to the internal layer", "Abdominal wall \u00b7 anterolateral layers", "External layer from ribs 5\u201312. Internal layer from thoracolumbar fascia, iliac crest and inguinal ligament.", "Both reach the linea alba and pubic region. External fibers also reach the iliac crest, internal fibers reach lower ribs.", "Lower posterior intercostal, subcostal and deep circumflex iliac branches.", "A right external and left internal oblique rotate the trunk left. Same-side pairs bend laterally. Both sides compress abdominal contents.", "With the pelvis fixed, compare diagonal trunk curls. Moving the right shoulder toward the left knee recruits right external and left internal obliques.", "Segmental nerves run between internal oblique and transversus abdominis. A localized injury can cause a bulge from denervation without a fascial defect."], ["lr fe", "Psoas major L1\u2013L3, iliacus chiefly L2\u2013L3", "Posterior abdominal wall \u00b7 anterior hip", "Psoas major from T12\u2013L5 vertebral bodies and discs and lumbar transverse processes. Iliacus from iliac fossa and adjacent sacrum.", "Lesser trochanter via the iliopsoas tendon. Some iliacus fibers attach just distal to it.", "Lumbar, iliolumbar and medial circumflex femoral branches.", "Flexes the thigh and stabilizes the anterior hip. With the femur fixed, psoas can influence the lumbar spine.", "Resist seated hip flexion above 90\u00b0 while keeping the trunk upright. Compare sides and watch for backward lean.", "The lumbar plexus forms within psoas. Bleeding in the iliacus compartment can compress the femoral nerve and weaken knee extension."], ["ig", "L5\u2013S2", "Gluteal region \u00b7 superficial", "Ilium behind posterior gluteal line, dorsal sacrum and coccyx, sacrotuberous ligament and adjacent fascia.", "Most superficial fibers enter the iliotibial tract. Deep inferior fibers reach the gluteal tuberosity.", "Inferior and superior gluteal arteries.", "Powerfully extends and externally rotates the hip, particularly when rising from flexion. Its upper fibers also assist abduction.", "Resist prone hip extension with knee bent to reduce the mechanical contribution of hamstrings. Prevent lumbar arching.", "The sciatic nerve lies deep to the muscle. Inferior gluteal injury can produce a backward trunk lean during early stance to reduce the external hip flexion moment."], ["sg", "L4\u2013S1, particularly L5", "Gluteal region \u00b7 intermediate", "Outer ilium between anterior and posterior gluteal lines.", "Lateral facet of the greater trochanter.", "Superior gluteal artery.", "Abducts the hip and controls frontal-plane pelvic motion. Anterior fibers assist internal rotation. Posterior fibers help extend the hip.", "Resist side-lying abduction with the pelvis stabilized. In supported single-leg stance, observe the opposite iliac crest.", "Pelvic drop opposite the stance limb suggests deficient stance-side abductor function. Pain, tendon injury or altered mechanics can mimic a nerve lesion."], ["ob si fe", "Obturator L2\u2013L4, femoral L2\u2013L3 to pectineus, tibial division commonly L4 to hamstring part of magnus", "Thigh \u00b7 medial compartment", "Longus and brevis arise from pubis. Magnus spans the ischiopubic ramus and ischial tuberosity. Gracilis starts on the pubis and pectineus on its superior ramus.", "Pectineal line, linea aspera and medial supracondylar line. Hamstring part of magnus reaches the adductor tubercle. Gracilis reaches the pes anserinus.", "Obturator, medial circumflex femoral and perforating profunda femoris branches.", "Adduct the thigh. The hamstring part of magnus extends the hip, while gracilis also flexes the knee. Pectineus is usually femoral innervated.", "Resist hip adduction while stabilizing the pelvis. Test knee extension as a comparison when considering an upper lumbar plexus lesion.", "Femoral vessels pass through the adductor hiatus in magnus to become popliteal vessels. The saphenous nerve leaves the canal before the hiatus."], ["fe", "L2\u2013L4, chiefly L3\u2013L4", "Thigh \u00b7 anterior compartment", "Rectus femoris arises from the pelvis. The three vasti arise from different surfaces of the femur.", "Quadriceps tendon to patella, then patellar ligament to tibial tuberosity. Retinacular expansions reinforce the joint.", "Lateral circumflex femoral, profunda femoris and genicular branches.", "All four extend the knee. Only rectus femoris crosses the hip and assists hip flexion. The patella increases the extensor moment arm.", "Resist seated knee extension. The patellar reflex tests the femoral nerve and L2\u2013L4, especially L4.", "Failure of active extension can reflect nerve injury or extensor mechanism rupture. Preserved hip adduction can help distinguish femoral neuropathy from a broader L2\u2013L4 lesion."], ["si", "L5\u2013S2, chiefly S1\u2013S2", "Thigh \u00b7 posterior compartment", "Semitendinosus, semimembranosus and long head of biceps femoris arise from the ischial tuberosity. Short head arises from femur.", "Biceps reaches fibular head. Semitendinosus reaches pes anserinus and semimembranosus reaches posteromedial tibia.", "Perforators of profunda femoris and proximal inferior gluteal branches.", "All bend the knee. All except the short head extend the hip. Medial hamstrings rotate the flexed leg inward, biceps outward.", "Resist prone knee flexion. Bias medial tendons by rotating the leg inward and lateral tendon by rotating outward.", "Tibial division supplies all except the short head, supplied by the common fibular division. Proximal avulsions lie near the sciatic nerve."], ["ti", "S1\u2013S2, mainly S1", "Leg \u00b7 superficial posterior", "Two heads arise from the posterior femur adjacent to the medial and lateral condyles.", "Posterior calcaneus via the calcaneal tendon shared with soleus.", "Medial and lateral sural branches of the popliteal artery.", "Plantarflexes the ankle and assists knee flexion. Length across both joints affects force production during push-off.", "Observe heel rise with knees extended and a stable support. The calcaneal reflex checks the tibial nerve, predominantly S1.", "The two heads border the lower popliteal fossa. A sudden calf injury may involve the medial myotendinous junction, but pain alone cannot distinguish a tear from vascular causes."], ["ti", "S1\u2013S2", "Leg \u00b7 superficial posterior, deep to gastrocnemius", "Posterior fibular head and proximal shaft, soleal line and medial tibial border, joined by a tendinous arch.", "Posterior calcaneus via calcaneal tendon.", "Posterior tibial and fibular arteries.", "Plantarflexes regardless of knee angle and controls forward tibial progression in stance. It does not cross the knee.", "Compare plantarflexion with knee bent and straight. Flexing the knee shortens gastrocnemius and relatively biases soleus.", "The tibial nerve and posterior tibial vessels pass deep to the soleal arch. The soleal venous sinuses participate in the calf muscle pump."], ["df", "L4\u2013L5, often predominantly L4", "Leg \u00b7 anterior", "Lateral tibial condyle, proximal lateral tibial surface and interosseous membrane.", "Medial cuneiform and plantar medial base of metatarsal I.", "Anterior tibial artery.", "Dorsiflexes and inverts the foot. Controls the descent of the forefoot after heel strike and helps clear the toes in swing.", "Resist dorsiflexion with inversion and palpate the most medial tendon at the front of the ankle. Avoid substituting toe extension.", "Anterior compartment dysfunction can cause foot slap. Common fibular neuropathy often spares tibialis posterior, so inversion may persist despite foot drop."], ["ss", "C5\u2013C6", "Rotator cuff \u00b7 posterior scapula", "Infraspinous fossa and overlying fascia.", "Middle facet of greater tubercle and glenohumeral capsule.", "Suprascapular and circumflex scapular arteries.", "Externally rotates the humerus and compresses its head into the glenoid as part of the cuff force couple.", "With elbows at the sides and bent 90\u00b0, resist external rotation. Inspect the infraspinous fossae for asymmetry.", "A spinoglenoid notch lesion may denervate infraspinatus alone. More proximal injury near the suprascapular notch can also affect supraspinatus."], ["xi", "CN XI motor, C2\u2013C3 chiefly proprioceptive", "Neck \u00b7 superficial, separates anterior and posterior triangles", "Sternal head from anterior manubrium and clavicular head from superior medial clavicle.", "Mastoid process and lateral half of the superior nuchal line.", "Occipital, superior thyroid and suprascapular branches.", "Unilateral action turns the face away and tilts the head toward the active side. Bilateral action flexes the lower cervical spine with upper cervical extension.", "Ask the subject to turn gently against light resistance. Turning left tests the right muscle. Compare with shoulder elevation.", "A distal accessory lesion in the posterior triangle may spare this muscle. Shortening tilts the head toward the involved side and turns the chin away."], ["fe", "L2\u2013L4, chiefly L3\u2013L4", "Quadriceps \u00b7 superficial central", "Straight head from anterior inferior iliac spine. Reflected head from the groove above the acetabular rim and adjacent capsule.", "Superficial layer of quadriceps tendon to patellar base, with force transmitted to tibial tuberosity.", "Descending branch of lateral circumflex femoral artery.", "Extends the knee and flexes the hip. Combined hip flexion and knee extension shorten it across both joints, reducing its active force potential.", "Compare knee extension strength in different hip positions. During passive prone knee flexion, early hip flexion suggests limited rectus femoris length.", "Its two-joint course predisposes it to strain during kicking and sprinting. The straight head can avulse the anterior inferior iliac spine in adolescents."], ["fe", "L2\u2013L4, chiefly L3\u2013L4", "Quadriceps \u00b7 lateral", "Greater trochanter, gluteal tuberosity, lateral lip of linea aspera and lateral intermuscular septum.", "Lateral quadriceps tendon, lateral patellar margin and lateral retinaculum.", "Lateral circumflex femoral and profunda perforators.", "Extends the knee and contributes a lateral component to patellar tracking.", "Palpate the lateral muscle belly during resisted knee extension. No routine manual test completely separates it from the other vasti.", "Its fascial plane with vastus intermedius carries descending vessels and motor branches. Patellar tracking depends on bone shape and soft tissues as well as muscle forces."], ["fe", "L2\u2013L4, chiefly L3\u2013L4", "Quadriceps \u00b7 medial", "Distal intertrochanteric line, medial lip of linea aspera and medial supracondylar line.", "Medial quadriceps tendon, medial patellar margin and medial retinaculum.", "Femoral, profunda femoris and descending genicular branches.", "Extends the knee. Distal oblique fibers contribute to medial restraint of the patella.", "Observe the medial contour during knee extension. Terminal extension does not selectively test the oblique fibers.", "Forms the anterolateral wall of the adductor canal. Its nerve travels close to the canal and supplies articular branches to the knee."], ["fe", "L2\u2013L4, chiefly L3\u2013L4", "Quadriceps \u00b7 deep central", "Proximal two thirds of the anterior and lateral femoral shaft.", "Deep quadriceps tendon to patellar base and indirectly the tibial tuberosity.", "Lateral circumflex femoral and profunda perforating branches.", "Extends the knee independent of hip position because it lies entirely on the femur.", "Assess the quadriceps as a unit. This deep belly cannot be reliably palpated through rectus femoris.", "Articularis genus lies deep and distal to it and retracts the suprapatellar synovial membrane during extension."], ["si", "L5\u2013S2, chiefly S1\u2013S2", "Hamstrings \u00b7 lateral", "Long head from ischial tuberosity with semitendinosus. Short head from lateral lip of linea aspera and lateral supracondylar line.", "Mainly lateral fibular head, with expansions toward the lateral tibial condyle.", "Profunda femoris perforators and inferior gluteal branches.", "Both heads flex the knee and externally rotate the flexed leg. The long head also extends the hip.", "Resist flexion with the leg externally rotated. Palpate the lateral tendon above the fibular head.", "Long head receives the tibial division, short head the common fibular division. A lesion at the fibular neck occurs distal to the short-head branch and should spare it."], ["si", "L5\u2013S2, chiefly S1\u2013S2", "Hamstrings \u00b7 superficial medial", "Inferomedial ischial tuberosity through a common proximal tendon with the long head of biceps.", "Proximal anteromedial tibia via pes anserinus, posterior to sartorius and gracilis tendons.", "Perforators of profunda femoris and proximal inferior gluteal branches.", "Extends the hip and flexes the knee. Internally rotates the leg when the knee is bent.", "Resist knee flexion with inward rotation and palpate the cord-like medial tendon.", "Its long distal tendon can serve as an anterior cruciate ligament graft. The pes anserine bursa lies between these tendons and proximal medial tibia."], ["si", "L5\u2013S2, chiefly S1\u2013S2", "Hamstrings \u00b7 deep medial", "Superolateral facet of ischial tuberosity through a broad proximal tendon.", "Posterior medial tibial condyle with expansions including the oblique popliteal ligament.", "Perforators of profunda femoris and proximal inferior gluteal branches.", "Flexes the knee, extends the hip and internally rotates the flexed leg. Its expansions reinforce the posterior capsule.", "Resist flexion with inward tibial rotation. Its broad insertion is deeper than the semitendinosus tendon.", "A popliteal cyst commonly expands the bursa between semimembranosus and the medial gastrocnemius head."], ["ti", "S1\u2013S2, mainly S1", "Gastrocnemius \u00b7 medial", "Popliteal surface of femur above the medial condyle and adjacent capsule.", "Posterior calcaneus via the calcaneal tendon shared with soleus.", "Medial sural branch of popliteal artery.", "Plantarflexes with soleus and assists knee flexion. Peak tension changes with both knee and ankle angles.", "Observe the medial belly in a straight-knee heel raise. Both heads contract together.", "The medial head often extends farther distally. Its junction with the soleus aponeurosis is a common site of a sudden calf strain."], ["ti", "S1\u2013S2, mainly S1", "Gastrocnemius \u00b7 lateral", "Lateral aspect of the lateral femoral condyle and adjacent capsule.", "Posterior calcaneus via the calcaneal tendon shared with soleus.", "Lateral sural branch of popliteal artery.", "Contributes to push-off and knee flexion alongside the medial head.", "Compare calf symmetry on supported heel rise. Foot rotation is not a reliable isolated test of either head.", "A fabella, a normal sesamoid variant, can occur in this proximal tendon beside the posterolateral knee."], ["ta sc", "T7\u2013T12", "Abdominal wall \u00b7 superficial lateral", "External surfaces of ribs 5\u201312, interdigitating with serratus anterior and latissimus dorsi.", "Linea alba, pubic tubercle and anterior iliac crest. Inferior aponeurosis forms the inguinal ligament.", "Lower intercostal, subcostal and deep circumflex iliac branches.", "Rotates the trunk contralaterally, side bends ipsilaterally and compresses the abdomen. Fibers run mainly downward and medially.", "Right shoulder toward left hip biases right external oblique with left internal oblique.", "The superficial inguinal ring is an opening in its aponeurosis. The deep ring lies in transversalis fascia."], ["ta sc l1", "T7\u2013T12, plus L1 to the internal layer", "Abdominal wall \u00b7 intermediate lateral", "Thoracolumbar fascia, anterior iliac crest and lateral inguinal ligament.", "Lower borders of ribs 10\u201312, linea alba and pubic region through the conjoint tendon where present.", "Lower posterior intercostal, subcostal and deep circumflex iliac branches.", "Rotates the trunk ipsilaterally and assists flexion and compression. Most upper fibers ascend medially.", "Left shoulder toward right hip recruits right internal oblique with left external oblique.", "The neurovascular plane lies deep to it. Above the arcuate line its aponeurosis usually splits around rectus abdominis."], ["sg", "L4\u2013S1, particularly L5", "Gluteal region \u00b7 deep", "Outer ilium between anterior and inferior gluteal lines.", "Anterior facet of greater trochanter with fibers to the hip capsule.", "Superior gluteal artery.", "Abducts and internally rotates the hip and stabilizes the femoral head during stance.", "Assess resisted abduction and pelvic stability. These tests recruit gluteus medius as well.", "Superior gluteal vessels and nerve travel between minimus and medius. Both tendons may contribute to greater trochanteric pain."], ["ss", "C5\u2013C6", "Rotator cuff \u00b7 superior", "Supraspinous fossa of the scapula and its fascia.", "Superior facet of the greater tubercle and adjacent joint capsule.", "Suprascapular artery.", "Contributes to abduction from its onset through elevation and compresses the humeral head against the glenoid.", "Compare resisted elevation in the scapular plane with thumbs up. Pain and weakness are separate findings and this maneuver is not tendon-specific.", "The tendon passes beneath the coracoacromial arch. A cuff tear can mimic suprascapular neuropathy. Assess external rotation and muscle bulk too."], ["ax", "C5\u2013C6", "Rotator cuff \u00b7 posterior inferior", "Upper to middle lateral border of scapula on the posterior surface.", "Inferior facet of greater tubercle and posterior joint capsule.", "Circumflex scapular and posterior circumflex humeral arteries.", "Externally rotates and weakly adducts the arm while stabilizing the humeral head.", "External rotation with the upper arm supported in abduction biases teres minor. Infraspinatus still contributes.", "Forms the superior boundary of the quadrangular space posteriorly. Axillary neuropathy may affect both teres minor and deltoid."], ["sub", "C5\u2013C6, variable C7", "Rotator cuff \u00b7 anterior", "Subscapular fossa on the costal surface of the scapula.", "Lesser tubercle of humerus and anterior capsule.", "Subscapular and adjacent axillary branches.", "Internally rotates and adducts the arm and helps resist forward translation of the humeral head.", "During a belly press, observe whether the elbow stays forward and the wrist remains straight. Compensation can obscure weakness.", "Superior fibers help stabilize the long biceps tendon in its pulley. Upper tendon tears can accompany medial displacement of that tendon."], ["sf", "L5\u2013S2, often L5\u2013S1", "Leg \u00b7 lateral compartment", "Fibular head and proximal two thirds of lateral shaft.", "Plantar base of first metatarsal and medial cuneiform after crossing the sole.", "Fibular artery and anterior tibial branches.", "Everts and weakly plantarflexes the foot. Together with tibialis anterior it supports the first ray and transverse arch.", "Resist eversion with slight plantarflexion. Palpate the tendons behind the lateral malleolus. Fibularis brevis also everts.", "The tendon lies posterior to brevis at the lateral malleolus and turns through the cuboid groove. A superficial fibular lesion can weaken eversion without foot drop."], ["fe", "L2\u2013L3", "Thigh \u00b7 superficial anterior", "Anterior superior iliac spine and notch immediately below.", "Proximal medial tibia as the anterior component of pes anserinus.", "Segmental femoral branches including descending genicular and lateral circumflex contributions.", "Flexes, abducts and externally rotates the hip. Flexes the knee and internally rotates the flexed leg.", "Ask for a figure-four motion against gentle resistance. This composite action recruits several synergists.", "Forms the lateral border of the femoral triangle and covers the adductor canal. The saphenous nerve emerges near its posterior border distally."], ["sg", "L4\u2013S1", "Anterolateral hip \u00b7 enclosed by fascia lata", "Anterior superior iliac spine and adjacent outer iliac crest.", "Iliotibial tract continuing to the anterolateral tibial tubercle of Gerdy.", "Superior gluteal and ascending lateral circumflex femoral branches.", "Flexes, abducts and internally rotates the hip. Tensions fascia lata to assist lateral knee stability.", "Resist abduction with the hip slightly flexed and internally rotated. Palpate just behind the anterior superior iliac spine.", "Shares the iliotibial tract with gluteus maximus. Lateral knee symptoms cannot be assigned to this muscle by palpation alone."], ["ta sc l1", "T7\u2013T12, plus L1 to the internal layer", "Abdominal wall \u00b7 deepest flat layer", "Inner surfaces of lower six costal cartilages, thoracolumbar fascia, iliac crest and lateral inguinal ligament.", "Linea alba, pubic crest and pecten pubis via the lower aponeurosis.", "Lower posterior intercostal, subcostal and deep circumflex iliac branches.", "Transverse fibers compress abdominal contents, contribute to intra-abdominal pressure and stabilize the trunk during breathing and limb motion.", "Observe gentle abdominal tension with normal breathing. Surface examination cannot reliably isolate this deep layer.", "The transversus abdominis plane lies between this muscle and internal oblique. Lower thoracic and upper lumbar nerve branches travel in that plane."], ["lp mp", "Predominantly C5\u2013C6 through the lateral pectoral nerve", "Pectoralis major \u00b7 superior", "Anterior surface of medial half of clavicle.", "Lateral lip of humeral intertubercular sulcus through the anterior tendon layer.", "Clavicular, deltoid and acromial branches of the thoracoacromial trunk.", "Flexes the shoulder from extension, horizontally adducts and internally rotates the humerus.", "Resist drawing the upper arm forward and across the chest on an upward diagonal.", "The deltopectoral groove separates these fibers from anterior deltoid and contains the cephalic vein. Pectoral nerve contributions overlap."], ["lp mp", "Predominantly C7\u2013T1 with overlapping pectoral branches", "Pectoralis major \u00b7 broad inferior portion", "Anterior sternum, upper costal cartilages and variable contribution from external oblique aponeurosis.", "Lateral lip of the intertubercular sulcus through the layered tendon.", "Pectoral branch of the thoracoacromial trunk and internal thoracic perforators, with a smaller lateral thoracic contribution.", "Horizontally adducts and internally rotates the arm. Extends a flexed humerus toward neutral.", "Resist a downward diagonal pull across the trunk from an elevated arm position.", "Inferior fibers fold into the deeper tendon layer. Tears may involve only part of the muscle, so some pressing strength can remain."], ["xi", "CN XI motor, C3\u2013C4 sensory with variable motor input", "Trapezius \u00b7 descending fibers", "Medial superior nuchal line, external occipital protuberance and nuchal ligament.", "Posterior border of the lateral third of the clavicle.", "Superficial transverse cervical and dorsal scapular branches.", "Elevates the shoulder girdle and helps rotate the scapula upward with lower trapezius and serratus anterior.", "Compare resisted shoulder shrug and palpate the upper fibers. Levator scapulae can partly substitute.", "A weak shrug with a normal head turn favors accessory injury distal to the sternocleidomastoid branch."], ["xi", "CN XI motor, C3\u2013C4 sensory with variable motor input", "Trapezius \u00b7 transverse fibers", "Lower nuchal ligament and upper thoracic spinous processes around C7\u2013T3.", "Medial acromion and upper border of the scapular spine.", "Superficial transverse cervical and dorsal scapular branches.", "Retracts the scapula and opposes excessive forward translation during arm elevation.", "With the arm supported around shoulder height, resist horizontal abduction and observe scapular retraction.", "Rhomboids share retraction but also produce downward rotation. Observe scapular motion rather than judging strength only from hand movement."], ["xi", "CN XI motor, C3\u2013C4 sensory with variable motor input", "Trapezius \u00b7 ascending fibers", "Lower thoracic spinous processes, approximately T4\u2013T12.", "Medial end of the scapular spine near its root.", "Superficial transverse cervical and dorsal scapular branches.", "Depresses the scapula and provides upward rotation and posterior tilt during overhead reaching.", "Observe a supported diagonal Y raise with the thumb up. Check for compensation from shrugging or lumbar extension.", "Upper and lower trapezius pull in different directions but together assist upward rotation. A normal shrug alone does not establish normal lower-fiber control."]],routes=[["ax", "Axillary", "C5\u2013C6", "Posterior cord \u2192 quadrangular space with the posterior circumflex humeral artery \u2192 around the surgical neck of the humerus.", "Skin over the lower deltoid. An anterior shoulder dislocation can affect both abduction strength and this sensory patch.", "5,24,-2 13,32,0 18,39,-2 22,37,-4 26,36,-3 26,39,1"], ["mc", "Musculocutaneous", "C5\u2013C7", "Lateral cord \u2192 through coracobrachialis \u2192 between biceps and brachialis \u2192 lateral cutaneous nerve of the forearm.", "Lateral forearm sensation. A proximal lesion weakens elbow flexion and supination, but brachioradialis can still flex the elbow.", "5,24,-2 13,32,0 18,39,2 22,43,3 25,49,3 28,56,3 31,60,2 34,71,2"], ["ra", "Radial", "C5\u2013T1", "Posterior cord \u2192 triangular interval \u2192 radial groove with profunda brachii \u2192 through the lateral intermuscular septum \u2192 anterior to lateral epicondyle. The superficial branch continues toward the dorsoradial hand.", "Test the first dorsal web space. A midshaft humeral fracture can cause wrist drop with relative preservation of elbow extension.", "5,25,-2 14,34,-1 19,40,-3 23,46,-4 27,49,-3 29,53,0 30,59,2 32,64,2 35,77,1 36,84,-1 38,92,-1"], ["pin", "Posterior interosseous", "C7\u2013C8", "The deep radial branch traverses supinator near the radial neck and continues into the posterior forearm as the posterior interosseous nerve.", "No cutaneous field. Finger extension can fail while the wrist still extends with radial deviation.", "30,59,2 31,63,0 30,66,-3 30,72,-3 32,80,-2 33,84,-1"], ["me", "Median", "C6\u2013T1, sometimes C5", "Lateral and medial cords \u2192 beside brachial artery \u2192 medial to it at the elbow \u2192 between pronator teres heads \u2192 deep to the superficial finger flexor \u2192 carpal tunnel.", "Palmar lateral three and a half digits and their dorsal tips. The palmar cutaneous branch leaves before the tunnel, so thenar skin sensation can be spared in carpal tunnel syndrome.", "5,25,-2 14,32,1 18,39,1 22,47,1 24,54,2 26,59,2 28,64,2 30,72,2 33,85,2 35,91,2 36,98,2"], ["ul", "Ulnar", "C8\u2013T1, sometimes C7", "Medial cord \u2192 behind medial epicondyle \u2192 between flexor carpi ulnaris heads \u2192 alongside ulnar artery distally \u2192 Guyon canal at wrist.", "Little finger and ulnar half of ring finger. Dorsal ulnar hand sensation may be spared in a wrist lesion because the dorsal branch leaves proximally.", "5,26,-2 13,33,1 18,40,1 21,49,0 23,56,-2 25,59,-2 26,64,1 28,71,1 31,85,1 33,92,1 33,99,1"], ["lp", "Lateral pectoral", "C5\u2013C7", "Lateral cord \u2192 across axillary vessels \u2192 pierces clavipectoral fascia \u2192 deep surface of pectoralis major.", "No cutaneous testing zone. Pectoral nerve communications make isolated deficits difficult to interpret.", "5,24,-2 13,32,1 14,34,6 9,35,9 5,34,9"], ["mp", "Medial pectoral", "C8\u2013T1", "Medial cord \u2192 often pierces pectoralis minor \u2192 deep surface of pectoralis major.", "No cutaneous field. Also supplies pectoralis minor, which is not separately modeled.", "5,27,-2 13,33,1 15,37,5 12,41,7 7,43,9"], ["lt", "Long thoracic", "C5\u2013C7", "Branches from the roots of the brachial plexus descend behind the plexus and run on the superficial surface of serratus anterior.", "No cutaneous field. A chest-wall or axillary procedure can injure this relatively superficial motor nerve.", "5,24,-2 10,28,-3 15,34,-1 17,42,2 16,48,3 15,55,4 13,60,4"], ["td", "Thoracodorsal", "C6\u2013C8", "Posterior cord \u2192 posterior wall of axilla \u2192 accompanies thoracodorsal vessels to the deep surface of latissimus dorsi.", "No cutaneous field. Vulnerable during axillary dissection. Test resisted shoulder adduction and extension together.", "5,25,-2 14,33,-2 16,40,-4 14,47,-7 11,54,-8 8,60,-8"], ["xi", "Spinal accessory \u00b7 CN XI", "Cranial nerve XI", "Spinal rootlets ascend through the foramen magnum, exit the skull via the jugular foramen and supply sternocleidomastoid before crossing the posterior triangle to trapezius.", "No cutaneous field. A posterior-triangle injury can spare head turning but weaken the shoulder shrug. Cervical plexus contributions are not depicted.", "4,15,0 5,19,2 5,22,2 6,24,-2 8,28,-6 10,33,-8 6,40,-9 3,47,-9"], ["ds", "Dorsal scapular", "Usually C5, sometimes C4", "Typically pierces middle scalene and descends deep to levator scapulae along the medial scapular border.", "No standard skin territory. Rhomboid weakness reduces scapular retraction and may cause subtle winging.", "5,23,-2 8,26,-4 8,32,-7 7,38,-9 8,45,-8"], ["dr", "Posterior spinal rami", "Segmental cervical to sacral levels", "Each spinal nerve divides near the intervertebral foramen. Posterior rami travel back to intrinsic back muscles and overlying skin. Representative branches are shown.", "Local posterior skin fields overlap. A root lesion can affect both paraspinal and limb muscles, unlike many isolated limb nerve lesions.", "1,54,-5 2,55,-7 4,56,-9 6,57,-9"], ["ta", "Thoracoabdominal nerves", "T7\u2013T11", "Lower intercostal nerves continue beyond the costal margin between internal oblique and transversus abdominis and enter the rectus sheath.", "Anterior and lateral abdominal skin. The umbilicus is a useful approximate T10 landmark. Segmental territories overlap.", "2,49,-5 10,50,-6 15,53,0 12,56,6 7,58,8 2,59,9"], ["sc", "Subcostal", "T12", "Anterior ramus below rib 12 \u2192 across quadratus lumborum \u2192 abdominal wall between transversus abdominis and internal oblique.", "Supplies lower abdominal and lateral hip skin in variable patterns. Local injury can weaken the abdominal wall.", "2,60,-6 10,61,-5 13,63,0 10,67,6 4,69,8"], ["l1", "Iliohypogastric and ilioinguinal", "L1, with variable T12 input", "Two upper lumbar plexus branches cross quadratus lumborum and enter the lower abdominal wall. The ilioinguinal nerve later enters the inguinal canal.", "Iliohypogastric branches reach suprapubic and lateral gluteal skin. Ilioinguinal branches reach the upper medial thigh and external genital skin.", "2,64,-4 8,66,-4 12,70,0 11,74,5 7,77,7 4,81,7"], ["lr", "Lumbar anterior rami", "L1\u2013L3, variable L4", "Short motor branches arise in the substance of psoas major near the lumbar vertebrae.", "No isolated cutaneous field for these muscular branches. Hip flexion may persist after femoral nerve injury because psoas has separate innervation.", "1,63,-3 3,66,-1 4,69,1 5,73,2"], ["fe", "Femoral", "L2\u2013L4", "Lumbar plexus \u2192 lateral edge of psoas \u2192 groove between psoas and iliacus \u2192 under inguinal ligament, lateral to femoral artery and outside the femoral sheath.", "Anterior thigh and medial leg via the saphenous branch. Knee extension and the patellar reflex can be reduced after proximal injury.", "2,66,-3 5,72,1 8,78,3 10,85,6 10,91,6 11,96,8 12,105,8"], ["ig", "Inferior gluteal", "L5\u2013S2", "Sacral plexus \u2192 greater sciatic foramen below piriformis \u2192 deep surface of gluteus maximus.", "No cutaneous field. Weakness is especially apparent rising from a low chair or climbing stairs.", "2,81,-5 6,83,-7 10,86,-10 9,90,-11 13,93,-9"], ["sg", "Superior gluteal", "L4\u2013S1", "Sacral plexus \u2192 greater sciatic foramen above piriformis \u2192 between gluteus medius and minimus. A branch continues to tensor fasciae latae.", "No cutaneous field. With unilateral weakness, the unsupported side of the pelvis can drop during stance on the affected side.", "2,80,-5 7,81,-7 11,80,-6 14,80,-3 16,83,1 16,88,4"], ["ob", "Obturator", "L2\u2013L4", "Lumbar plexus \u2192 medial edge of psoas \u2192 obturator canal \u2192 branches generally straddle adductor brevis.", "A small medial thigh sensory patch may be absent. Hip adduction is a more useful motor check.", "2,66,-3 3,75,0 4,82,2 4,89,3 5,97,3 6,107,2"], ["si", "Sciatic", "L4\u2013S3", "Sacral plexus \u2192 usually inferior to piriformis \u2192 deep to gluteus maximus \u2192 between greater trochanter and ischial tuberosity \u2192 posterior thigh. Division level varies.", "Its tibial and common fibular components serve most of the leg and foot. Posterior thigh skin belongs primarily to the posterior femoral cutaneous nerve.", "2,81,-4 7,85,-7 10,90,-8 10,100,-6 11,112,-5 11,122,-5"], ["ti", "Tibial", "L4\u2013S3", "Tibial component of sciatic \u2192 popliteal fossa \u2192 beneath soleal arch \u2192 deep posterior leg \u2192 behind medial malleolus \u2192 plantar branches.", "Plantar sensation and push-off are important checks. The Achilles reflex is predominantly S1.", "11,122,-5 11,129,-5 11,139,-5 11,151,-4 11,164,-3 10,171,-2 11,176,5 12,177,13"], ["cf", "Common fibular", "L4\u2013S2", "Lateral component of sciatic \u2192 follows biceps femoris tendon \u2192 winds around fibular neck \u2192 deep and superficial fibular nerves.", "A fibular-neck lesion can weaken dorsiflexion and eversion with sensory loss over much of the dorsal foot. Inversion is often preserved.", "11,122,-5 14,128,-4 15,132,-2 16,135,0"], ["df", "Deep fibular", "L4\u2013S1", "From common fibular at the fibular neck \u2192 anterior leg with anterior tibial vessels \u2192 under extensor retinacula.", "First dorsal toe web space. A proximal lesion can impair ankle dorsiflexion and toe extension while sparing eversion.", "16,135,0 14,139,3 13,151,4 13,169,3 13,175,9 13,177,15"], ["sf", "Superficial fibular", "L5\u2013S2", "Common fibular branch in the lateral compartment \u2192 pierces deep fascia distally \u2192 cutaneous branches across the dorsum of the foot.", "Most dorsal foot skin except the first web space and margins. Eversion can weaken while dorsiflexion remains intact.", "16,135,0 17,141,0 17,151,0 16,163,2 16,171,3 16,177,13"], ["ss", "Suprascapular", "C5\u2013C6", "Upper trunk \u2192 beneath superior transverse scapular ligament \u2192 supraspinous fossa \u2192 around spinoglenoid notch to infraspinatus.", "Articular sensation without a standard skin patch. A lesion at the spinoglenoid notch can spare supraspinatus.", "5,24,-2 11,28,-4 14,31,-6 16,33,-7 15,37,-8 12,41,-8"], ["sub", "Upper and lower subscapular", "C5\u2013C6, sometimes C7", "Posterior cord branches to the costal surface of the scapula. The lower branch also reaches teres major.", "No cutaneous field. Several other muscles rotate the arm inward, so retained rotation does not exclude subscapularis weakness.", "5,25,-2 13,33,-1 15,36,-3 12,39,-4 11,44,-5"]],branches=[["mc", "25,49,3 26,47,5 26,43,4"], ["mc", "25,49,3 26,53,2 26,55,1"], ["ra", "19,40,-3 21,43,-4 23,49,-4"], ["ra", "29,53,0 31,57,1 33,63,2"], ["ra", "30,59,2 32,60,-1 34,65,-1"], ["pin", "30,66,-3 28,67,-2 29,72,-2"], ["me", "26,59,2 26,62,3 28,65,4"], ["me", "28,64,2 30,67,4 31,72,3"], ["ul", "26,64,1 25,66,1 27,71,1"], ["ul", "33,92,1 34,94,1 35,99,1"], ["me", "35,91,2 38,91,2 41,94,2"], ["me", "35,91,2 37,96,1 39,101,1"], ["me", "35,91,2 36,96,1 37,102,1"], ["lt", "16,48,3 14,49,5 12,51,6"], ["lt", "15,55,4 13,57,5 11,58,6"], ["xi", "8,28,-6 12,29,-7 16,31,-6"], ["ds", "7,38,-9 5,38,-9 4,36,-8"], ["fe", "10,91,6 14,96,6 15,105,5"], ["fe", "10,91,6 8,100,5 7,112,6 8,120,5"], ["fe", "10,91,6 8,103,4 7,121,1 7,132,1 8,148,1 10,169,1"], ["sg", "11,80,-6 11,77,-4 12,76,-2"], ["ob", "5,97,3 6,99,1 6,103,-1"], ["si", "10,100,-6 7,103,-6 7,110,-7"], ["si", "10,100,-6 13,103,-5 14,109,-6"], ["ti", "11,129,-5 9,132,-6 9,138,-7"], ["ti", "11,129,-5 14,131,-5 14,137,-7"], ["ti", "11,139,-5 14,142,-3 14,149,-4"], ["ti", "10,171,-2 13,176,4 17,177,11"], ["df", "14,139,3 15,143,4 15,149,4"], ["ss", "14,31,-6 11,31,-5 9,31,-6"], ["sub", "15,36,-3 12,36,-3 10,35,-4"], ["l1", "12,70,0 12,73,3 9,76,6 7,80,5 6,86,5"]],reading={"upperlimb": [["Texas Tech Health El Paso \u00b7 Upper limb", "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"], ["TeachMeAnatomy \u00b7 Brachial plexus", "https://teachmeanatomy.info/upper-limb/nerves/brachial-plexus/"], ["Posterior interosseous neuropathy", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3715629/"], ["StatPearls \u00b7 Trapezius", "https://www.ncbi.nlm.nih.gov/books/NBK518994/"]], "lowerlimb": [["Texas Tech Health El Paso \u00b7 Lower limb", "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"], ["StatPearls \u00b7 Thigh muscles", "https://www.ncbi.nlm.nih.gov/books/NBK482445/"], ["TeachMeAnatomy \u00b7 Lumbar plexus", "https://teachmeanatomy.info/lower-limb/nerves/lumbar-plexus/"], ["TeachMeAnatomy \u00b7 Sacral plexus", "https://teachmeanatomy.info/lower-limb/nerves/sacral-plexus/"], ["StatPearls \u00b7 Trendelenburg sign", "https://www.ncbi.nlm.nih.gov/books/NBK555987/"]], "abdomen": [["Texas Tech Health El Paso \u00b7 Abdomen", "https://anatomy.ttuhscep.edu/anatomytables/muscles_abdomen.html"], ["StatPearls \u00b7 Abdominal wall", "https://www.ncbi.nlm.nih.gov/books/NBK551649/"]], "back": [["Texas Tech Health El Paso \u00b7 Back", "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"]], "neck": [["StatPearls \u00b7 Sternocleidomastoid", "https://www.ncbi.nlm.nih.gov/books/NBK532881/"]], "exam": [["MSD Manual \u00b7 Mononeuropathies", "https://www.msdmanuals.com/professional/neurologic-disorders/peripheral-nervous-system-and-motor-unit-disorders/mononeuropathies"]]}
-let nerveOn=false,nerveKey='ra',netAll=false,recall=false,nerveHit=[]
+let nerveOn=false,nerveKey='ra',netAll=false,recall=false
 const nerveMap=Object.fromEntries(routes.map(([key,name,roots,course,field,points])=>[key,{key,name,roots,course,field,points}]))
 const supply=i=>i<0?[]:med[i][0].split(' ')
 function motors(k){return data.map((_,i)=>i).filter(i=>supply(i).includes(k))}
@@ -856,7 +820,7 @@ let [x,y,z]=nodes[j],a=nodes[j-1]||nodes[j]
 for(let h=j?1:4;h<=4;h++){
 let v=mix(a,nodes[j],h/4);v[0]*=sign;v[1]-=90
 let limb=['ra','mc','me','ul','pin','ax'].includes(k)&&Math.abs(v[0])>=18
-v.bind=bind({arm:limb,side:sign,leg:['fe','si','ob','ig','sg','ti','cf','df','sf'].includes(k)&&v[1]>=-13},v)
+v.f={arm:limb,side:sign,leg:['fe','si','ob','ig','sg','ti','cf','df','sf'].includes(k)&&v[1]>=-13};v.bind=bind(v.f,v)
 vs.push(v)
 }}
 fibers.push({k,vs,sign})}}
@@ -907,7 +871,7 @@ let side=kind==='V'?1:-1
 let arm='br deep coll ph rad rr ul ur io pi ir el'.split(' ').includes(code)||(code==='ax'||code==='ce')&&x>=18
 let leg=y>=83&&'ei fe pf per lc mc dg po ms ls at pt fib sol ig sg ob'.split(' ').includes(code)
 v[0]=(x+side*.87)*sign;v[1]=y-90+side*.72;v[2]=z+side*.77
-v.bind=bind({arm,leg,side:sign},v)
+v.f={arm,leg,side:sign};v.bind=bind(v.f,v)
 vs.push(v)
 }}
 if(kind==='V')vs.reverse()
@@ -915,14 +879,32 @@ vPaths.push({k:key,vs,sign,twig})
 }}
 for(let k of vKeys)makePath(k,vessels[k].points)
 for(let [codes,path] of twigs)for(let k of codes.split(' '))makePath(k,path.split(' ').map(t=>t.split(',').map(Number)),true)
+// Exercises: the muscles whose nerves and vessels are on show, and the one route isolated, if any
+let iso='',powerKey=''
+const focusIds=()=>tab<1&&!follow&&mode!==1?roles(current,phase).primary:[last]
+const routeName=k=>k[1]==='_'?vessels[k].name:nerveMap[k].name+(/nerve|rami|CN/i.test(nerveMap[k].name)?'':' nerve')
+const reaches=(k,i)=>k[1]==='_'?muscleFeed(i,k[0]).some(x=>vTree[x].includes(k)):supply(i).some(x=>x===k||chain(x).includes(k))
+function powerPanel(){
+let ids=focusIds(),rows=[['Nerves',ids.flatMap(supply)],['Arteries',ids.flatMap(i=>muscleFeed(i,'A'))],['Veins',ids.flatMap(i=>muscleFeed(i,'V'))]].map(([n,k])=>[n,[...new Set(k)]])
+if(iso&&!ids.some(i=>reaches(iso,i)))iso=''
+let key=ids+'|'+iso;if(key===powerKey)return
+powerKey=key
+$('#power').innerHTML=rows.map(([name,keys])=>'<div><span>'+name+'</span><p>'+keys.map(k=>'<button data-iso="'+k+'" aria-pressed="'+(k===iso)+'" class="'+(k[1]==='_'?'branch '+k[0]:'wire')+(k===iso?' on':'')+'">'+routeName(k)+'</button>').join('')+'</p></div>').join('')+
+(iso?'<p><button data-iso="">Show all</button> <button data-'+(iso[1]==='_'?'vessel':'wire')+'="'+iso+'">About the '+routeName(iso).replace(/^./,x=>x.toLowerCase())+' ↗</button></p>':'')
+}
+function isolate(k){
+iso=k===iso?'':k
+if(iso){if(iso[1]!=='_')nerveOn=true;else if(iso[0]==='A')arteries=true;else veins=true}
+update()
+}
 function vActive(){
 let chosen=[],context=[]
-if(tab===4){
+if(tab===3){
 if((vKey[0]==='A'?arteries:veins))chosen.push(vKey)
 let pair=(vKey[0]==='A'?'V':'A')+vKey.slice(1)
 if(vessels[pair]&&(pair[0]==='A'?arteries:veins))chosen.push(pair)
 }else{
-let ids=tab<2&&!follow&&mode!==1?roles(current,phase).primary:[last]
+let ids=tab<1&&!follow&&mode!==1?roles(current,phase).primary:[last]
 for(let i of ids)for(let kind of ['A','V'])if(kind==='A'?arteries:veins)chosen.push(...muscleFeed(i,kind))
 }
 for(let k of chosen)context.push(...vTree[k].slice(1))
@@ -959,7 +941,7 @@ $('#vInfo').innerHTML='<small>'+v.region+' · '+(ven?'Venous return':'Arterial s
 (children.length?'<h3>'+(ven?'Mapped tributaries':'Mapped branches')+'</h3>'+vesselLinks(children):'')+
 (direct.length?'<h3>'+(ven?'Drains these muscles':'Supplies these muscles')+'</h3>'+musButtons(direct):'')+
 (indirect.length?'<details><summary>Muscles linked through '+(ven?'tributaries':'branches')+' ('+indirect.length+')</summary>'+musButtons(indirect)+'</details>':'')+
-'<p class="muted">Teal marks connected muscles. The arrows show a representative flow path. Deep vessels are visible through tissues. Arrows show the usual direction of flow, not a measurement of flow or oxygenation. Paired veins share one line, and small branches, collateral connections and central vessels are simplified or omitted.</p>'+vascularRefs()
+'<p class="muted">Green marks connected muscles. The steps show a representative flow path. Deep vessels are visible through tissues. Pulses show the usual direction of flow, not a measurement of flow or oxygenation. Paired veins share one line, and small branches, collateral connections and central vessels are simplified or omitted.</p>'+vascularRefs()
 update()
 }
 function vascularRefs(){return '<details class="refs"><summary>Blood vessel references</summary>'+circrefs.map(([name,url])=>'<a href="'+url+'" target="_blank" rel="noopener">'+name+' ↗</a>').join('')+'</details>'}
@@ -973,9 +955,9 @@ $('#vVein').onclick=()=>switchKind('V')
 $('#vWide').onclick=()=>{vascularAll=!vascularAll;if(vascularAll)home(angle);update()}
 $('#vFit').onclick=()=>{follow=!follow;zoom=1;dx=dy=0;update()}
 function flipV(kind){
-if(tab===4&&kind!==vKind&&!vessels[kind+vKey.slice(1)]&&!vascularAll){switchKind(kind);return}
+if(tab===3&&kind!==vKind&&!vessels[kind+vKey.slice(1)]&&!vascularAll){switchKind(kind);return}
 if(kind==='A')arteries=!arteries;else veins=!veins
-if(tab===4){
+if(tab===3){
 if(!arteries&&!veins){if(kind==='A')arteries=true;else veins=true}
 if((vKind==='A'&&!arteries)||(vKind==='V'&&!veins)){switchKind(arteries?'A':'V');return}
 }
@@ -992,64 +974,10 @@ $('#vFit').textContent=follow?'Fit body':'Fit vessel'
 }
 
 function activeNerves(){
-if(tab===4)return [...new Set(recipients(vKey).flatMap(supply))];if(tab===3)return [nerveKey,...downstream(nerveKey)]
-if(tab<2&&!follow&&mode!==1)return [...new Set(roles(current,phase).primary.flatMap(supply))]
+if(tab===3)return [...new Set(recipients(vKey).flatMap(supply))];if(tab===2)return [nerveKey,...downstream(nerveKey)]
+if(tab<1&&!follow&&mode!==1)return [...new Set(roles(current,phase).primary.flatMap(supply))]
 return supply(last)
 }
-function nerveLayer(pix,project){
-nerveHit=[]
-let keys=activeNerves(),links=keys.flatMap(chain)
-let lines=[]
-if(nerveOn)for(let {k,vs,sign} of fibers){
-let level=keys.includes(k)?2:links.includes(k)?1:0
-if(level===0&&!(tab===3&&netAll))continue
-let path=vs.map(project)
-lines.push({k,path,level})
-}
-if(arteries||veins){
-let {chosen,context}=vActive()
-for(let {k,vs,twig} of vPaths){
-let arterial=k[0]==='A'
-if(arterial?!arteries:!veins)continue
-let level=chosen.has(k)?2:context.has(k)?1:0
-if(!level&&!(tab===4&&vascularAll))continue
-lines.push({k,level,path:vs.map(project),kind:k[0],twig})
-}}
-lines.sort((a,b)=>a.level-b.level)
-function stroke(x,y,u,v,r,clr,alpha){
-let dx=u-x,dy=v-y,len=dx*dx+dy*dy||1
-let endX=Math.min(W-1,Math.ceil(Math.max(x,u)+r+1)),endY=Math.min(H-1,Math.ceil(Math.max(y,v)+r+1))
-for(let j=Math.max(0,Math.floor(Math.min(y,v)-r-1));j<=endY;j++)for(let i=Math.max(0,Math.floor(Math.min(x,u)-r-1));i<=endX;i++){
-let t=clamp(((i-x)*dx+(j-y)*dy)/len),xx=i-x-dx*t,yy=j-y-dy*t,w=alpha*clamp(r+.5-Math.sqrt(xx*xx+yy*yy))
-if(!w)continue
-let idx=4*(j*W+i)
-for(let z=0;z<3;z++)pix[idx+z]=pix[idx+z]*(1-w)+w*clr[z]
-pix[idx+3]+=w*(255-pix[idx+3])
-}}
-for(let {k,path,level,kind,twig} of lines){
-let r=Math.max(.8,D*(level===2?1.65:level===1?1.25:.88)*(twig?.67:1))
-let ink=kind==='A'?[255,53,64]:kind==='V'?[44,137,255]:null
-let color=ink||(level===2?[255,239,63]:level===1?[145,235,255]:[240,222,162])
-for(let pass=0;pass<2;pass++)for(let i=1;i<path.length;i++){
-let [x,y]=path[i-1],[u,v]=path[i]
-if(pass)nerveHit.push({x,y,u,v,k,level})
-stroke(x,y,u,v,r+(pass?0:Math.max(.9,D*.9)),pass?color:ink?[250,253,255]:[40,35,55],level===0?.6:1)
-}
-if(kind&&level&&!twig){
-let length=0
-for(let i=1;i<path.length;i++)length+=Math.hypot(path[i][0]-path[i-1][0],path[i][1]-path[i-1][1])
-if(length>26*D){
-let i=Math.floor(path.length*.55),[x,y]=path[i-1],[u,v]=path[i+1],len=Math.hypot(u-x,v-y)||1,tx=(u-x)/len,ty=(v-y)/len
-let [hx,hy]=path[i]
-for(let side of [-1,1])for(let pass=0;pass<2;pass++)stroke(hx+tx*3*D,hy+ty*3*D,hx-(4*tx+side*ty*3.7)*D,hy-(4*ty-side*tx*3.7)*D,(pass?1.35:2.1)*D,pass?ink:[255,255,255],1)
-}}
-}}
-function nerveAt(x,y){
-let best=7*D,key=''
-for(let {x:a,y:b,u,v,k} of nerveHit){
-let dx=u-a,dy=v-b,t=clamp(((x-a)*dx+(y-b)*dy)/(dx*dx+dy*dy||1)),dist=Math.hypot(x-a-t*dx,y-b-t*dy)
-if(dist<=best){best=dist;key=k}
-}return key}
 const netPick=$('#netPick')
 netPick.innerHTML=routes.map(([k,name])=>'<option value="'+k+'">'+name+'</option>').join('')
 function neural(key){
@@ -1064,7 +992,7 @@ $('#nerveInfo').innerHTML='<small>Motor pathway · '+n.roots+'</small><h2>'+n.na
 (m.length?'<h3>Muscles with a contribution</h3>'+musButtons(m):'')+
 (next.length?'<h3>Continue into a branch</h3>'+nerveButtons(next):'')+
 (chain(key).length?'<h3>Trace proximally</h3>'+nerveButtons(chain(key)):'')+
-'<p class="muted">Yellow shows the selected nerve and its mapped branches. Blue traces parent segments. Teal marks muscles that receive a contribution. Paths are drawn through overlying tissues. Only representative branches are shown. Root contributions vary.</p>'+sources(key==='xi'?30:m[0]??46)
+'<p class="muted">Yellow shows the selected nerve and its mapped branches. Dimmer yellow traces parent segments. Green marks muscles that receive a contribution. Paths are drawn through overlying tissues. Only representative branches are shown, and the finest twigs are decorative. Root contributions vary.</p>'+sources(key==='xi'?30:m[0]??46)
 update()
 }
 function nerveButtons(keys){return keys.map(k=>'<button class="wire" data-wire="'+k+'">'+nerveMap[k].name+' ↗</button>').join('')}
@@ -1105,22 +1033,221 @@ $('#allRoutes').onclick=()=>{netAll=!netAll;nerveOn=true;if(netAll){follow=false
 $('#wires').onclick=()=>{nerveOn=!nerveOn;update()}
 
 $('#zoomNerve').onclick=()=>{follow=!follow;zoom=1;dx=dy=0;update()}
-let sel=1,mode=0,angle=0,pitch=0,zoom=1,dx=0,dy=0,W,H,D,ids,queued=false;
+let sel=1,mode=0,angle=0,pitch=0,zoom=1,dx=0,dy=0,W,H,D,queued=false;
+// Graphite with mint for exercises, nerves and vessels. Natural red for studying muscles.
+const LOOKS={
+graphite:{rest:['#74778f','#7f829b'],on:'#2fe89a',help:'#4f9c84',bone:'#b9b6c2',tendon:'#a9abbe',rim:'#a77bff',edge:.6,shine:.4,glow:.2,wires:['#ffe23a','#ff3b46','#4a80ff']},
+natural:{rest:['#8f5a53','#82504b'],on:'#e2432f',help:'#b8594a',bone:'#d9ccb2',tendon:'#dccfb8',rim:'#ffb59a',edge:.32,shine:.6,glow:.12,wires:['#f0d98a','#e0322f','#4a6fc4']}}
+/* WebGL renderer. Muscles, bones and equipment are lit meshes. Nerves and vessels are tapered tubes
+   that share the body's skeleton and fade with the depth of tissue in front of them. */
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255)
+const GPU=(()=>{
+const gl=c.getContext('webgl2',{alpha:true,premultipliedAlpha:true,antialias:false});
+if(!gl)return null;
+const rkind=k=>k[1]==='_'?k[0].toLowerCase():'n';
+const STR=14; // pos3 nrm3 bone2 k uv2 tendon id radius
+const sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const norm=a=>{const l=Math.hypot(...a)||1;return [a[0]/l,a[1]/l,a[2]/l]},mad=(a,b,k)=>[a[0]+b[0]*k,a[1]+b[1]*k,a[2]+b[2]*k];
+function mesher(){
+  const v=[],f=[];
+  return {v,f,buf(){const vao=gl.createVertexArray();gl.bindVertexArray(vao);
+    const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(v),gl.STATIC_DRAW);
+    attrs();const e=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,e);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint32Array(f),gl.STATIC_DRAW);
+    gl.bindVertexArray(null);return {vao,n:f.length}}};
+}
+function attrs(){[[0,3,0],[1,3,3],[2,3,6],[3,2,9],[4,3,11]].forEach(([l,n,o])=>{gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,n,gl.FLOAT,false,STR*4,o*4)})}
+const span={}; // muscle id -> rest height range and vertices for labels
+function bodyGeo(){
+  const g=mesher();for(const k in span)delete span[k];
+  for(const m of bodyMeshes){
+    const base=g.v.length/STR,N=m.V.map(()=>[0,0,0]);
+    for(let i=0;i<m.F.length;i+=3){const [a,b,c]=[m.F[i],m.F[i+1],m.F[i+2]],q=cross(sub(m.V[b],m.V[a]),sub(m.V[c],m.V[a]));
+      for(const k of [a,b,c])for(let j=0;j<3;j++)N[k][j]-=q[j]}
+    const L=m.V.length,cols=m.arm?(m.id<0?10:L===104?8:40):m.id<0||L===36*33?36:36,rows=L/cols;
+    m.V.forEach((p,i)=>{const b=p.bind||bind(m,p),n=norm(N[i]);
+      g.v.push(b[0],b[1],b[2],...n,b[3],b[4],b[5],(i%cols)/cols,Math.floor(i/cols)/rows,p[4],m.id+20,0)});
+    for(const i of m.F)g.f.push(i+base);
+    if(m.id>=0)for(const id of [m.id,parents[m.id]])if(id>=0){const s=span[id]||(span[id]={lo:1e9,hi:-1e9,parts:[]});s.parts.push(m);
+      for(const p of m.V){s.lo=Math.min(s.lo,p[1]+90);s.hi=Math.max(s.hi,p[1]+90)}}
+  }
+  return g.buf();
+}
+/* Routes become smooth, tapered 3D tubes with small side branches */
+const routeKeys=[...Object.keys(nerveMap),...Object.keys(vessels)],routeId=Object.fromEntries(routeKeys.map((k,i)=>[k,i]));
+const paths=[];
+function tubeGeo(){
+  const g=mesher();paths.length=0;let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  const spline=(P,step)=>{const out=[];for(let i=0;i<P.length-1;i++){const a=P[Math.max(0,i-1)],b=P[i],c=P[i+1],d=P[Math.min(P.length-1,i+2)],n=Math.max(2,Math.ceil(Math.hypot(...sub(c,b))/step));
+    for(let j=i?1:0;j<=n;j++){const t=j/n;out.push([0,1,2].map(q=>b[q]+.5*t*(c[q]-a[q]+t*(2*a[q]-5*b[q]+4*c[q]-d[q]+t*(3*(b[q]-c[q])+d[q]-a[q])))))}}return out};
+  function tube(P,flags,r0,r1,kind,id,s0){
+    const R=r0>.36?7:4;let ref=Math.abs(norm(sub(P[1],P[0]))[1])>.9?[1,0,0]:[0,1,0],arc=s0;const base=g.v.length/STR;
+    P.forEach((p,i)=>{const t=norm(sub(P[Math.min(P.length-1,i+1)],P[Math.max(0,i-1)])),x=norm(cross(ref,t)),y=cross(t,x);ref=y;ref=cross(t,x);
+      if(i)arc+=Math.hypot(...sub(p,P[i-1]));const w=i/(P.length-1),r=(r0+(r1-r0)*w)*(i===P.length-1?.35:1),b=bind(flags(p),[p[0],p[1],p[2]]);
+      for(let j=0;j<R;j++){const a=j/R*6.28318,n=[0,1,2].map(q=>x[q]*Math.cos(a)+y[q]*Math.sin(a));
+        g.v.push(b[0]+n[0]*r,b[1]+n[1]*r,b[2]+n[2]*r,...n,b[3],b[4],b[5],arc,b[1],kind,id,r)}
+      if(i)for(let j=0;j<R;j++){const o=base+i*R,a=o+j,c=o+(j+1)%R;g.f.push(a-R,a,c-R,c-R,a,c)}});
+    return arc;
+  }
+  const add=(k,vs,every,twig)=>{
+    const kind='nav'.indexOf(rkind(k)),nodes=vs.filter((_,i)=>i%every===0),id=routeId[k];if(nodes.length<2)return;
+    const near=p=>{let b=nodes[0],d=1e9;for(const n of nodes){const e=(n[0]-p[0])**2+(n[1]-p[1])**2+(n[2]-p[2])**2;if(e<d){d=e;b=n}}return b.f};
+    const P=spline(nodes.map(n=>n.slice(0,3)),1.5),depth=kind?vTree[k].length:1+chain(k).length;
+    let r0=kind?Math.max(.36,.86*.87**(depth-1)):k==='si'?.85:.46,r1=r0*(kind?.72:.55);if(twig){r0*=.5;r1=.14}
+    if(kind===2){r0*=1.12;r1*=1.12;[r0,r1]=[r1,r0]}
+    tube(P,near,r0,r1,kind,id,0);
+    paths.push({k,pts:P.filter((_,i)=>i%4===0),near});
+    // representative side branches, running around the limb so they stay on the muscle
+    const gap=kind?6:9;let since=gap*.5;
+    for(let i=2;i<P.length-1;i++){since+=Math.hypot(...sub(P[i],P[i-1]));if(since<gap*(.7+rnd()*.6))continue;since=0;if(P[i][1]>76)continue;
+      const f=near(P[i]),p=P[i],t=norm(sub(P[i+1],P[i-1])),side=Math.sign(p[0])||1,ax=f.arm?side*(20.8+.225*(p[1]+62)):f.leg?side*11:0;
+      const out=norm([p[0]-ax,0,p[2]]),around=norm(cross(t,out)),sg=rnd()<.5?-1:1,flow=kind===2?-1:1,len=(twig?3:5.5)*(.6+rnd()*.7);
+      const grow=(o,dir,l,r,fork)=>{const Q=[o];let d=dir;for(let j=1;j<=4;j++){d=norm([d[0]+(rnd()-.5)*.5-out[0]*.1,d[1]+(rnd()-.5)*.5,d[2]+(rnd()-.5)*.5-out[2]*.1]);Q.push(mad(Q[j-1],d,l/4))}
+        tube(spline(Q,1.4),()=>f,r,.07,kind,id,i*1.1);if(fork)grow(Q[2],norm(mad(d,around,-sg*.9)),l*.6,r*.6,false)};
+      grow(p,norm(mad(mad([0,0,0],around,sg),t,.75*flow)),len,Math.min(.34,r0*.45),!twig)}
+  };
+  for(const f of fibers)add(f.k,f.vs,4,false);
+  for(const p of vPaths)add(p.k,p.vs,5,p.twig);
+  return g.buf();
+}
+const VS=`#version 300 es
+precision highp float;
+layout(location=0) in vec3 aP;layout(location=1) in vec3 aN;layout(location=2) in vec3 aB;layout(location=3) in vec2 aUV;layout(location=4) in vec3 aT;
+uniform vec4 uM[57];uniform vec4 uRot;uniform vec4 uFit;uniform vec2 uRes;uniform float uMinR;
+out vec3 vN;out vec2 vUV;out vec3 vT;out float vZ;flat out int vId;out vec3 vP;
+vec3 tr(int b,vec4 p){return vec3(dot(uM[b*3],p),dot(uM[b*3+1],p),dot(uM[b*3+2],p));}
+vec3 view(vec3 w){float d=w.z*uRot.x-w.x*uRot.y;return vec3(w.x*uRot.x+w.z*uRot.y,w.y*uRot.z-d*uRot.w,d*uRot.z+w.y*uRot.w);}
+void main(){int a=int(aB.x+.5),b=int(aB.y+.5);vec3 p=aP;if(aT.z>0.)p+=aN*max(0.,uMinR*(aT.z<.3?.55:1.)-aT.z);
+vec3 w=mix(tr(a,vec4(p,1.)),tr(b,vec4(p,1.)),aB.z),n=mix(tr(a,vec4(aN,0.)),tr(b,vec4(aN,0.)),aB.z);
+vec3 v=view(w);vN=view(n);vUV=aUV;vT=aT;vZ=v.z;vId=int(aT.y+.5);vP=aP;
+gl_Position=vec4((uFit.x+uFit.z*v.x)/uRes.x*2.-1.,1.-(uFit.y+uFit.z*v.y)/uRes.y*2.,-v.z/150.,1.);}`;
+const BFS=`#version 300 es
+precision highp float;
+in vec3 vN;in vec2 vUV;in vec3 vT;in float vZ;flat in int vId;in vec3 vP;
+uniform vec4 uCol[80];uniform float uEm[80];uniform vec3 uTen,uRim;uniform float uRimA,uSpec,uGhostPass,uTime;
+layout(location=0) out vec4 o;layout(location=1) out vec4 oi;
+float h(vec2 p){return fract(sin(dot(p,vec2(12.98,78.23)))*43758.5);}
+float ns(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
+void main(){vec4 c=uCol[vId];if(c.a<=.004)discard;bool gh=c.a<.999;if(gh!=(uGhostPass>.5))discard;
+vec3 n=normalize(vN);bool mus=vId>=20&&vId<75;float ten=mus?smoothstep(.1,.95,vT.x):0.,fib=0.;
+if(mus){float ang=min(vUV.x,1.-vUV.x)*2.;fib=ns(vec2(ang*58.+vUV.y*3.,vUV.y*5.))*.6+ns(vec2(ang*130.,vUV.y*9.))*.4-.5;n=normalize(n+vec3(fib*.34,0.,0.));}
+vec3 col=mix(c.rgb*(1.+fib*.42),uTen*(1.+fib*.25),ten*.8);
+float d=dot(n,normalize(vec3(-.5,-.6,.72))),wrap=max(0.,(d+.35)/1.35),fill=max(0.,dot(n,normalize(vec3(.8,.1,.35))))*.18;
+float f=pow(1.-clamp(n.z,0.,1.),2.6);
+if(gh){float e=pow(1.-abs(n.z),1.7);float al=c.a*(.16+1.5*e)+uEm[vId]*.16;o=vec4(mix(col*1.25,uRim,e*.35)*al,al);oi=vec4(0.);return;}
+vec3 lit=col*(.24+wrap*1.02+fill)+col*vec3(.24,.05,.03)*(1.-abs(d))*.5*float(mus);
+lit+=uSpec*pow(max(0.,dot(n,normalize(vec3(-.27,-.32,.92)))),34.)*(1.-.5*float(!mus))*.55;
+lit+=uRim*f*uRimA*(.35+.65*smoothstep(-.2,.7,n.x-n.y*.4));
+lit+=c.rgb*uEm[vId]*(.55+.6*f)*(1.-ten*.6);
+o=vec4(lit,1.);oi=vec4(float(vId+1)/255.,0.,0.,1.);}`;
+const TFS=`#version 300 es
+precision highp float;precision highp sampler2D;
+in vec3 vN;in vec2 vUV;in vec3 vT;in float vZ;flat in int vId;in vec3 vP;
+uniform sampler2D uSt,uDep;uniform vec2 uRes;uniform float uTime,uDeep,uPulse,uTrunk;uniform vec3 uK[3];
+layout(location=0) out vec4 o;layout(location=1) out vec4 oi;
+void main(){vec4 st=texelFetch(uSt,ivec2(vId,0),0);float lev=st.r;if(lev<.01)discard;
+int k=int(vT.x+.5);float past=smoothstep(st.g,st.g+9.,vUV.y);lev=mix(lev,min(lev,.13),past);
+if(lev<.02||vT.z<uTrunk*(vT.x<.5?.72:1.))discard;
+vec3 n=normalize(vN);float z0=texture(uDep,gl_FragCoord.xy/uRes).r;float behind=z0<1.?max(0.,-(z0*2.-1.)*150.-vZ):0.;
+float see=mix(1.,uDeep,smoothstep(.2,3.,behind))*mix(1.,.72,smoothstep(4.,18.,behind));
+float al=see*smoothstep(0.,.55,lev)*mix(.5,1.,smoothstep(.3,1.,lev));
+vec3 c=uK[k];if(k==0)c*=.93+.07*sin(vUV.x*7.);
+float d=max(0.,(dot(n,normalize(vec3(-.5,-.6,.72)))+.4)/1.4);
+vec3 l=c*(.3+.85*d)+vec3(1.)*pow(max(0.,dot(n,normalize(vec3(-.27,-.32,.92)))),22.)*.5;
+float per=k==0?34.:26.,q=fract(vUV.x/per-uTime*(k==0?1.1:k==1?.55:.38)),pu=exp(-pow((q-.5)*(k==0?20.:14.),2.))*uPulse*smoothstep(.6,1.,lev);
+l=mix(l,mix(c,vec3(1.),.65)*1.25,pu*.75);
+o=vec4(l*al,al);oi=vec4(1.,float(vId+1)/255.,0.,1.);if(al<.25)oi.a=0.;}`;
+const QVS=`#version 300 es
+void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0.,1.);}`;
+const BLUR=`#version 300 es
+precision highp float;uniform sampler2D uT;uniform vec2 uD;uniform vec2 uRes;out vec4 o;
+void main(){vec2 u=gl_FragCoord.xy/uRes;vec4 s=texture(uT,u)*.2;for(int i=1;i<6;i++){float w=.4*exp(-float(i*i)/9.)*.62;s+=(texture(uT,u+uD*float(i)*1.5)+texture(uT,u-uD*float(i)*1.5))*w;}o=s;}`;
+const COMP=`#version 300 es
+precision highp float;uniform sampler2D uB,uT,uG,uDep;uniform vec2 uRes;uniform float uS,uGlow,uAO;out vec4 o;
+float dz(vec2 u){return -(texture(uDep,u).r*2.-1.)*150.;}
+void main(){vec2 u=gl_FragCoord.xy/uRes;vec4 b=texture(uB,u);float r0=texture(uDep,u).r;
+if(r0<1.){float z=dz(u),oc=0.,a=fract(52.98*fract(dot(gl_FragCoord.xy,vec2(.0671,.00584))))*6.28;
+for(int i=0;i<18;i++){float q=(float(i)+.5)/18.;float an=a+float(i)*2.4;vec2 s=u+vec2(cos(an),sin(an))*q*uS*7./uRes;if(texture(uDep,s).r>=1.)continue;float dd=dz(s)-z;oc+=smoothstep(.25,2.6,dd)*(1.-smoothstep(9.,26.,dd));}
+b.rgb*=1.-min(.82,oc/18.*1.05*uAO);}
+vec4 t=texture(uT,u),g=texture(uG,u)*uGlow;vec3 c=b.rgb*(1.-t.a)+t.rgb;float al=b.a*(1.-t.a)+t.a;c+=g.rgb*(1.-t.a*.6);al=max(al,min(1.,al+max(g.r,max(g.g,g.b))*.75));
+o=vec4(min(c,vec3(al)),al);}`;
+function prog(v,f){const p=gl.createProgram();for(const [t,s] of [[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(h));gl.attachShader(p,h)}
+  gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));
+  const u={},n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);for(let i=0;i<n;i++){const a=gl.getActiveUniform(p,i).name;u[a.replace('[0]','')]=gl.getUniformLocation(p,a)}return {p,u}}
+let R=null;
+function tex(w,h,inn,fmt,type,filter){const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,inn,w,h,0,fmt,type,null);
+  for(const [k,v] of [[gl.TEXTURE_MIN_FILTER,filter],[gl.TEXTURE_MAG_FILTER,filter],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,v);return t}
+function target(w,h,full){const fb=gl.createFramebuffer();const color=tex(w,h,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,gl.LINEAR);let id,dep;
+  if(full){id=tex(w,h,gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,gl.NEAREST);dep=tex(w,h,gl.DEPTH_COMPONENT24,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,gl.NEAREST)}
+  gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,color,0);
+  if(full){gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT1,gl.TEXTURE_2D,id,0);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,dep,0);gl.drawBuffers([gl.COLOR_ATTACHMENT0,gl.COLOR_ATTACHMENT1])}
+  return {fb,c:color,id,dep,w,h}}
+function size(){const D=2,w=Math.max(2,Math.round(c.clientWidth*D)),h=Math.max(2,Math.round(c.clientHeight*D));
+  if(R.w===w&&R.h===h)return;R.w=w;R.h=h;R.D=D;c.width=w;c.height=h;
+  for(const t of R.t||[])for(const x of [t.c,t.id,t.dep])if(x)gl.deleteTexture(x);
+  const q=[Math.ceil(w/4),Math.ceil(h/4)];R.t=[target(w,h,true),target(w,h,true),target(...q),target(...q)]}
+function init(){
+  R={body:bodyGeo(),tubes:tubeGeo(),pb:prog(VS,BFS),pt:prog(VS,TFS),pq:prog(QVS,BLUR),pc:prog(QVS,COMP)};
+  R.rodV=gl.createVertexArray();gl.bindVertexArray(R.rodV);R.rodB=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,R.rodB);attrs();gl.bindVertexArray(null);R.empty=gl.createVertexArray();
+  R.stT=tex(routeKeys.length,1,gl.RGBA32F,gl.RGBA,gl.FLOAT,gl.NEAREST);
+}
+function rods(props){const v=[];for(const {a,b,r,color} of props){const d=norm(sub(b,a)),x=norm(cross(Math.abs(d[1])>.9?[1,0,0]:[0,1,0],d)),y=cross(d,x),N=26;
+  const put=(p,n)=>v.push(...p,...n,18,18,0,0,0,0,95-20+Math.min(3,color),0);
+  for(let i=0;i<N;i++){const e=k=>{const t=k/N*6.28318;return [0,1,2].map(q=>x[q]*Math.cos(t)+y[q]*Math.sin(t))},n=e(i),m=e(i+1),A=mad(a,n,r),B=mad(b,n,r),C=mad(a,m,r),E=mad(b,m,r),nd=d.map(q=>-q);
+    put(A,n);put(B,n);put(C,m);put(C,m);put(B,n);put(E,m);put(a,nd);put(A,nd);put(C,nd);put(b,d);put(B,d);put(E,d)}}
+  return new Float32Array(v)}
 
-let moving=false,finish
-function movingFrame(){moving=true;clearTimeout(finish);finish=setTimeout(()=>{moving=false;request()},140);request()}
+let view=null;
+function use(P,minR){const u=P.u,v=view;gl.useProgram(P.p);gl.uniform4fv(u.uM,v.m);gl.uniform4f(u.uRot,Math.cos(v.angle),Math.sin(v.angle),Math.cos(v.pitch),Math.sin(v.pitch));gl.uniform4f(u.uFit,v.x,v.y,v.s,0);gl.uniform2f(u.uRes,R.w,R.h);gl.uniform1f(u.uMinR,minR);if(u.uTime)gl.uniform1f(u.uTime,performance.now()/1000%1000);return u}
+function body(col){
+  gl.viewport(0,0,R.w,R.h);gl.bindFramebuffer(gl.FRAMEBUFFER,R.t[0].fb);gl.clearColor(0,0,0,0);gl.depthMask(true);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.disable(gl.BLEND);gl.enable(gl.CULL_FACE);
+  const u=use(R.pb,0);gl.uniform4fv(u.uCol,col);gl.uniform1fv(u.uEm,view.em);gl.uniform3fv(u.uTen,hex(view.look.tendon));gl.uniform3fv(u.uRim,hex(view.look.rim));gl.uniform1f(u.uRimA,view.look.edge);gl.uniform1f(u.uSpec,view.look.shine);gl.uniform1f(u.uGhostPass,0);
+  gl.bindVertexArray(R.body.vao);gl.drawElements(gl.TRIANGLES,R.body.n,gl.UNSIGNED_INT,0);
+  gl.disable(gl.CULL_FACE);if(view.props.length){const v=rods(view.props);gl.bindVertexArray(R.rodV);gl.bindBuffer(gl.ARRAY_BUFFER,R.rodB);gl.bufferData(gl.ARRAY_BUFFER,v,gl.DYNAMIC_DRAW);gl.drawArrays(gl.TRIANGLES,0,v.length/STR)}
+  return u;
+}
+function render(v){
+  v.m=new Float32Array(228);for(let i=0;i<19;i++)v.m.set(v.mats[i]?v.mats[i].slice(0,12):[1,0,0,0,0,1,0,0,0,0,1,0],i*12);
+  view=v;let u=body(v.col);const [B,T,G,H]=R.t;
+  gl.enable(gl.CULL_FACE);gl.uniform1f(u.uGhostPass,1);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);gl.bindVertexArray(R.body.vao);gl.drawElements(gl.TRIANGLES,R.body.n,gl.UNSIGNED_INT,0);gl.depthMask(true);gl.disable(gl.BLEND);gl.disable(gl.CULL_FACE);
+  gl.bindFramebuffer(gl.FRAMEBUFFER,T.fb);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,R.stT);gl.texSubImage2D(gl.TEXTURE_2D,0,0,0,routeKeys.length,1,gl.RGBA,gl.FLOAT,v.st);
+  gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,B.dep);
+  u=use(R.pt,.85*R.D/v.s);gl.uniform1i(u.uSt,0);gl.uniform1i(u.uDep,1);gl.uniform1f(u.uDeep,v.deep);gl.uniform1f(u.uPulse,calm?0:1);gl.uniform1f(u.uTrunk,0);
+  gl.uniform3fv(u.uK,view.look.wires.flatMap(hex));
+  gl.bindVertexArray(R.tubes.vao);if(v.routes)gl.drawElements(gl.TRIANGLES,R.tubes.n,gl.UNSIGNED_INT,0);gl.disable(gl.DEPTH_TEST);
+  gl.bindVertexArray(R.empty);gl.activeTexture(gl.TEXTURE0);
+  gl.useProgram(R.pq.p);gl.uniform1i(R.pq.u.uT,0);gl.uniform2f(R.pq.u.uRes,G.w,G.h);gl.viewport(0,0,G.w,G.h);
+  for(const [src,dst,x,y] of [[T,G,1/G.w,0],[G,H,0,1/G.h]]){gl.bindFramebuffer(gl.FRAMEBUFFER,dst.fb);gl.bindTexture(gl.TEXTURE_2D,src.c);gl.uniform2f(R.pq.u.uD,x,y);gl.drawArrays(gl.TRIANGLES,0,3)}
+  gl.viewport(0,0,R.w,R.h);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.useProgram(R.pc.p);const q=R.pc.u;
+  [[B.c,'uB'],[T.c,'uT'],[H.c,'uG'],[B.dep,'uDep']].forEach(([t,n],i)=>{gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t);gl.uniform1i(q[n],i)});
+  gl.uniform2f(q.uRes,R.w,R.h);gl.uniform1f(q.uS,v.s);gl.uniform1f(q.uGlow,v.look.glow);gl.uniform1f(q.uAO,1);gl.drawArrays(gl.TRIANGLES,0,3);
+  for(let i=0;i<4;i++){gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,null)}
+}
+function read(t,x,y,n){const b=new Uint8Array(n*n*4),h=n>>1;gl.bindFramebuffer(gl.FRAMEBUFFER,t.fb);gl.readBuffer(gl.COLOR_ATTACHMENT1);gl.readPixels(Math.round(x*R.D)-h,R.h-Math.round(y*R.D)-h,n,n,gl.RGBA,gl.UNSIGNED_BYTE,b);return b}
+// Nearest route within a finger's width of the tap, or ''
+function routeAt(x,y){if(!view?.routes)return '';const n=15,b=read(R.t[1],x,y,n);let best=1e9,key='';for(let i=0;i<n*n;i++)if(b[i*4+3]&&b[i*4+1]){const d=(i%n-7)**2+(Math.floor(i/n)-7)**2;if(d<best){best=d;key=routeKeys[b[i*4+1]-1]}}return key}
+// Mesh id under the tap, counting glass muscles as solid. -10 means nothing.
+function bodyAt(x,y){if(!view)return -10;const col=view.col.slice();for(let i=3;i<col.length;i+=4)if(col[i]>0)col[i]=1;body(col);const b=read(R.t[0],x,y,1);request();return b[3]?b[0]-21>54?-20:b[0]-21:-10}
+c.addEventListener('webglcontextlost',e=>e.preventDefault());c.addEventListener('webglcontextrestored',()=>{init();request()});
+init();
+return {render,routeAt,bodyAt,span,paths,routeId,size(){size();return [R.w,R.h,R.D]}};
+})()
+
+
+const movingFrame=()=>request()
 function request(){if(!queued)requestAnimationFrame(draw);queued=true}
 function draw(){
 queued=false
 if(playing){let now=performance.now();phase=(phase+Math.min(120,now-stamp)*speed/(is(current,49,50)?10000:5600))%1;stamp=now;request()}
-let demo=tab<2,idx=demo?current:-1,rig=solve(idx,phase),rolesNow=demo?phaseText():null,fast=moving||playing
-D=Math.min(fast?.93:1.65,devicePixelRatio||1,1500/c.clientHeight);W=c.width=Math.round(c.clientWidth*D);H=c.height=Math.round(c.clientHeight*D);
-let img=ctx.createImageData(W,H),pixels=img.data,depth=new Float32Array(W*H).fill(-999);ids=new Int8Array(W*H).fill(-10)
+let demo=tab<1,idx=demo?current:-1,rig=solve(idx,phase),rolesNow=demo?phaseText():null
+if(!GPU){tag.hidden=false;tag.textContent='The 3D model needs WebGL 2, which this browser does not offer.';return}
+;[W,H,D]=GPU.size()
 let a=Math.cos(angle),b=Math.sin(angle),p=Math.cos(pitch),q=Math.sin(pitch);let minX=Infinity,minY=Infinity,maxX=-Infinity,maxY=-Infinity
 function bound([x,y,z]){let u=x*a+z*b,v=y*p-(z*a-x*b)*q;minX=Math.min(minX,u);maxX=Math.max(maxX,u);minY=Math.min(minY,v);maxY=Math.max(maxY,v)}
-if(follow&&tab===4){
+if(follow&&tab===3){
 for(let item of vPaths)if(item.k===vKey&&item.sign===-1)for(let v of item.vs)bound(skin(v,rig.mats))
-}else if(follow&&tab===3){
+}else if(follow&&tab===2){
 for(let item of fibers)if(item.k===nerveKey&&item.sign===-1)for(let v of item.vs)bound(skin(v,rig.mats))
 }else if(follow){
 for(let m of bodyMeshes)if(matches(m.id,last)&&(!m.arm||m.side===-1))for(let j=0;j<m.low.length;j+=3)bound(skin(m.low[j],rig.mats))
@@ -1128,51 +1255,49 @@ for(let m of bodyMeshes)if(matches(m.id,last)&&(!m.arm||m.side===-1))for(let j=0
 let top=52*D,bot=(demo?149:57)*D,ww=W-26*D,hh=Math.max(90*D,H-top-bot)
 let pad=follow?14:21,S=zoom*Math.min(hh/(maxY-minY+pad),ww/(maxX-minX+pad))
 let cx=W*.5+dx*D-S*(maxX+minX)/2,cy=top+hh*.5+dy*D-S*(maxY+minY)/2
-let served=tab===4?new Set(recipients(vKey)):tab===3?new Set(activeNerves().flatMap(motors)):null
-let stuff=mode===0?rig.props.map(({a,b,r,color})=>rod(a,b,r,color)):[]
-for(let mesh of bodyMeshes.concat(stuff)){
-let {V,F,id,low,faces}=mesh
-if(id===-5&&mode!==0||id<=-6&&id!==-20&&mode===0||id>=0&&(mode===2||mode===1&&!(served?served.has(id):matches(id,last))))continue
-if(fast&&low){V=low;F=faces}
-let col=mesh.col||(id===-5?[218,217,206]:id<0?[239,225,199]:tab>=3?(served.has(id)?[39,186,171]:[160,175,181]):demo?hasRole(rolesNow.primary,id)?(rolesNow.task==='Control'?[240,96,41]:[255,158,42]):hasRole(rolesNow.assist,id)?[29,181,172]:[171,185,184]:matches(id,sel)?[255,158,42]:[[192,61,51],[211,77,63],[175,52,43],[202,69,60]][id%4])
-let T=V.map(v=>{let [x,y,z]=v.bind?skin(v,rig.mats):v;return [cx+S*(x*a+z*b),cy+S*(y*p-(z*a-x*b)*q),(z*a-x*b)*p+y*q,v[3],v[4],0,0,0]})
-for(let i=0;i<F.length;i+=3){
-let A=T[F[i]],B=T[F[i+1]],C=T[F[i+2]],u=B[0]-A[0],v=B[1]-A[1],w=(B[2]-A[2])*S,j=C[0]-A[0],k=C[1]-A[1],l=(C[2]-A[2])*S,n=v*l-w*k,m=w*j-u*l,o=u*k-v*j;
-if(o>=0)continue
-for(let P of [A,B,C]){P[5]-=n;P[6]-=m;P[7]-=o}}
-for(let P of T){let x=P[5],y=P[6],z=P[7],L=Math.hypot(x,y,z)||1,f=Math.max(0,(-.45*x-.39*y+.8*z)/L),gloss=Math.pow(Math.max(0,(-.25*x-.22*y+.942*z)/L),19)*32,t=P[4],light=(.49+.57*f)*P[3]
-for(let i=0;i<3;i++)P[i+5]=(col[i]*(1-t)+[244,223,195][i]*t)*light+gloss}
-for(let i=0;i<F.length;i+=3){
-let A=T[F[i]],B=T[F[i+1]],C=T[F[i+2]],u=B[0]-A[0],v=B[1]-A[1],j=C[0]-A[0],k=C[1]-A[1],det=u*k-v*j;
-if(det>=0)continue
-let x0=Math.max(0,Math.ceil(Math.min(A[0],B[0],C[0]))),x1=Math.min(W-1,Math.max(A[0],B[0],C[0])),y1=Math.min(H-1,Math.max(A[1],B[1],C[1]))
-for(let y=Math.max(0,Math.ceil(Math.min(A[1],B[1],C[1])));y<=y1;y++)for(let x=x0;x<=x1;x++){
-let e=((x-A[0])*k-(y-A[1])*j)/det,f=((y-A[1])*u-(x-A[0])*v)/det,d=1-e-f;if(e<0||f<0||d<0)continue
-let z=A[2]*d+B[2]*e+C[2]*f,I=y*W+x;if(z<=depth[I])continue
-depth[I]=z;ids[I]=id;for(let l=0;l<3;l++)pixels[4*I+l]=A[5+l]*d+B[5+l]*e+C[5+l]*f;pixels[4*I+3]=255
-}}}
-let sum=0,num=0,sy=0;
-for(let i=0;i<ids.length;i++)if(ids[i]!==-10){let shade=1;for(let offset of [-2,-5,-10])if(depth[i+offset*(W+1)]>depth[i]+.8)shade-=.085;
-if(shade<1)for(let l=0;l<3;l++)pixels[4*i+l]*=shade
-if(matches(ids[i],sel)){sum+=i%W;sy+=Math.floor(i/W);num++}}
-if(nerveOn||arteries||veins)nerveLayer(pixels,v=>{let [x,y,z]=skin(v,rig.mats);return [cx+S*(x*a+z*b),cy+S*(y*p-(z*a-x*b)*q)]})
-else nerveHit=[]
-ctx.putImageData(img,0,0)
+let served=tab===3?new Set(recipients(vKey)):tab===2?new Set(activeNerves().flatMap(motors)):null
+// Nerve and vessel views turn the other tissue to glass so deep routes stay readable
+let look=tab===1?LOOKS.natural:LOOKS.graphite,glass=tab>=2||iso,col=new Float32Array(320),em=new Float32Array(80)
+const paint=(id,color,alpha=1,glow=0)=>{col.set([...hex(color),alpha],(id+20)*4);em[id+20]=glow}
+for(let id=-18;id<0;id++)paint(id,look.bone,id===-5?(mode===0&&!glass?1:0):id<=-6&&mode===0&&!glass?0:1)
+if(mode===0)paint(-5,look.rest[0],glass?0:1)
+for(let id=0;id<data.length;id++){
+if(mode===2||mode===1&&!(served?served.has(id):matches(id,last)))continue
+let on=served?served.has(id):demo?hasRole(rolesNow.primary,id)&&(!iso||reaches(iso,id)||parents[id]>=0&&reaches(iso,parents[id])):matches(id,sel),help=demo&&!iso&&hasRole(rolesNow.assist,id)
+if(on)paint(id,look.on,glass?.6:1,.12);else if(help)paint(id,look.help,1,.02);else paint(id,look.rest[id%2],glass?.13:1)
+}
+;['#4b4d60','#2b2c38','#36c5f9','#565969'].forEach((k,i)=>paint(55+i,k))
+let {st,routes}=routeState()
+GPU.render({look,mats:rig.mats,props:mode===0?rig.props:[],angle,pitch,x:cx,y:cy,s:S,col,em,st,routes,deep:glass?.85:.55})
+if(routes&&!calm&&!document.hidden)request()
+const project=v=>{let [x,y,z]=skin(v,rig.mats),d=z*a-x*b;return [cx+S*(x*a+z*b),cy+S*(y*p-d*q),d*p+y*q]}
 tag.hidden=true;$('svg').style.display='none'
-if(tab===3&&nerveOn||tab===4){
-let visible=nerveHit.filter(h=>h.k===(tab===4?vKey:nerveKey)&&h.x>D*12&&h.x<W-12*D&&h.y>D*58&&h.y<H-65*D)
+if(tab===2&&nerveOn||tab===3){
+let visible=GPU.paths.filter(n=>n.k===(tab===3?vKey:nerveKey)).flatMap(n=>n.pts.map(v=>{let [x,y]=project({bind:bind(n.near(v),v)});return {x,y}})).filter(h=>h.x>D*12&&h.x<W-12*D&&h.y>D*58&&h.y<H-65*D)
 if(visible.length){
 let h=visible[Math.floor(visible.length*.34)],x=h.x/D,y=h.y/D
-tag.hidden=false;tag.textContent=tab===4?vessels[vKey].name:nerveMap[nerveKey].name
+tag.hidden=false;tag.textContent=tab===3?vessels[vKey].name:nerveMap[nerveKey].name
 let tx=x<c.clientWidth*.5?c.clientWidth-tag.offsetWidth-10:10,ty=Math.min(c.clientHeight-65-tag.offsetHeight,Math.max(55,y-46))
 tag.style.left=tx+'px';tag.style.top=ty+'px'
 $('svg').style.display='block';$('circle').setAttribute('cx',x);$('circle').setAttribute('cy',y);$('path').setAttribute('d','M'+x+' '+y+' L'+(x<c.clientWidth*.5?tx:tx+tag.offsetWidth)+' '+(ty+tag.offsetHeight*.5))
 }}
-if(tab<3&&num>3&&!playing&&(!demo||follow)){
-let best=Infinity,X,Y;for(let i=0;i<ids.length;i++)if(matches(ids[i],sel)){let x=i%W,y=Math.floor(i/W),dist=(x-sum/num)**2+(y-sy/num)**2;if(dist<best){best=dist;X=x/D;Y=y/D}}
+let spot=null
+if(tab<2&&!playing&&(!demo||follow))for(let m of bodyMeshes)if(matches(m.id,sel)&&col[(m.id+20)*4+3])for(let j=Math.floor(m.low.length*.42);j<m.low.length*.58;j++){let v=project(m.low[j]);if((!spot||v[2]>spot[2])&&v[0]>0&&v[0]<W&&v[1]>0&&v[1]<H)spot=v}
+if(spot){
+let X=spot[0]/D,Y=spot[1]/D
 tag.hidden=false;tag.textContent=sel<0?boneNames[-sel]:data[sel][0];let right=X<c.clientWidth*.5,tx=right?c.clientWidth-tag.offsetWidth-15:15,ty=Math.min(c.clientHeight-(demo?175:85),Math.max(65,Y-36))
 tag.style.left=tx+'px';tag.style.top=ty+'px';$('svg').style.display='block';$('circle').setAttribute('cx',X);$('circle').setAttribute('cy',Y);$('path').setAttribute('d','M'+X+' '+Y+' L'+(right?tx+4:tx+tag.offsetWidth-4)+' '+(ty+tag.offsetHeight/2))}
 ;['front','side','back'].forEach((s,i)=>$('#'+s).classList.toggle('on',Math.cos(angle-i*pi/2)>.999&&Math.abs(pitch)<.03))
+}
+// Brightness of every nerve and vessel, and how far down the limb it stays bright
+function routeState(){
+let st=new Float32Array(Object.keys(GPU.routeId).length*4),routes=false,ids=focusIds()
+const limit=k=>tab>1?1e4:Math.max(-1e9,...ids.filter(i=>reaches(k,i)).map(i=>GPU.span[i]?.hi??1e4))+2
+const put=(k,level)=>{let i=GPU.routeId[k]*4;if(level>st[i]){st[i]=level;st[i+1]=limit(k);routes=true}}
+if(iso){put(iso,1);for(let k of iso[1]==='_'?vTree[iso].slice(1):chain(iso))put(k,.6);return {st,routes}}
+if(nerveOn){let keys=activeNerves();keys.forEach(k=>put(k,1));keys.flatMap(chain).forEach(k=>put(k,.6));if(tab===2&&netAll)for(let k in nerveMap)put(k,.32)}
+if(arteries||veins){let {chosen,context}=vActive();for(let k of vKeys)if(k[0]==='A'?arteries:veins){if(chosen.has(k))put(k,1);else if(context.has(k))put(k,.6);else if(tab===3&&vascularAll)put(k,.32)}}
+return {st,routes}
 }
 function focusBody(i){follow=true;zoom=1;dx=dy=0;$('#track').textContent='Fit';$('#track').classList.toggle('on',true);request()}
 $('#track').onclick=()=>{if(follow){follow=false;mode=0;sel=last;dx=dy=0;zoom=1}else focusBody(last);update()}
@@ -1184,13 +1309,13 @@ $('#wires').classList.toggle('on',nerveOn);$('#wires').setAttribute('aria-presse
 $('#zoomNerve').textContent=follow?'Fit body':'Fit nerve'
 $('#allRoutes').textContent=netAll?'Selected route':'All routes'
 $('#allRoutes').classList.toggle('on',netAll)
-$('#player').hidden=tab>=2;$('#track').classList.toggle('on',follow);$('#track').textContent=follow?'Fit':'Focus'
-$('#readout').hidden=tab>=2||mode===2
-$('#related').innerHTML=tab===2?related(sel):''
+$('#player').hidden=tab>=1;$('#track').classList.toggle('on',follow);$('#track').textContent=follow?'Fit':'Focus'
+$('#readout').hidden=tab>=1||mode===2
+$('#related').innerHTML=tab===1?related(sel):''
 
 pick.value=sel;let [name,a,act,path,example]=data[sel]||[boneNames[-sel],0,'A simplified skeletal landmark. Choose a muscle to explore its attachments, circulation and exercises.']
-if(tab===2&&sel>=0){if($('#info').dataset.index!==String(sel)){$('#info').innerHTML=card(sel);$('#info').dataset.index=String(sel)}}
-else if(tab===2){$('#info').dataset.index='';$('#info').innerHTML='<small>'+(sel<0?'Skeleton':region(sel))+'</small><h2>'+name+'</h2><p>'+act+'</p>'+(sel<0?'<p>Choose a muscle above to return to the muscle view.</p>':'<b>Where it attaches</b><p>'+path+'</p><article><small>Picture the movement</small><p>'+example+'</p></article>')}
+if(tab===1&&sel>=0){if($('#info').dataset.index!==String(sel)){$('#info').innerHTML=card(sel);$('#info').dataset.index=String(sel)}}
+else if(tab===1){$('#info').dataset.index='';$('#info').innerHTML='<small>'+(sel<0?'Skeleton':region(sel))+'</small><h2>'+name+'</h2><p>'+act+'</p>'+(sel<0?'<p>Choose a muscle above to return to the muscle view.</p>':'<b>Where it attaches</b><p>'+path+'</p><article><small>Picture the movement</small><p>'+example+'</p></article>')}
 ;['all','solo','bones'].forEach((s,i)=>$('#'+s).classList.toggle('on',mode===i));request()}
 let last=1
 function choose(i,orient=true){clearStudy();sel=last=i;if(mode===2)mode=0;if(orient){if([2,8,16,20,34,37,41,42,43,44,45,49].includes(i))mode=1;else if(mode===1&&!manual)mode=0;home(data[i][1])}update()}
@@ -1198,7 +1323,7 @@ let manual=false
 pick.onchange=()=>choose(+pick.value);$('#next').onclick=()=>choose((last+1)%data.length);$('#prev').onclick=()=>choose((last+data.length-1)%data.length)
 ;['front','side','back'].forEach((s,i)=>$('#'+s).onclick=()=>home(i*pi/2))
 ;['all','solo','bones'].forEach((s,i)=>$('#'+s).onclick=()=>{mode=i;manual=i===1;sel=i===2?-1:last;if(i===0){follow=false;dx=dy=0;zoom=1}update()})
-$('#reset').onclick=()=>{mode=0;manual=false;home();if(tab===4)openVessel(vKey);else if(tab===3)neural(nerveKey);else if(tab===2)choose(last);else loadLift(current)}
+$('#reset').onclick=()=>{mode=0;manual=false;home();if(tab===3)openVessel(vKey);else if(tab===2)neural(nerveKey);else if(tab===1)choose(last);else loadLift(current)}
 function scale(f,x=0,y=0){let z=Math.max(.67,Math.min(11,zoom*f));dx=x+(dx-x)*z/zoom;dy=y+(dy-y)*z/zoom;zoom=z;movingFrame()}
 $('#plus').onclick=()=>scale(1.3);$('#minus').onclick=()=>scale(1/1.3)
 $('#focusBtn').onclick=()=>{choose(last);focusBody(last);update()}
@@ -1211,9 +1336,9 @@ if(pts.size===2){let other=[...pts.values()].find(v=>v!==t),dist=v=>Math.hypot(v
 else if(e.shiftKey||e.buttons===2){dx+=x;dy+=y;movingFrame()}else turn(x*.012,y*.009)
 pts.set(e.pointerId,e)}
 c.onpointercancel=e=>pts.delete(e.pointerId);c.oncontextmenu=e=>e.preventDefault()
-c.onpointerup=e=>{pts.delete(e.pointerId);if(motion>5||!ids)return;
-if(nerveOn||arteries||veins){let k=nerveAt(e.offsetX*D,e.offsetY*D);if(k&&vessels[k]){vKey=k;showTab(4);follow=true;update();topPanel();return}if(k){nerveKey=k;showTab(3);follow=true;update();topPanel();return}}
-let id=ids[Math.floor(e.offsetY*D)*W+Math.floor(e.offsetX*D)];if(id>=0){sel=last=id;mode=0;if(tab>=3){let vesselMode=tab===4;showTab(2);if(vesselMode){arteries=veins=true;nerveOn=false;update()}topPanel()}else if(tab===2){choose(id,false);topPanel()}else{pause();follow=true;dx=dy=0;zoom=1;update()}}else if(mode===2&&id>-20&&id!==-10){sel=id;update()}}
+c.onpointerup=e=>{pts.delete(e.pointerId);if(motion>5||!GPU)return;
+if(nerveOn||arteries||veins){let k=GPU.routeAt(e.offsetX,e.offsetY);if(k&&tab<1){isolate(k);return}if(k&&vessels[k]){vKey=k;showTab(3);follow=true;update();topPanel();return}if(k){nerveKey=k;showTab(2);follow=true;update();topPanel();return}}
+let id=GPU.bodyAt(e.offsetX,e.offsetY);if(id>=0){sel=last=id;mode=0;if(tab>=2){let vesselMode=tab===3;showTab(1);if(vesselMode){arteries=veins=true;nerveOn=false;update()}topPanel()}else if(tab===1){choose(id,false);topPanel()}else{pause();follow=true;dx=dy=0;zoom=1;update()}}else if(mode===2&&id>-20&&id!==-10){sel=id;update()}}
 c.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();turn(({ArrowLeft:-1,ArrowRight:1}[e.key]||0)*.25,({ArrowUp:-1,ArrowDown:1}[e.key]||0)*.18)}}
-showTab(0);window.addEventListener('resize',request);if(window.ResizeObserver)new ResizeObserver(request).observe(c)
+showTab(0);window.addEventListener('resize',request);document.addEventListener('visibilitychange',request);if(window.ResizeObserver)new ResizeObserver(request).observe(c)
 </script></html>
