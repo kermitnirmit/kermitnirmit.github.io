@@ -1,6 +1,6 @@
 {
   "player": "CENTU",
-  "generated": "2026-12-20",
+  "generated": "2026-12-28",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2024-03-14","GL2D 2024 Spring Playoffs","Round 1","Team Insidious","Actions Per Minute","WLLWW","","dom","S"],
@@ -28,6 +28,7 @@
     ["2026-12-19","Hellenic Legends League 2026 Super Cup","Stage 2 Round 2","Team Phantasma","WLGaming Esports","LLL","","dom","S"]
   ],
   "unknown": [
-    ["2026-11-29","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","Team Phantasma","Valerion","1-3","LLL","dom","S"]
+    ["2026-11-29","Hellenic Legends League 2026 Super Cup","Stage 2 Round 1","Team Phantasma","Valerion","1-3","LLL","dom","S"],
+    ["2026-12-22","Tunisian Super League 2026 Season","Grand Final","Olympique Mnihla","JSK Esports","3-2","","dom","S"]
   ]
 }

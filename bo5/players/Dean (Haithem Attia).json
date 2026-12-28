@@ -1,6 +1,6 @@
 {
   "player": "Dean (Haithem Attia)",
-  "generated": "2026-11-21",
+  "generated": "2026-12-28",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-12-12","Intel Arabian Cup 2020","Quarterfinal","Divine Vendetta","Galaxy Racer Esports MENA Male","WLLWL","r","dom","S"],
@@ -41,6 +41,7 @@
     ["2020-08-22","Intel Arabian Cup 2020 Tunisia Split 2","Quarterfinal","Divine Vendetta","Simplicity Gaming","3-2","","dom","P"],
     ["2020-09-08","Intel Arabian Cup 2020 Tunisia Split 2","Grand Finals","Divine Vendetta","Simplicity Gaming","3-1","","dom","P"],
     ["2022-01-02","Moroccan Gaming Evolution 2021","Final","GnG Esports","Geekay Esports","3-2","","dom","S"],
-    ["2024-07-16","Arabian League 2nd Division 2024 Summer Playoffs","Round 1","3BL Esports","Baam Esports","2-3","LWWL","dom","S"]
+    ["2024-07-16","Arabian League 2nd Division 2024 Summer Playoffs","Round 1","3BL Esports","Baam Esports","2-3","LWWL","dom","S"],
+    ["2026-12-22","Tunisian Super League 2026 Season","Grand Final","JSK Esports","Olympique Mnihla","2-3","","dom","S"]
   ]
 }

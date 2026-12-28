@@ -1,6 +1,6 @@
 {
   "player": "Ning",
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2016-08-04","LSPL 2016 Summer","Tiebreakers","Young Miracles","Newbee Young","LWL","","dom","S"],
@@ -183,6 +183,7 @@
   "unknown": [
     ["2018-01-07","Demacia Championship 2017 Season","Losers Round 4","Invictus Gaming","Snake Esports","1-2","","dom","P"],
     ["2025-12-15","Demacia Cup 2025","","ZSM","LGD Gaming","1-2","LL","dom","P"],
-    ["2026-12-25","Legend Cup Season 4","Swiss Round 1","Omnipotence","Three Six Nine","2-1","","dom","S"]
+    ["2026-12-25","Legend Cup Season 4","Swiss Round 1","Omnipotence","Three Six Nine","2-1","","dom","S"],
+    ["2026-12-27","Legend Cup Season 4","Swiss Round 2","Omnipotence","7H (LGC Team)","2-1","","dom","S"]
   ]
 }

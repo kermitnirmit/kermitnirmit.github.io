@@ -1,6 +1,6 @@
 {
   "player": "Ale",
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2018-07-01","LDL 2018 Summer - South","","SHEINOO","Team Fighter","WLW","","dom","S"],
@@ -160,7 +160,8 @@
     ["2026-03-27","Uzi Cup","","Le Tian Gaming","LUG","WW","r","dom","S"],
     ["2026-11-09","LPL Youth Academy 2026","","Weibo Gaming","LYA-A","LL","r","dom","S"],
     ["2026-11-10","LPL Youth Academy 2026","","Weibo Gaming","Ultra Prime","WW","r","dom","S"],
-    ["2026-12-25","Legend Cup Season 4","Swiss Round 1","PE (LGC Team)","Zeal Temperature","WW","r","dom","S"]
+    ["2026-12-25","Legend Cup Season 4","Swiss Round 1","PE (LGC Team)","Zeal Temperature","WW","r","dom","S"],
+    ["2026-12-27","Legend Cup Season 4","Swiss Round 2","PE (LGC Team)","OIGaming","LL","r","dom","S"]
   ],
   "unknown": [
     ["2025-12-15","Demacia Cup 2025","","ZSM","LGD Gaming","1-2","LL","dom","P"],

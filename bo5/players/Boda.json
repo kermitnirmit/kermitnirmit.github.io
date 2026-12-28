@@ -1,6 +1,6 @@
 {
   "player": "Boda",
-  "generated": "2026-10-23",
+  "generated": "2026-12-28",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-10-02","Intel Arabian Cup Champions League 2021 Last Chance Qualifiers","Semifinal","Team Occupy","QLASH MENA","WWLW","r","dom","P"],
@@ -38,6 +38,7 @@
   ],
   "unknown": [
     ["2022-12-23","Red Bull ProSeed 2022","Final","3BL Esports","RA'AD","1-3","","dom","S"],
-    ["2025-04-08","Saudi eLeagues 2025 Season 1","Grand Final","Geekay Esports","XO Esports","1-3","","dom","S"]
+    ["2025-04-08","Saudi eLeagues 2025 Season 1","Grand Final","Geekay Esports","XO Esports","1-3","","dom","S"],
+    ["2026-12-22","Tunisian Super League 2026 Season","Grand Final","JSK Esports","Olympique Mnihla","2-3","","dom","S"]
   ]
 }

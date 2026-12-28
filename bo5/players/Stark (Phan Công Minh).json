@@ -1,6 +1,6 @@
 {
   "player": "Stark (Phan Công Minh)",
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2017-04-02","VCS A 2017 Spring Playoffs","Final","GIGABYTE Marines","Young Generation","WWW","r","dom",""],
@@ -24,7 +24,5 @@
     ["2020-05-29","Mid-Season Showdown 2020","Semifinal","Team Flash.Vietnam","Machi Esports","LWWW","","dom","P"],
     ["2020-05-30","Mid-Season Showdown 2020","Final","Team Flash.Vietnam","TALON (Hong Kong Team)","LWLL","","dom","P"]
   ],
-  "unknown": [
-    ["2026-12-27","RTV 2027 Spring","Grand Final","ZEN Esports (Vietnamese Team)","Never Give Up (Vietnamese Team)","2-3","","dom","S"]
-  ]
+  "unknown": []
 }

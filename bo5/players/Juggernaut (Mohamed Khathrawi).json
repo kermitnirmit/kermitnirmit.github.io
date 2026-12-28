@@ -1,6 +1,6 @@
 {
   "player": "Juggernaut (Mohamed Khathrawi)",
-  "generated": "2026-10-23",
+  "generated": "2026-12-28",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2020-02-08","Divine Vendetta All-Stars Cup 2020","Final","Team Azra","Team Cipher","WWW","r","intl",""],
@@ -35,6 +35,7 @@
     ["2020-08-22","Intel Arabian Cup 2020 Tunisia Split 2","Quarterfinal","Simplicity Gaming","Divine Vendetta","2-3","","dom","P"],
     ["2020-08-29","Intel Arabian Cup 2020 Tunisia Split 2","Semifinal","Simplicity Gaming","winnable (Tunisian Team)","3-1","","dom","P"],
     ["2020-09-08","Intel Arabian Cup 2020 Tunisia Split 2","Grand Finals","Simplicity Gaming","Divine Vendetta","1-3","","dom","P"],
-    ["2022-01-02","Moroccan Gaming Evolution 2021","Final","GnG Esports","Geekay Esports","3-2","","dom","S"]
+    ["2022-01-02","Moroccan Gaming Evolution 2021","Final","GnG Esports","Geekay Esports","3-2","","dom","S"],
+    ["2026-12-22","Tunisian Super League 2026 Season","Grand Final","JSK Esports","Olympique Mnihla","2-3","","dom","S"]
   ]
 }

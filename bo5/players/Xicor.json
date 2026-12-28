@@ -1,6 +1,6 @@
 {
   "player": "Xicor",
-  "generated": "2026-10-23",
+  "generated": "2026-12-28",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-07-31","Intel Arabian Cup Champions League 2021 Season 2","Semifinal","Sahara Warriors","Anubis Gaming","LLL","r","dom","P"],
@@ -33,6 +33,7 @@
     ["2021-11-13","Telialigaen 2021 Autumn Playoffs","Semifinal","Rich Gang (Norwegian Team)","Riddle Esports","2-3","","dom","S"],
     ["2021-11-24","Leagues.gg Winter Showdown United Kingdom 2021 Playoffs","Round 1","LDN UTD","Resolve Academy","3-1","","dom","S"],
     ["2021-12-04","Leagues.gg Winter Showdown United Kingdom 2021 Playoffs","Round 2","LDN UTD","NOX Esports","3-1","","dom","S"],
-    ["2021-12-11","Leagues.gg Winter Showdown United Kingdom 2021 Playoffs","Grand Final","LDN UTD","Lionscreed","3-1","","dom","S"]
+    ["2021-12-11","Leagues.gg Winter Showdown United Kingdom 2021 Playoffs","Grand Final","LDN UTD","Lionscreed","3-1","","dom","S"],
+    ["2026-12-22","Tunisian Super League 2026 Season","Grand Final","JSK Esports","Olympique Mnihla","2-3","","dom","S"]
   ]
 }
