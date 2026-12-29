@@ -1,6 +1,6 @@
 {
   "player": "Rybson",
-  "generated": "2026-10-23",
+  "generated": "2026-12-29",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2018-12-08","Ultraliga Season 0 Playoffs","Quarterfinal","Akademia","R-SIXTEAM","WLWLW","","dom","S"],
@@ -52,6 +52,7 @@
     ["2021-03-01","Ultraliga 2nd Division Season 2 Playoffs","Round 1","7more7 Pompa Team Academy","piratesports","3-1","","dom","S"],
     ["2021-03-08","Ultraliga 2nd Division Season 2 Playoffs","Round 2","7more7 Pompa Team Academy","Dom Spokojnej Starości","1-3","","dom","S"],
     ["2021-03-15","Ultraliga 2nd Division Season 2 Playoffs","Round 2","7more7 Pompa Team Academy","piratesports","1-3","","dom","S"],
-    ["2024-11-29","NNO Cup Season 2","Round 1","Kiedyś Miałem Fun","Never FF","3-2","LLWW","dom","S"]
+    ["2024-11-29","NNO Cup Season 2","Round 1","Kiedyś Miałem Fun","Never FF","3-2","LLWW","dom","S"],
+    ["2026-12-20","Legends Academy 2026 Winter","Final","Blue Balls","Wpisz nazwę","3-2","","dom","S"]
   ]
 }

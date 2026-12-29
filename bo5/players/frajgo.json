@@ -1,6 +1,6 @@
 {
   "player": "frajgo",
-  "generated": "2026-10-23",
+  "generated": "2026-12-29",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2024-10-16","Ultraliga Super Puchar 2024","Knockouts Round 1","Kiedyś Miałem Fun","Forsaken (Polish Team)","WLWW","","dom","S"],
@@ -29,6 +29,7 @@
     ["2026-09-19","Rift Legends 2026 Summer Split","Final","Bomba Team","Forsaken (Polish Team)","WWW","","dom","S"]
   ],
   "unknown": [
-    ["2024-11-29","NNO Cup Season 2","Round 1","Kiedyś Miałem Fun","Never FF","3-2","LLWW","dom","S"]
+    ["2024-11-29","NNO Cup Season 2","Round 1","Kiedyś Miałem Fun","Never FF","3-2","LLWW","dom","S"],
+    ["2026-12-20","Legends Academy 2026 Winter","Final","Blue Balls","Wpisz nazwę","3-2","","dom","S"]
   ]
 }
