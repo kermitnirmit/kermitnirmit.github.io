@@ -1,6 +1,6 @@
 {
   "player": "Peter (Jeong Yoon-su)",
-  "generated": "2026-12-16",
+  "generated": "2027-01-01",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-12-10","LoL KeSPA Cup 2021","Round 1","Nongshim RedForce Challengers","Shadow Battlica","LL","","dom","P"],
@@ -141,7 +141,8 @@
     ["2026-08-12","LCK 2026 Rounds 3-4","","DN SOOPers","Nongshim RedForce","LWW","","dom","P"],
     ["2026-08-15","LCK 2026 Rounds 3-4","","DN SOOPers","BNK FEARX","WW","","dom","P"],
     ["2026-08-19","LCK 2026 Rounds 3-4","","DN SOOPers","HANJIN BRION","LL","","dom","P"],
-    ["2026-08-22","LCK 2026 Rounds 3-4","","DN SOOPers","Kiwoom DRX","WW","","dom","P"]
+    ["2026-08-22","LCK 2026 Rounds 3-4","","DN SOOPers","Kiwoom DRX","WW","","dom","P"],
+    ["2027-01-01","City Hero Championship 2026","Quarterfinal","Trace Esports","我超威","WW","r","dom","S"]
   ],
   "unknown": [
     ["2025-12-17","SOOP LoL League Winter 2025","Group B","Rebellions of 2 amateurs","Goodbye Jutakhan","1-2","","dom","S"]

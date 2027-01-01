@@ -1,6 +1,6 @@
 {
   "player": "Starry",
-  "generated": "2026-10-25",
+  "generated": "2027-01-01",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-06-17","LDL 2021 Summer","","Oh My Dream","ThunderTalk Gaming Young","LL","","dom","S"],
@@ -108,7 +108,8 @@
     ["2026-04-12","LPL 2026 Split 2","","Oh My God","LGD Gaming","WLL","","dom","P"],
     ["2026-04-14","Esports World Cup 2026 Online Qualifiers China","Phase 2 Round 1","Oh My God","Team WE","WW","r","intl","P"],
     ["2026-04-17","LPL 2026 Split 2","","Oh My God","ThunderTalk Gaming","WLL","","dom","P"],
-    ["2026-04-20","Esports World Cup 2026 Online Qualifiers China","Phase 2 Round 2","Oh My God","Weibo Gaming","LL","r","intl","P"]
+    ["2026-04-20","Esports World Cup 2026 Online Qualifiers China","Phase 2 Round 2","Oh My God","Weibo Gaming","LL","r","intl","P"],
+    ["2027-01-01","City Hero Championship 2026","Quarterfinal","Trace Esports","我超威","WW","r","dom","S"]
   ],
   "unknown": []
 }

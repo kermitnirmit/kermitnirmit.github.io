@@ -1,6 +1,6 @@
 {
   "player": "705",
-  "generated": "2026-10-25",
+  "generated": "2027-01-01",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2019-02-27","LDL 2019 Spring","","Invictus Gaming Young","Oh My Dream","LWW","","dom","S"],
@@ -114,5 +114,7 @@
     ["2024-03-20","LDL 2024 Split 1","","Team WE Academy","Rare Atom Period","WW","","dom","S"],
     ["2026-08-26","2026 World Star Challengers Invitational China Qualifier","Round 2","小爬虫","Ocean &amp; Kimi Tournament Alliance","LL","","dom","S"]
   ],
-  "unknown": []
+  "unknown": [
+    ["2027-01-01","City Hero Championship 2026","Quarterfinal","小爬虫","Xi Lai Gaming","1-2","","dom","S"]
+  ]
 }
