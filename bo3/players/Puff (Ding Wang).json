@@ -1,6 +1,6 @@
 {
   "player": "Puff (Ding Wang)",
-  "generated": "2026-12-28",
+  "generated": "2027-01-02",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2017-05-23","Demacia Cup 2017 Season","Group A","Red Wolf Gaming","Royal Club","WW","","dom","P"],
@@ -141,6 +141,7 @@
     ["2026-12-24","Legend Cup Season 4","Swiss Round 1","7H (LGC Team)","K.O","WLW","r","dom","S"]
   ],
   "unknown": [
-    ["2026-12-27","Legend Cup Season 4","Swiss Round 2","7H (LGC Team)","Omnipotence","1-2","","dom","S"]
+    ["2026-12-27","Legend Cup Season 4","Swiss Round 2","7H (LGC Team)","Omnipotence","1-2","","dom","S"],
+    ["2027-01-02","Legend Cup Season 4","Swiss Round 3","7H (LGC Team)","PE (LGC Team)","2-1","","dom","S"]
   ]
 }

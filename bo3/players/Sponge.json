@@ -1,6 +1,6 @@
 {
   "player": "Sponge",
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2021-09-19","LCK Academy Series 2021 September","Qualifying","남구로 게이밍","Build Art Academy","LL","r","dom","S"],
@@ -162,7 +162,8 @@
     ["2026-08-14","LCK 2026 Rounds 3-4","","Nongshim RedForce","HANJIN BRION","WW","","dom","P"],
     ["2026-08-20","LCK 2026 Rounds 3-4","","Nongshim RedForce","Kiwoom DRX","WW","","dom","P"],
     ["2026-08-23","LCK 2026 Rounds 3-4","","Nongshim RedForce","BNK FEARX","LWW","","dom","P"],
-    ["2027-01-01","City Hero Championship 2026","Quarterfinal","Trace Esports","我超威","WW","r","dom","S"]
+    ["2027-01-01","City Hero Championship 2026","Quarterfinal","Trace Esports","我超威","WW","r","dom","S"],
+    ["2027-01-02","City Hero Championship 2026","Semifinal","Trace Esports","LZG Gaming","WW","r","dom","S"]
   ],
   "unknown": [
     ["2022-02-26","LCK Academy Series 2022 February","Round of 16","메롱시티","Kwangdong Rookie","2-1","","dom","S"]

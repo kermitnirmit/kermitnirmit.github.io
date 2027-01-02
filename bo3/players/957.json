@@ -1,6 +1,6 @@
 {
   "player": "957",
-  "generated": "2026-12-28",
+  "generated": "2027-01-02",
   "fields": ["date","event","round","team","opponent","games","flag","kind","level"],
   "series": [
     ["2014-11-19","Tencent Games Arena Grand Prix Winter 2014","Quarterfinal","Mighty Eagle","China Korea Dragonz","WW","r","dom",""],
@@ -113,6 +113,7 @@
     ["2015-04-27","International Esports Tournament 2015","Quarterfinal","Team WE Future","Snake Esports","1-2","","dom",""],
     ["2015-07-28","LSPL 2015 Summer Playoffs","Losers Round 1","Team WE Future","Star Horn Royal Club","2-1","","dom","S"],
     ["2017-12-10","All-Star Los Angeles 2017","1v1 Finals","LPL Allstars","NA LCS Allstars","2-1","","intl","X"],
-    ["2026-12-27","Legend Cup Season 4","Swiss Round 2","7H (LGC Team)","Omnipotence","1-2","","dom","S"]
+    ["2026-12-27","Legend Cup Season 4","Swiss Round 2","7H (LGC Team)","Omnipotence","1-2","","dom","S"],
+    ["2027-01-02","Legend Cup Season 4","Swiss Round 3","7H (LGC Team)","PE (LGC Team)","2-1","","dom","S"]
   ]
 }
